@@ -161,7 +161,7 @@
   const TILE_URL = "https://tile.openstreetmap.org/{z}/{x}/{y}.png";
 
   function initMap() {
-    map = L.map("map", { zoomControl: true, scrollWheelZoom: true, minZoom: 6, maxZoom: 12, attributionControl: true });
+    map = L.map("map", { fadeAnimation: false, zoomControl: true, scrollWheelZoom: true, minZoom: 6, maxZoom: 12, attributionControl: true });
     map.attributionControl.setPrefix(false);
     tiles = L.tileLayer(TILE_URL, {
       maxZoom: 12,
@@ -218,7 +218,13 @@
       routeLayer.addLayer(hit);
       state.layers.set(r.route_id, { casing, line, latlngs });
     }
-    if (fit && bounds.length) map.fitBounds(bounds, { padding: [24, 24] });
+    if (fit && bounds.length) {
+      // Keep routes clear of the key in the bottom corner
+      const pad = window.innerWidth <= 600 ? 6 : 24;
+      const key = document.querySelector(".map-key");
+      const keyH = key ? key.offsetHeight + 12 : pad;
+      map.fitBounds(bounds, { paddingTopLeft: [pad, pad], paddingBottomRight: [pad, Math.max(pad, keyH)] });
+    }
   }
 
   function zoomToRoute(routeId) {

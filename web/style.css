@@ -187,10 +187,10 @@ main { max-width: 1440px; margin: 0 auto; padding: 0 1.5rem 2rem; }
 /* Leaflet adjustments */
 .leaflet-container { font: inherit; background: var(--sea); }
 /* Quieten the basemap to a chart-like wash so the routes carry the colour */
-.leaflet-tile-pane { filter: grayscale(1) contrast(0.7) brightness(1.1) sepia(0.18) hue-rotate(150deg) saturate(0.7); }
-[data-theme="dark"] .leaflet-tile-pane { filter: invert(1) grayscale(1) contrast(0.85) brightness(0.62) sepia(0.25) hue-rotate(160deg) saturate(0.8); }
+.leaflet-tile { filter: grayscale(1) contrast(0.7) brightness(1.1) sepia(0.18) hue-rotate(150deg) saturate(0.7); }
+[data-theme="dark"] .leaflet-tile { filter: invert(1) grayscale(1) contrast(0.85) brightness(0.62) sepia(0.25) hue-rotate(160deg) saturate(0.8); }
 @media (prefers-color-scheme: dark) {
-  :root:where(:not([data-theme="light"])) .leaflet-tile-pane { filter: invert(1) grayscale(1) contrast(0.85) brightness(0.62) sepia(0.25) hue-rotate(160deg) saturate(0.8); }
+  :root:where(:not([data-theme="light"])) .leaflet-tile { filter: invert(1) grayscale(1) contrast(0.85) brightness(0.62) sepia(0.25) hue-rotate(160deg) saturate(0.8); }
 }
 .leaflet-control-attribution { font-size: 0.7rem; background: color-mix(in srgb, var(--land) 85%, transparent) !important; color: var(--ink-2); }
 .leaflet-control-attribution a { color: var(--accent); }
@@ -361,7 +361,11 @@ main { max-width: 1440px; margin: 0 auto; padding: 0 1.5rem 2rem; }
   .checked { text-align: left; }
   main { padding: 0 1rem 1.5rem; }
   .live { grid-template-columns: 1fr; height: auto; min-height: 0; }
-  .map-wrap { height: 58vh; min-height: 340px; }
+  .map-wrap { height: 64vh; min-height: 360px; }
+  .map-key { left: 0.5rem; right: 0.5rem; bottom: 0.5rem; justify-content: space-between; flex-wrap: nowrap; gap: 0.5rem; font-size: 0.78rem; padding: 0.35rem 0.55rem; }
+  .key-item { gap: 0.3rem; white-space: nowrap; }
+  .key-item svg { width: 20px; }
+  .leaflet-control-attribution { margin-bottom: 2.4rem !important; }
   .panel { max-height: none; overflow: visible; }
   .footer { padding: 0.5rem 1rem 2.5rem; }
   .heatmap { grid-template-columns: minmax(7.5rem, 8.5rem) repeat(var(--months, 12), minmax(2.7rem, 1fr)) 4.2rem; min-width: 46rem; }
