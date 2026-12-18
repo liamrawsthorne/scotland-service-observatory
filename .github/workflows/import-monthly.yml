@@ -1,0 +1,61 @@
+# Imports CalMac's monthly performance figures every Monday.
+#
+# 1. Reads the latest island performance packs and merges them into data/calmac_route_months.csv
+# 2. Commits the file if anything changed
+# 3. Asks the import-performance Edge Function to load that commit into Supabase
+#
+# No secrets needed: the anon key below is public (the site ships the same project's
+# publishable key), and the function only ever loads this repository's own CSV.
+# Run it by hand from Actions > Import monthly figures > Run workflow.
+
+name: Import monthly figures
+
+on:
+  schedule:
+    - cron: "23 6 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: import-monthly
+  cancel-in-progress: false
+
+env:
+  SUPABASE_URL: https://jfqylwljtdbcqcmbyhwo.supabase.co
+  SUPABASE_ANON_KEY: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImpmcXlsd2xqdGRiY3FjbWJ5aHdvIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTc2MjI2NjksImV4cCI6MjExMzE5ODY2OX0.mbKNGyoPrN74Af9T29n9wM1iaT24ooV6cIm1DWBhd3k
+
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v6
+
+      - name: Install pdftotext
+        run: sudo apt-get update -q && sudo apt-get install -y -q poppler-utils
+
+      - name: Read the latest CalMac reports
+        run: python3 scripts/calmac_monthly.py
+
+      - name: Commit any changes
+        id: commit
+        run: |
+          if git diff --quiet -- data/; then
+            echo "No new figures"
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add data/
+            git commit -m "Monthly figures from CalMac's latest reports"
+            git push
+          fi
+          echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+
+      - name: Load into Supabase
+        run: |
+          curl -fsS -X POST "$SUPABASE_URL/functions/v1/import-performance" \
+            -H "Authorization: Bearer $SUPABASE_ANON_KEY" \
+            -H "Content-Type: application/json" \
+            -d "{\"ref\": \"${{ steps.commit.outputs.sha }}\"}"

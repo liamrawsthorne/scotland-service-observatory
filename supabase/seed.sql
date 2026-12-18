@@ -148,3 +148,28 @@ select a.id, b.id from (values
 join public.routes a on a.slug = v.live
 join public.routes b on b.slug = v.perf
 on conflict do nothing;
+
+-- Winter Tarbert - Lochranza sailings are reported separately; they show under the live
+-- Claonaig - Lochranza route. Small routes are reported under their own live route.
+insert into public.routes (operator_id, slug, name)
+select o.id, 'tarbert-lf-lochranza', 'Tarbert LF - Lochranza' from public.operators o where o.slug = 'calmac'
+on conflict (slug) do nothing;
+
+insert into public.route_places (route_id, place_id)
+select r.id, p.id from public.routes r, public.places p where r.slug = 'tarbert-lf-lochranza' and p.slug = 'arran'
+on conflict do nothing;
+
+insert into public.route_reporting_links (live_route_id, performance_route_id)
+select a.id, b.id from (values
+  ('gourock-kilcreggan', 'gourock-kilcreggan'),
+  ('mallaig-armadale', 'mallaig-armadale'),
+  ('gallanach-kerrera', 'gallanach-kerrera'),
+  ('mallaig-eigg-muck-rum-canna', 'mallaig-eigg-muck-rum-canna'),
+  ('oban-lismore', 'oban-lismore'),
+  ('tayinloan-gigha', 'tayinloan-gigha'),
+  ('sconser-raasay', 'sconser-raasay'),
+  ('claonaig-lochranza', 'tarbert-lf-lochranza')
+) as v(live, perf)
+join public.routes a on a.slug = v.live
+join public.routes b on b.slug = v.perf
+on conflict do nothing;

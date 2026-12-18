@@ -1,16 +1,66 @@
 route,route_slug,month,island,scheduled,operated,additional,diverted,cancelled,on_time,late,reliability_pct,punctuality_pct,source_url
-Ardmhor (Barra) - Eriskay,ardmhor-barra-eriskay,2025-12-01,Barra,268,194,2,0,76,189,3,71.64,98.44,https://corporate.calmac.co.uk/media/df0h5gbt/barra.pdf
-Ardmhor (Barra) - Eriskay,ardmhor-barra-eriskay,2026-01-01,Barra,268,236,14,0,46,220,2,82.84,99.1,https://corporate.calmac.co.uk/media/df0h5gbt/barra.pdf
-Ardmhor (Barra) - Eriskay,ardmhor-barra-eriskay,2026-02-01,Barra,256,272,30,0,14,242,0,94.53,100.0,https://corporate.calmac.co.uk/media/df0h5gbt/barra.pdf
-Ardmhor (Barra) - Eriskay,ardmhor-barra-eriskay,2026-03-01,Barra,286,261,34,0,59,218,9,79.37,96.04,https://corporate.calmac.co.uk/media/df0h5gbt/barra.pdf
-Ardmhor (Barra) - Eriskay,ardmhor-barra-eriskay,2026-04-01,Barra,378,358,28,0,48,321,9,87.3,97.27,https://corporate.calmac.co.uk/media/df0h5gbt/barra.pdf
-Ardmhor (Barra) - Eriskay,ardmhor-barra-eriskay,2026-05-01,Barra,456,464,24,0,16,420,20,96.49,95.45,https://corporate.calmac.co.uk/media/df0h5gbt/barra.pdf
-Ardmhor (Barra) - Eriskay,ardmhor-barra-eriskay,2026-06-01,Barra,386,362,16,0,40,334,12,89.64,96.53,https://corporate.calmac.co.uk/media/df0h5gbt/barra.pdf
-Ardmhor (Barra) - Eriskay,ardmhor-barra-eriskay,2026-07-01,Barra,310,316,26,0,20,258,32,93.55,88.97,https://corporate.calmac.co.uk/media/df0h5gbt/barra.pdf
-Ardmhor (Barra) - Eriskay,ardmhor-barra-eriskay,2026-08-01,Barra,310,296,10,0,24,268,18,92.26,93.71,https://corporate.calmac.co.uk/media/df0h5gbt/barra.pdf
-Ardmhor (Barra) - Eriskay,ardmhor-barra-eriskay,2026-09-01,Barra,300,246,8,0,62,225,13,79.33,94.54,https://corporate.calmac.co.uk/media/df0h5gbt/barra.pdf
-Ardmhor (Barra) - Eriskay,ardmhor-barra-eriskay,2026-10-01,Barra,304,238,4,0,70,230,4,76.97,98.29,https://corporate.calmac.co.uk/media/df0h5gbt/barra.pdf
-Ardmhor (Barra) - Eriskay,ardmhor-barra-eriskay,2026-11-01,Barra,270,270,38,0,38,228,4,85.93,98.28,https://corporate.calmac.co.uk/media/df0h5gbt/barra.pdf
+Ardmhor (Barra) - Eriskay,ardmhor-barra-eriskay,2023-11-01,,276,218,0,0,58,218,0,79.0,100.0,https://corporate.calmac.co.uk/media/jaej0mhr/ardmhor-eriskay.pdf
+Ardmhor (Barra) - Eriskay,ardmhor-barra-eriskay,2023-12-01,,262,187,2,0,77,184,1,70.6,99.5,https://corporate.calmac.co.uk/media/jaej0mhr/ardmhor-eriskay.pdf
+Ardmhor (Barra) - Eriskay,ardmhor-barra-eriskay,2024-01-01,,268,227,0,0,41,224,3,84.7,98.7,https://corporate.calmac.co.uk/media/jaej0mhr/ardmhor-eriskay.pdf
+Ardmhor (Barra) - Eriskay,ardmhor-barra-eriskay,2024-02-01,,266,242,4,0,28,232,6,89.5,97.5,https://corporate.calmac.co.uk/media/jaej0mhr/ardmhor-eriskay.pdf
+Ardmhor (Barra) - Eriskay,ardmhor-barra-eriskay,2024-03-01,,284,264,6,0,26,251,7,90.8,97.3,https://corporate.calmac.co.uk/media/jaej0mhr/ardmhor-eriskay.pdf
+Ardmhor (Barra) - Eriskay,ardmhor-barra-eriskay,2024-04-01,,294,272,0,0,22,271,1,92.5,99.6,https://corporate.calmac.co.uk/media/jaej0mhr/ardmhor-eriskay.pdf
+Ardmhor (Barra) - Eriskay,ardmhor-barra-eriskay,2024-05-01,,308,304,0,0,4,298,6,98.7,98.0,https://corporate.calmac.co.uk/media/jaej0mhr/ardmhor-eriskay.pdf
+Ardmhor (Barra) - Eriskay,ardmhor-barra-eriskay,2024-06-01,,296,282,0,0,14,280,2,95.3,99.3,https://corporate.calmac.co.uk/media/jaej0mhr/ardmhor-eriskay.pdf
+Ardmhor (Barra) - Eriskay,ardmhor-barra-eriskay,2024-07-01,,308,296,2,0,14,281,13,95.5,95.6,https://corporate.calmac.co.uk/media/jaej0mhr/ardmhor-eriskay.pdf
+Ardmhor (Barra) - Eriskay,ardmhor-barra-eriskay,2024-08-01,,304,336,48,0,16,288,0,94.7,100.0,https://corporate.calmac.co.uk/media/jaej0mhr/ardmhor-eriskay.pdf
+Ardmhor (Barra) - Eriskay,ardmhor-barra-eriskay,2024-09-01,,296,274,2,0,24,272,0,91.9,100.0,https://corporate.calmac.co.uk/media/jaej0mhr/ardmhor-eriskay.pdf
+Ardmhor (Barra) - Eriskay,ardmhor-barra-eriskay,2024-10-01,,300,245,2,0,57,240,3,81.0,98.8,https://corporate.calmac.co.uk/media/jaej0mhr/ardmhor-eriskay.pdf
+Ardmhor (Barra) - Eriskay,ardmhor-barra-eriskay,2024-11-01,,276,260,18,0,34,239,3,87.7,98.8,https://corporate.calmac.co.uk/media/ajunw121/ardmhor-barra.pdf
+Ardmhor (Barra) - Eriskay,ardmhor-barra-eriskay,2024-12-01,,262,218,16,0,60,197,5,77.1,97.5,https://corporate.calmac.co.uk/media/ajunw121/ardmhor-barra.pdf
+Ardmhor (Barra) - Eriskay,ardmhor-barra-eriskay,2025-01-01,,268,238,0,0,30,234,4,88.8,98.3,https://corporate.calmac.co.uk/media/ajunw121/ardmhor-barra.pdf
+Ardmhor (Barra) - Eriskay,ardmhor-barra-eriskay,2025-02-01,,256,234,40,0,62,190,4,75.8,97.9,https://corporate.calmac.co.uk/media/ajunw121/ardmhor-barra.pdf
+Ardmhor (Barra) - Eriskay,ardmhor-barra-eriskay,2025-03-01,,284,282,47,0,49,229,6,82.7,97.4,https://corporate.calmac.co.uk/media/ajunw121/ardmhor-barra.pdf
+Ardmhor (Barra) - Eriskay,ardmhor-barra-eriskay,2025-04-01,,296,342,48,0,2,290,4,99.3,98.6,https://corporate.calmac.co.uk/media/ajunw121/ardmhor-barra.pdf
+Ardmhor (Barra) - Eriskay,ardmhor-barra-eriskay,2025-05-01,,308,362,60,0,6,302,0,98.1,100.0,https://corporate.calmac.co.uk/media/ajunw121/ardmhor-barra.pdf
+Ardmhor (Barra) - Eriskay,ardmhor-barra-eriskay,2025-06-01,,294,288,8,0,14,279,1,95.2,99.6,https://corporate.calmac.co.uk/media/ajunw121/ardmhor-barra.pdf
+Ardmhor (Barra) - Eriskay,ardmhor-barra-eriskay,2025-07-01,,304,322,18,0,0,297,7,100.0,97.7,https://corporate.calmac.co.uk/media/ajunw121/ardmhor-barra.pdf
+Ardmhor (Barra) - Eriskay,ardmhor-barra-eriskay,2025-08-01,,308,274,2,0,36,269,3,88.3,98.9,https://corporate.calmac.co.uk/media/iq2affkx/ardmhor-eriskay.pdf
+Ardmhor (Barra) - Eriskay,ardmhor-barra-eriskay,2025-09-01,,298,244,0,0,54,244,0,81.9,100.0,https://corporate.calmac.co.uk/media/iq2affkx/ardmhor-eriskay.pdf
+Ardmhor (Barra) - Eriskay,ardmhor-barra-eriskay,2025-10-01,,298,264,0,0,34,256,8,88.6,97.0,https://corporate.calmac.co.uk/media/iq2affkx/ardmhor-eriskay.pdf
+Ardmhor (Barra) - Eriskay,ardmhor-barra-eriskay,2025-11-01,,270,254,6,0,22,246,2,91.9,99.2,https://corporate.calmac.co.uk/media/iq2affkx/ardmhor-eriskay.pdf
+Ardmhor (Barra) - Eriskay,ardmhor-barra-eriskay,2025-12-01,South Uist,268,194,2,0,76,189,3,71.64,98.44,https://corporate.calmac.co.uk/media/1wpklqbn/south-uist.pdf
+Ardmhor (Barra) - Eriskay,ardmhor-barra-eriskay,2026-01-01,South Uist,268,236,14,0,46,220,2,82.84,99.1,https://corporate.calmac.co.uk/media/1wpklqbn/south-uist.pdf
+Ardmhor (Barra) - Eriskay,ardmhor-barra-eriskay,2026-02-01,South Uist,256,272,30,0,14,242,0,94.53,100.0,https://corporate.calmac.co.uk/media/1wpklqbn/south-uist.pdf
+Ardmhor (Barra) - Eriskay,ardmhor-barra-eriskay,2026-03-01,South Uist,286,261,34,0,59,218,9,79.37,96.04,https://corporate.calmac.co.uk/media/1wpklqbn/south-uist.pdf
+Ardmhor (Barra) - Eriskay,ardmhor-barra-eriskay,2026-04-01,South Uist,378,358,28,0,48,321,9,87.3,97.27,https://corporate.calmac.co.uk/media/1wpklqbn/south-uist.pdf
+Ardmhor (Barra) - Eriskay,ardmhor-barra-eriskay,2026-05-01,South Uist,456,464,24,0,16,420,20,96.49,95.45,https://corporate.calmac.co.uk/media/1wpklqbn/south-uist.pdf
+Ardmhor (Barra) - Eriskay,ardmhor-barra-eriskay,2026-06-01,South Uist,386,362,16,0,40,334,12,89.64,96.53,https://corporate.calmac.co.uk/media/1wpklqbn/south-uist.pdf
+Ardmhor (Barra) - Eriskay,ardmhor-barra-eriskay,2026-07-01,South Uist,310,316,26,0,20,258,32,93.55,88.97,https://corporate.calmac.co.uk/media/1wpklqbn/south-uist.pdf
+Ardmhor (Barra) - Eriskay,ardmhor-barra-eriskay,2026-08-01,South Uist,310,296,10,0,24,268,18,92.26,93.71,https://corporate.calmac.co.uk/media/1wpklqbn/south-uist.pdf
+Ardmhor (Barra) - Eriskay,ardmhor-barra-eriskay,2026-09-01,South Uist,300,246,8,0,62,225,13,79.33,94.54,https://corporate.calmac.co.uk/media/1wpklqbn/south-uist.pdf
+Ardmhor (Barra) - Eriskay,ardmhor-barra-eriskay,2026-10-01,South Uist,304,238,4,0,70,230,4,76.97,98.29,https://corporate.calmac.co.uk/media/1wpklqbn/south-uist.pdf
+Ardmhor (Barra) - Eriskay,ardmhor-barra-eriskay,2026-11-01,South Uist,270,270,38,0,38,228,4,85.93,98.28,https://corporate.calmac.co.uk/media/1wpklqbn/south-uist.pdf
+Ardrossan - Brodick,ardrossan-brodick,2023-11-01,,292,250,5,0,47,191,54,83.9,78.0,https://corporate.calmac.co.uk/media/ocbgbyhr/ardrossan-brodick.pdf
+Ardrossan - Brodick,ardrossan-brodick,2023-12-01,,283,220,0,0,63,182,38,77.7,82.7,https://corporate.calmac.co.uk/media/ocbgbyhr/ardrossan-brodick.pdf
+Ardrossan - Brodick,ardrossan-brodick,2024-01-01,,291,304,85,6,72,151,68,75.3,68.9,https://corporate.calmac.co.uk/media/ocbgbyhr/ardrossan-brodick.pdf
+Ardrossan - Brodick,ardrossan-brodick,2024-02-01,,282,223,32,25,91,76,115,67.7,39.8,https://corporate.calmac.co.uk/media/ocbgbyhr/ardrossan-brodick.pdf
+Ardrossan - Brodick,ardrossan-brodick,2024-03-01,,316,267,12,12,61,150,105,80.7,58.8,https://corporate.calmac.co.uk/media/ocbgbyhr/ardrossan-brodick.pdf
+Ardrossan - Brodick,ardrossan-brodick,2024-04-01,,428,360,7,9,75,242,111,82.5,68.6,https://corporate.calmac.co.uk/media/ocbgbyhr/ardrossan-brodick.pdf
+Ardrossan - Brodick,ardrossan-brodick,2024-05-01,,442,428,16,9,30,319,93,93.2,77.4,https://corporate.calmac.co.uk/media/ocbgbyhr/ardrossan-brodick.pdf
+Ardrossan - Brodick,ardrossan-brodick,2024-06-01,,430,430,7,2,7,354,69,98.4,83.7,https://corporate.calmac.co.uk/media/ocbgbyhr/ardrossan-brodick.pdf
+Ardrossan - Brodick,ardrossan-brodick,2024-07-01,,441,433,11,5,19,276,146,95.7,65.4,https://corporate.calmac.co.uk/media/ocbgbyhr/ardrossan-brodick.pdf
+Ardrossan - Brodick,ardrossan-brodick,2024-08-01,,397,412,60,0,45,190,162,88.7,54.0,https://corporate.calmac.co.uk/media/ocbgbyhr/ardrossan-brodick.pdf
+Ardrossan - Brodick,ardrossan-brodick,2024-09-01,,291,370,140,34,61,147,83,79.0,63.9,https://corporate.calmac.co.uk/media/ocbgbyhr/ardrossan-brodick.pdf
+Ardrossan - Brodick,ardrossan-brodick,2024-10-01,,302,370,128,34,60,202,40,80.1,83.5,https://corporate.calmac.co.uk/media/ocbgbyhr/ardrossan-brodick.pdf
+Ardrossan - Brodick,ardrossan-brodick,2024-11-01,,291,385,126,1,32,241,18,89.0,93.1,https://corporate.calmac.co.uk/media/xaej4jhx/ardrossan-brodick.pdf
+Ardrossan - Brodick,ardrossan-brodick,2024-12-01,,283,275,91,15,99,154,30,65.0,83.7,https://corporate.calmac.co.uk/media/xaej4jhx/ardrossan-brodick.pdf
+Ardrossan - Brodick,ardrossan-brodick,2025-01-01,,386,346,5,4,45,310,31,88.3,90.9,https://corporate.calmac.co.uk/media/xaej4jhx/ardrossan-brodick.pdf
+Ardrossan - Brodick,ardrossan-brodick,2025-02-01,,282,235,0,0,47,192,43,83.3,81.7,https://corporate.calmac.co.uk/media/xaej4jhx/ardrossan-brodick.pdf
+Ardrossan - Brodick,ardrossan-brodick,2025-03-01,,362,327,0,0,35,298,29,90.3,91.1,https://corporate.calmac.co.uk/media/xaej4jhx/ardrossan-brodick.pdf
+Ardrossan - Brodick,ardrossan-brodick,2025-04-01,,350,342,0,0,8,284,58,97.7,83.0,https://corporate.calmac.co.uk/media/xaej4jhx/ardrossan-brodick.pdf
+Ardrossan - Brodick,ardrossan-brodick,2025-05-01,,356,355,0,0,1,305,50,99.7,85.9,https://corporate.calmac.co.uk/media/xaej4jhx/ardrossan-brodick.pdf
+Ardrossan - Brodick,ardrossan-brodick,2025-06-01,,342,335,0,0,7,317,18,98.0,94.6,https://corporate.calmac.co.uk/media/xaej4jhx/ardrossan-brodick.pdf
+Ardrossan - Brodick,ardrossan-brodick,2025-07-01,,423,386,1,0,38,313,72,91.0,81.3,https://corporate.calmac.co.uk/media/xaej4jhx/ardrossan-brodick.pdf
+Ardrossan - Brodick,ardrossan-brodick,2025-08-01,,354,327,2,0,29,298,27,91.8,91.7,https://corporate.calmac.co.uk/media/q1pdo0ah/ardrossan-brodick.pdf
+Ardrossan - Brodick,ardrossan-brodick,2025-09-01,,333,333,2,0,2,270,61,99.4,81.6,https://corporate.calmac.co.uk/media/q1pdo0ah/ardrossan-brodick.pdf
+Ardrossan - Brodick,ardrossan-brodick,2025-10-01,,472,384,0,3,88,333,51,81.4,86.7,https://corporate.calmac.co.uk/media/q1pdo0ah/ardrossan-brodick.pdf
+Ardrossan - Brodick,ardrossan-brodick,2025-11-01,,420,351,33,4,102,269,49,75.7,84.6,https://corporate.calmac.co.uk/media/q1pdo0ah/ardrossan-brodick.pdf
 Ardrossan - Brodick,ardrossan-brodick,2025-12-01,Arran,403,337,36,11,102,247,54,74.69,82.06,https://corporate.calmac.co.uk/media/vtgbyvgb/arran.pdf
 Ardrossan - Brodick,ardrossan-brodick,2026-01-01,Arran,195,246,89,1,38,124,33,80.51,78.98,https://corporate.calmac.co.uk/media/vtgbyvgb/arran.pdf
 Ardrossan - Brodick,ardrossan-brodick,2026-02-01,Arran,416,282,49,51,183,145,88,56.01,62.23,https://corporate.calmac.co.uk/media/vtgbyvgb/arran.pdf
@@ -23,6 +73,31 @@ Ardrossan - Brodick,ardrossan-brodick,2026-08-01,Arran,478,435,2,9,45,340,93,90.
 Ardrossan - Brodick,ardrossan-brodick,2026-09-01,Arran,460,288,3,57,175,192,93,61.96,67.37,https://corporate.calmac.co.uk/media/vtgbyvgb/arran.pdf
 Ardrossan - Brodick,ardrossan-brodick,2026-10-01,Arran,474,345,1,21,130,291,53,72.57,84.59,https://corporate.calmac.co.uk/media/vtgbyvgb/arran.pdf
 Ardrossan - Brodick,ardrossan-brodick,2026-11-01,Arran,446,340,1,10,107,320,19,76.01,94.4,https://corporate.calmac.co.uk/media/vtgbyvgb/arran.pdf
+Berneray - Leverburgh,berneray-leverburgh,2023-11-01,,154,88,0,0,66,24,64,57.1,27.3,https://corporate.calmac.co.uk/media/oyaatk1s/berneray-leverburgh.pdf
+Berneray - Leverburgh,berneray-leverburgh,2023-12-01,,136,60,0,0,76,35,25,44.1,58.3,https://corporate.calmac.co.uk/media/oyaatk1s/berneray-leverburgh.pdf
+Berneray - Leverburgh,berneray-leverburgh,2024-01-01,,122,108,0,0,14,106,2,88.5,98.1,https://corporate.calmac.co.uk/media/oyaatk1s/berneray-leverburgh.pdf
+Berneray - Leverburgh,berneray-leverburgh,2024-02-01,,148,140,0,0,8,116,24,94.6,82.9,https://corporate.calmac.co.uk/media/oyaatk1s/berneray-leverburgh.pdf
+Berneray - Leverburgh,berneray-leverburgh,2024-03-01,,158,164,20,0,14,69,75,91.1,47.9,https://corporate.calmac.co.uk/media/oyaatk1s/berneray-leverburgh.pdf
+Berneray - Leverburgh,berneray-leverburgh,2024-04-01,,210,196,0,0,14,194,2,93.3,99.0,https://corporate.calmac.co.uk/media/oyaatk1s/berneray-leverburgh.pdf
+Berneray - Leverburgh,berneray-leverburgh,2024-05-01,,230,232,2,0,0,226,4,100.0,98.3,https://corporate.calmac.co.uk/media/oyaatk1s/berneray-leverburgh.pdf
+Berneray - Leverburgh,berneray-leverburgh,2024-06-01,,244,244,0,0,0,232,12,100.0,95.1,https://corporate.calmac.co.uk/media/oyaatk1s/berneray-leverburgh.pdf
+Berneray - Leverburgh,berneray-leverburgh,2024-07-01,,258,258,0,0,0,256,2,100.0,99.2,https://corporate.calmac.co.uk/media/oyaatk1s/berneray-leverburgh.pdf
+Berneray - Leverburgh,berneray-leverburgh,2024-08-01,,242,234,0,0,8,233,1,96.7,99.6,https://corporate.calmac.co.uk/media/oyaatk1s/berneray-leverburgh.pdf
+Berneray - Leverburgh,berneray-leverburgh,2024-09-01,,200,187,0,0,13,169,18,93.5,90.4,https://corporate.calmac.co.uk/media/oyaatk1s/berneray-leverburgh.pdf
+Berneray - Leverburgh,berneray-leverburgh,2024-10-01,,168,160,0,0,8,159,1,95.2,99.4,https://corporate.calmac.co.uk/media/oyaatk1s/berneray-leverburgh.pdf
+Berneray - Leverburgh,berneray-leverburgh,2024-11-01,,115,86,13,0,43,50,22,62.6,69.4,https://corporate.calmac.co.uk/media/3ibhm1zf/berneray-leverburgh.pdf
+Berneray - Leverburgh,berneray-leverburgh,2024-12-01,,118,104,6,0,20,89,9,83.1,90.8,https://corporate.calmac.co.uk/media/3ibhm1zf/berneray-leverburgh.pdf
+Berneray - Leverburgh,berneray-leverburgh,2025-01-01,,118,114,0,0,4,109,5,96.6,95.6,https://corporate.calmac.co.uk/media/3ibhm1zf/berneray-leverburgh.pdf
+Berneray - Leverburgh,berneray-leverburgh,2025-02-01,,148,108,0,0,40,95,13,73.0,88.0,https://corporate.calmac.co.uk/media/3ibhm1zf/berneray-leverburgh.pdf
+Berneray - Leverburgh,berneray-leverburgh,2025-03-01,,156,160,0,0,4,150,2,97.4,98.7,https://corporate.calmac.co.uk/media/3ibhm1zf/berneray-leverburgh.pdf
+Berneray - Leverburgh,berneray-leverburgh,2025-04-01,,210,206,0,0,4,160,46,98.1,77.7,https://corporate.calmac.co.uk/media/3ibhm1zf/berneray-leverburgh.pdf
+Berneray - Leverburgh,berneray-leverburgh,2025-05-01,,234,228,0,0,6,174,54,97.4,76.3,https://corporate.calmac.co.uk/media/3ibhm1zf/berneray-leverburgh.pdf
+Berneray - Leverburgh,berneray-leverburgh,2025-06-01,,252,234,8,0,26,149,77,89.7,65.9,https://corporate.calmac.co.uk/media/3ibhm1zf/berneray-leverburgh.pdf
+Berneray - Leverburgh,berneray-leverburgh,2025-07-01,,260,260,0,0,0,257,3,100.0,98.8,https://corporate.calmac.co.uk/media/3ibhm1zf/berneray-leverburgh.pdf
+Berneray - Leverburgh,berneray-leverburgh,2025-08-01,,244,234,2,0,12,226,6,95.1,97.4,https://corporate.calmac.co.uk/media/o12hxpz4/berneray-leverburgh.pdf
+Berneray - Leverburgh,berneray-leverburgh,2025-09-01,,206,198,0,0,8,184,14,96.1,92.9,https://corporate.calmac.co.uk/media/o12hxpz4/berneray-leverburgh.pdf
+Berneray - Leverburgh,berneray-leverburgh,2025-10-01,,176,166,0,0,10,153,13,94.3,92.2,https://corporate.calmac.co.uk/media/o12hxpz4/berneray-leverburgh.pdf
+Berneray - Leverburgh,berneray-leverburgh,2025-11-01,,118,112,0,0,6,109,3,94.9,97.3,https://corporate.calmac.co.uk/media/o12hxpz4/berneray-leverburgh.pdf
 Berneray - Leverburgh,berneray-leverburgh,2025-12-01,Harris and North Uist,116,110,2,0,8,104,4,93.1,96.3,https://corporate.calmac.co.uk/media/0zgf4jbo/harrisnorth-uist.pdf
 Berneray - Leverburgh,berneray-leverburgh,2026-01-01,Harris and North Uist,120,112,0,0,8,112,0,93.33,100.0,https://corporate.calmac.co.uk/media/0zgf4jbo/harrisnorth-uist.pdf
 Berneray - Leverburgh,berneray-leverburgh,2026-02-01,Harris and North Uist,138,138,0,0,0,138,0,100.0,100.0,https://corporate.calmac.co.uk/media/0zgf4jbo/harrisnorth-uist.pdf
@@ -35,6 +110,23 @@ Berneray - Leverburgh,berneray-leverburgh,2026-08-01,Harris and North Uist,248,1
 Berneray - Leverburgh,berneray-leverburgh,2026-09-01,Harris and North Uist,212,82,82,0,212,0,0,0.0,100.0,https://corporate.calmac.co.uk/media/0zgf4jbo/harrisnorth-uist.pdf
 Berneray - Leverburgh,berneray-leverburgh,2026-10-01,Harris and North Uist,190,128,12,0,74,60,56,61.05,51.72,https://corporate.calmac.co.uk/media/0zgf4jbo/harrisnorth-uist.pdf
 Berneray - Leverburgh,berneray-leverburgh,2026-11-01,Harris and North Uist,116,108,0,0,8,108,0,93.1,100.0,https://corporate.calmac.co.uk/media/0zgf4jbo/harrisnorth-uist.pdf
+Claonaig - Lochranza,claonaig-lochranza,2024-03-01,,52,356,304,0,0,52,0,100.0,100.0,https://corporate.calmac.co.uk/media/5ibbwlpa/claonaig-lochranza.pdf
+Claonaig - Lochranza,claonaig-lochranza,2024-04-01,,507,481,8,1,34,428,45,93.3,90.5,https://corporate.calmac.co.uk/media/5ibbwlpa/claonaig-lochranza.pdf
+Claonaig - Lochranza,claonaig-lochranza,2024-05-01,,530,530,0,0,0,521,9,100.0,98.3,https://corporate.calmac.co.uk/media/5ibbwlpa/claonaig-lochranza.pdf
+Claonaig - Lochranza,claonaig-lochranza,2024-06-01,,512,512,0,0,0,483,29,100.0,94.3,https://corporate.calmac.co.uk/media/5ibbwlpa/claonaig-lochranza.pdf
+Claonaig - Lochranza,claonaig-lochranza,2024-07-01,,540,540,0,0,0,528,12,100.0,97.8,https://corporate.calmac.co.uk/media/5ibbwlpa/claonaig-lochranza.pdf
+Claonaig - Lochranza,claonaig-lochranza,2024-08-01,,540,532,4,0,12,482,46,97.8,91.3,https://corporate.calmac.co.uk/media/5ibbwlpa/claonaig-lochranza.pdf
+Claonaig - Lochranza,claonaig-lochranza,2024-09-01,,470,474,6,0,2,392,76,99.6,83.8,https://corporate.calmac.co.uk/media/5ibbwlpa/claonaig-lochranza.pdf
+Claonaig - Lochranza,claonaig-lochranza,2024-10-01,,396,396,65,7,65,306,25,83.6,92.4,https://corporate.calmac.co.uk/media/5ibbwlpa/claonaig-lochranza.pdf
+Claonaig - Lochranza,claonaig-lochranza,2025-03-01,,54,219,169,1,4,50,0,92.6,100.0,https://corporate.calmac.co.uk/media/x1bfz0iz/claonaig-lochranza.pdf
+Claonaig - Lochranza,claonaig-lochranza,2025-04-01,,494,494,0,0,0,494,0,100.0,100.0,https://corporate.calmac.co.uk/media/x1bfz0iz/claonaig-lochranza.pdf
+Claonaig - Lochranza,claonaig-lochranza,2025-05-01,,518,518,0,0,0,509,9,100.0,98.3,https://corporate.calmac.co.uk/media/x1bfz0iz/claonaig-lochranza.pdf
+Claonaig - Lochranza,claonaig-lochranza,2025-06-01,,524,524,0,0,0,514,10,100.0,98.1,https://corporate.calmac.co.uk/media/x1bfz0iz/claonaig-lochranza.pdf
+Claonaig - Lochranza,claonaig-lochranza,2025-07-01,,542,548,6,0,0,505,37,100.0,93.2,https://corporate.calmac.co.uk/media/x1bfz0iz/claonaig-lochranza.pdf
+Claonaig - Lochranza,claonaig-lochranza,2025-08-01,,542,511,0,3,31,459,52,94.3,89.8,https://corporate.calmac.co.uk/media/pwwikfzb/claonaig-lochranza.pdf
+Claonaig - Lochranza,claonaig-lochranza,2025-09-01,,480,439,4,5,45,371,64,90.6,85.3,https://corporate.calmac.co.uk/media/pwwikfzb/claonaig-lochranza.pdf
+Claonaig - Lochranza,claonaig-lochranza,2025-10-01,,450,401,0,5,49,389,12,89.1,97.0,https://corporate.calmac.co.uk/media/pwwikfzb/claonaig-lochranza.pdf
+Claonaig - Lochranza,claonaig-lochranza,2025-11-01,,290,258,2,12,34,235,21,88.3,91.8,https://corporate.calmac.co.uk/media/pwwikfzb/claonaig-lochranza.pdf
 Claonaig - Lochranza,claonaig-lochranza,2025-12-01,Arran,280,224,0,10,56,217,7,80.0,96.88,https://corporate.calmac.co.uk/media/vtgbyvgb/arran.pdf
 Claonaig - Lochranza,claonaig-lochranza,2026-01-01,Arran,280,230,0,8,50,211,19,82.14,91.74,https://corporate.calmac.co.uk/media/vtgbyvgb/arran.pdf
 Claonaig - Lochranza,claonaig-lochranza,2026-02-01,Arran,268,213,0,7,55,199,14,79.48,93.43,https://corporate.calmac.co.uk/media/vtgbyvgb/arran.pdf
@@ -47,18 +139,68 @@ Claonaig - Lochranza,claonaig-lochranza,2026-08-01,Arran,524,528,8,0,4,507,13,99
 Claonaig - Lochranza,claonaig-lochranza,2026-09-01,Arran,462,439,6,6,29,347,86,93.72,80.14,https://corporate.calmac.co.uk/media/vtgbyvgb/arran.pdf
 Claonaig - Lochranza,claonaig-lochranza,2026-10-01,Arran,396,353,2,5,45,317,34,88.64,90.31,https://corporate.calmac.co.uk/media/vtgbyvgb/arran.pdf
 Claonaig - Lochranza,claonaig-lochranza,2026-11-01,Arran,290,281,14,10,23,246,21,92.07,92.13,https://corporate.calmac.co.uk/media/vtgbyvgb/arran.pdf
-Colintraive - Rhubodach,colintraive-rhubodach,2025-12-01,Bute,1848,1793,2,0,57,1791,0,96.92,100.0,https://corporate.calmac.co.uk/media/yxtpyiul/bute.pdf
-Colintraive - Rhubodach,colintraive-rhubodach,2026-01-01,Bute,1848,1712,0,0,136,1709,3,92.64,99.82,https://corporate.calmac.co.uk/media/yxtpyiul/bute.pdf
-Colintraive - Rhubodach,colintraive-rhubodach,2026-02-01,Bute,1744,1680,0,0,64,1679,1,96.33,99.94,https://corporate.calmac.co.uk/media/yxtpyiul/bute.pdf
-Colintraive - Rhubodach,colintraive-rhubodach,2026-03-01,Bute,1924,1903,2,0,23,1901,0,98.8,100.0,https://corporate.calmac.co.uk/media/yxtpyiul/bute.pdf
-Colintraive - Rhubodach,colintraive-rhubodach,2026-04-01,Bute,1872,1840,0,0,32,1840,0,98.29,100.0,https://corporate.calmac.co.uk/media/yxtpyiul/bute.pdf
-Colintraive - Rhubodach,colintraive-rhubodach,2026-05-01,Bute,1924,1928,4,0,0,1924,0,100.0,100.0,https://corporate.calmac.co.uk/media/yxtpyiul/bute.pdf
-Colintraive - Rhubodach,colintraive-rhubodach,2026-06-01,Bute,1872,1868,0,0,4,1868,0,99.79,100.0,https://corporate.calmac.co.uk/media/yxtpyiul/bute.pdf
-Colintraive - Rhubodach,colintraive-rhubodach,2026-07-01,Bute,1936,1928,0,0,8,1927,1,99.59,99.95,https://corporate.calmac.co.uk/media/yxtpyiul/bute.pdf
-Colintraive - Rhubodach,colintraive-rhubodach,2026-08-01,Bute,1924,1918,0,0,6,1918,0,99.69,100.0,https://corporate.calmac.co.uk/media/yxtpyiul/bute.pdf
-Colintraive - Rhubodach,colintraive-rhubodach,2026-09-01,Bute,1872,1868,4,0,8,1864,0,99.57,100.0,https://corporate.calmac.co.uk/media/yxtpyiul/bute.pdf
-Colintraive - Rhubodach,colintraive-rhubodach,2026-10-01,Bute,1936,1829,92,0,199,1724,13,89.72,99.25,https://corporate.calmac.co.uk/media/yxtpyiul/bute.pdf
-Colintraive - Rhubodach,colintraive-rhubodach,2026-11-01,Bute,1860,1856,2,0,6,1853,1,99.68,99.95,https://corporate.calmac.co.uk/media/yxtpyiul/bute.pdf
+Colintraive - Rhubodach,colintraive-rhubodach,2023-11-01,,1872,1772,0,0,100,1768,4,94.7,99.8,https://corporate.calmac.co.uk/media/0fzpzllb/colintraive-rhubodach.pdf
+Colintraive - Rhubodach,colintraive-rhubodach,2023-12-01,,1836,1660,0,0,176,1660,0,90.4,100.0,https://corporate.calmac.co.uk/media/0fzpzllb/colintraive-rhubodach.pdf
+Colintraive - Rhubodach,colintraive-rhubodach,2024-01-01,,1847,1749,0,0,98,1748,1,94.7,99.9,https://corporate.calmac.co.uk/media/0fzpzllb/colintraive-rhubodach.pdf
+Colintraive - Rhubodach,colintraive-rhubodach,2024-02-01,,1808,1780,0,0,28,1780,0,98.5,100.0,https://corporate.calmac.co.uk/media/0fzpzllb/colintraive-rhubodach.pdf
+Colintraive - Rhubodach,colintraive-rhubodach,2024-03-01,,1924,1916,6,0,14,1910,0,99.3,100.0,https://corporate.calmac.co.uk/media/0fzpzllb/colintraive-rhubodach.pdf
+Colintraive - Rhubodach,colintraive-rhubodach,2024-04-01,,1872,1810,0,0,62,1810,0,96.7,100.0,https://corporate.calmac.co.uk/media/0fzpzllb/colintraive-rhubodach.pdf
+Colintraive - Rhubodach,colintraive-rhubodach,2024-05-01,,1936,1892,4,0,48,1888,0,97.5,100.0,https://corporate.calmac.co.uk/media/0fzpzllb/colintraive-rhubodach.pdf
+Colintraive - Rhubodach,colintraive-rhubodach,2024-06-01,,1860,1858,4,0,6,1854,0,99.7,100.0,https://corporate.calmac.co.uk/media/0fzpzllb/colintraive-rhubodach.pdf
+Colintraive - Rhubodach,colintraive-rhubodach,2024-07-01,,1936,1942,6,0,0,1936,0,100.0,100.0,https://corporate.calmac.co.uk/media/0fzpzllb/colintraive-rhubodach.pdf
+Colintraive - Rhubodach,colintraive-rhubodach,2024-08-01,,1936,1940,8,0,4,1930,2,99.8,99.9,https://corporate.calmac.co.uk/media/0fzpzllb/colintraive-rhubodach.pdf
+Colintraive - Rhubodach,colintraive-rhubodach,2024-09-01,,1860,1862,2,0,0,1860,0,100.0,100.0,https://corporate.calmac.co.uk/media/0fzpzllb/colintraive-rhubodach.pdf
+Colintraive - Rhubodach,colintraive-rhubodach,2024-10-01,,1936,1866,0,0,70,1866,0,96.4,100.0,https://corporate.calmac.co.uk/media/0fzpzllb/colintraive-rhubodach.pdf
+Colintraive - Rhubodach,colintraive-rhubodach,2024-11-01,,1872,1828,0,0,44,1828,0,97.6,100.0,https://corporate.calmac.co.uk/media/iz5kjyhv/colintraive-rhubodach.pdf
+Colintraive - Rhubodach,colintraive-rhubodach,2024-12-01,,1836,1716,6,0,126,1710,0,93.1,100.0,https://corporate.calmac.co.uk/media/iz5kjyhv/colintraive-rhubodach.pdf
+Colintraive - Rhubodach,colintraive-rhubodach,2025-01-01,,1848,1716,0,0,132,1716,0,92.9,100.0,https://corporate.calmac.co.uk/media/iz5kjyhv/colintraive-rhubodach.pdf
+Colintraive - Rhubodach,colintraive-rhubodach,2025-02-01,,1744,1680,0,0,64,1680,0,96.3,100.0,https://corporate.calmac.co.uk/media/iz5kjyhv/colintraive-rhubodach.pdf
+Colintraive - Rhubodach,colintraive-rhubodach,2025-03-01,,1924,1913,0,0,11,1913,0,99.4,100.0,https://corporate.calmac.co.uk/media/iz5kjyhv/colintraive-rhubodach.pdf
+Colintraive - Rhubodach,colintraive-rhubodach,2025-04-01,,1872,1862,0,0,10,1862,0,99.5,100.0,https://corporate.calmac.co.uk/media/iz5kjyhv/colintraive-rhubodach.pdf
+Colintraive - Rhubodach,colintraive-rhubodach,2025-05-01,,1936,1938,2,0,0,1936,0,100.0,100.0,https://corporate.calmac.co.uk/media/iz5kjyhv/colintraive-rhubodach.pdf
+Colintraive - Rhubodach,colintraive-rhubodach,2025-06-01,,1860,1860,4,0,4,1856,0,99.8,100.0,https://corporate.calmac.co.uk/media/iz5kjyhv/colintraive-rhubodach.pdf
+Colintraive - Rhubodach,colintraive-rhubodach,2025-07-01,,1936,1934,0,0,2,1932,2,99.9,99.9,https://corporate.calmac.co.uk/media/iz5kjyhv/colintraive-rhubodach.pdf
+Colintraive - Rhubodach,colintraive-rhubodach,2025-08-01,,1924,1896,0,0,28,1895,1,98.5,99.9,https://corporate.calmac.co.uk/media/4celldo2/colintraive-rhubodach.pdf
+Colintraive - Rhubodach,colintraive-rhubodach,2025-09-01,,1872,1858,0,0,14,1858,0,99.3,100.0,https://corporate.calmac.co.uk/media/4celldo2/colintraive-rhubodach.pdf
+Colintraive - Rhubodach,colintraive-rhubodach,2025-10-01,,1936,1372,0,0,564,1360,12,70.9,99.1,https://corporate.calmac.co.uk/media/4celldo2/colintraive-rhubodach.pdf
+Colintraive - Rhubodach,colintraive-rhubodach,2025-11-01,,1860,1704,2,0,158,1702,0,91.5,100.0,https://corporate.calmac.co.uk/media/4celldo2/colintraive-rhubodach.pdf
+Colintraive - Rhubodach,colintraive-rhubodach,2025-12-01,Cowal,1848,1793,2,0,57,1791,0,96.92,100.0,https://corporate.calmac.co.uk/media/qmnfzatz/cowal.pdf
+Colintraive - Rhubodach,colintraive-rhubodach,2026-01-01,Cowal,1848,1712,0,0,136,1709,3,92.64,99.82,https://corporate.calmac.co.uk/media/qmnfzatz/cowal.pdf
+Colintraive - Rhubodach,colintraive-rhubodach,2026-02-01,Cowal,1744,1680,0,0,64,1679,1,96.33,99.94,https://corporate.calmac.co.uk/media/qmnfzatz/cowal.pdf
+Colintraive - Rhubodach,colintraive-rhubodach,2026-03-01,Cowal,1924,1903,2,0,23,1901,0,98.8,100.0,https://corporate.calmac.co.uk/media/qmnfzatz/cowal.pdf
+Colintraive - Rhubodach,colintraive-rhubodach,2026-04-01,Cowal,1872,1840,0,0,32,1840,0,98.29,100.0,https://corporate.calmac.co.uk/media/qmnfzatz/cowal.pdf
+Colintraive - Rhubodach,colintraive-rhubodach,2026-05-01,Cowal,1924,1928,4,0,0,1924,0,100.0,100.0,https://corporate.calmac.co.uk/media/qmnfzatz/cowal.pdf
+Colintraive - Rhubodach,colintraive-rhubodach,2026-06-01,Cowal,1872,1868,0,0,4,1868,0,99.79,100.0,https://corporate.calmac.co.uk/media/qmnfzatz/cowal.pdf
+Colintraive - Rhubodach,colintraive-rhubodach,2026-07-01,Cowal,1936,1928,0,0,8,1927,1,99.59,99.95,https://corporate.calmac.co.uk/media/qmnfzatz/cowal.pdf
+Colintraive - Rhubodach,colintraive-rhubodach,2026-08-01,Cowal,1924,1918,0,0,6,1918,0,99.69,100.0,https://corporate.calmac.co.uk/media/qmnfzatz/cowal.pdf
+Colintraive - Rhubodach,colintraive-rhubodach,2026-09-01,Cowal,1872,1868,4,0,8,1864,0,99.57,100.0,https://corporate.calmac.co.uk/media/qmnfzatz/cowal.pdf
+Colintraive - Rhubodach,colintraive-rhubodach,2026-10-01,Cowal,1936,1829,92,0,199,1724,13,89.72,99.25,https://corporate.calmac.co.uk/media/qmnfzatz/cowal.pdf
+Colintraive - Rhubodach,colintraive-rhubodach,2026-11-01,Cowal,1860,1856,2,0,6,1853,1,99.68,99.95,https://corporate.calmac.co.uk/media/qmnfzatz/cowal.pdf
+Fionnphort - Iona,fionnphort-iona,2023-11-01,,443,437,0,0,6,428,9,98.6,97.9,https://corporate.calmac.co.uk/media/bbvh2pps/fionnphort-iona.pdf
+Fionnphort - Iona,fionnphort-iona,2023-12-01,,396,319,9,0,86,298,12,78.3,96.1,https://corporate.calmac.co.uk/media/bbvh2pps/fionnphort-iona.pdf
+Fionnphort - Iona,fionnphort-iona,2024-01-01,,438,356,4,0,86,349,3,80.4,99.1,https://corporate.calmac.co.uk/media/bbvh2pps/fionnphort-iona.pdf
+Fionnphort - Iona,fionnphort-iona,2024-02-01,,417,400,8,0,25,362,30,94.0,92.3,https://corporate.calmac.co.uk/media/bbvh2pps/fionnphort-iona.pdf
+Fionnphort - Iona,fionnphort-iona,2024-03-01,,493,481,11,0,23,451,19,95.3,96.0,https://corporate.calmac.co.uk/media/bbvh2pps/fionnphort-iona.pdf
+Fionnphort - Iona,fionnphort-iona,2024-04-01,,904,812,4,0,45,778,18,95.0,97.8,https://corporate.calmac.co.uk/media/bbvh2pps/fionnphort-iona.pdf
+Fionnphort - Iona,fionnphort-iona,2024-05-01,,937,941,7,0,4,900,22,99.6,97.6,https://corporate.calmac.co.uk/media/bbvh2pps/fionnphort-iona.pdf
+Fionnphort - Iona,fionnphort-iona,2024-06-01,,898,887,11,0,13,814,34,98.6,96.1,https://corporate.calmac.co.uk/media/bbvh2pps/fionnphort-iona.pdf
+Fionnphort - Iona,fionnphort-iona,2024-07-01,,935,944,9,0,0,900,32,100.0,96.6,https://corporate.calmac.co.uk/media/bbvh2pps/fionnphort-iona.pdf
+Fionnphort - Iona,fionnphort-iona,2024-08-01,,934,922,9,0,20,881,27,97.9,97.0,https://corporate.calmac.co.uk/media/bbvh2pps/fionnphort-iona.pdf
+Fionnphort - Iona,fionnphort-iona,2024-09-01,,898,883,7,0,10,853,23,98.9,97.4,https://corporate.calmac.co.uk/media/bbvh2pps/fionnphort-iona.pdf
+Fionnphort - Iona,fionnphort-iona,2024-10-01,,759,650,0,0,74,628,14,90.3,97.8,https://corporate.calmac.co.uk/media/bbvh2pps/fionnphort-iona.pdf
+Fionnphort - Iona,fionnphort-iona,2024-11-01,,452,448,23,0,27,414,11,94.0,97.4,https://corporate.calmac.co.uk/media/cbacu2u4/fionnphort-iona.pdf
+Fionnphort - Iona,fionnphort-iona,2024-12-01,,420,340,14,0,94,278,48,77.6,85.3,https://corporate.calmac.co.uk/media/cbacu2u4/fionnphort-iona.pdf
+Fionnphort - Iona,fionnphort-iona,2025-01-01,,469,387,4,0,86,363,20,81.7,94.8,https://corporate.calmac.co.uk/media/cbacu2u4/fionnphort-iona.pdf
+Fionnphort - Iona,fionnphort-iona,2025-02-01,,414,386,14,0,42,342,30,89.9,91.9,https://corporate.calmac.co.uk/media/cbacu2u4/fionnphort-iona.pdf
+Fionnphort - Iona,fionnphort-iona,2025-03-01,,524,530,29,0,17,458,44,96.8,91.2,https://corporate.calmac.co.uk/media/cbacu2u4/fionnphort-iona.pdf
+Fionnphort - Iona,fionnphort-iona,2025-04-01,,903,912,9,0,0,872,26,100.0,97.1,https://corporate.calmac.co.uk/media/cbacu2u4/fionnphort-iona.pdf
+Fionnphort - Iona,fionnphort-iona,2025-05-01,,935,934,7,0,8,907,20,99.1,97.8,https://corporate.calmac.co.uk/media/cbacu2u4/fionnphort-iona.pdf
+Fionnphort - Iona,fionnphort-iona,2025-06-01,,902,919,17,0,0,877,25,100.0,97.2,https://corporate.calmac.co.uk/media/cbacu2u4/fionnphort-iona.pdf
+Fionnphort - Iona,fionnphort-iona,2025-07-01,,934,971,47,0,0,892,29,100.0,96.9,https://corporate.calmac.co.uk/media/cbacu2u4/fionnphort-iona.pdf
+Fionnphort - Iona,fionnphort-iona,2025-08-01,,932,916,36,0,26,856,24,97.2,97.3,https://corporate.calmac.co.uk/media/cc0ly2vt/fionnphort-iona.pdf
+Fionnphort - Iona,fionnphort-iona,2025-09-01,,900,899,21,0,16,843,36,98.2,95.9,https://corporate.calmac.co.uk/media/cc0ly2vt/fionnphort-iona.pdf
+Fionnphort - Iona,fionnphort-iona,2025-10-01,,765,699,17,0,59,662,20,92.3,97.1,https://corporate.calmac.co.uk/media/cc0ly2vt/fionnphort-iona.pdf
+Fionnphort - Iona,fionnphort-iona,2025-11-01,,451,513,88,0,26,411,14,94.2,96.7,https://corporate.calmac.co.uk/media/cc0ly2vt/fionnphort-iona.pdf
 Fionnphort - Iona,fionnphort-iona,2025-12-01,Mull,424,353,25,0,96,306,22,77.36,93.29,https://corporate.calmac.co.uk/media/gvvlhyph/mull.pdf
 Fionnphort - Iona,fionnphort-iona,2026-01-01,Mull,410,409,29,0,30,363,17,92.68,95.53,https://corporate.calmac.co.uk/media/gvvlhyph/mull.pdf
 Fionnphort - Iona,fionnphort-iona,2026-02-01,Mull,398,427,35,0,6,377,15,98.49,96.17,https://corporate.calmac.co.uk/media/gvvlhyph/mull.pdf
@@ -71,6 +213,31 @@ Fionnphort - Iona,fionnphort-iona,2026-08-01,Mull,929,963,42,0,2,904,17,99.78,98
 Fionnphort - Iona,fionnphort-iona,2026-09-01,Mull,900,968,70,0,2,898,0,99.78,100.0,https://corporate.calmac.co.uk/media/gvvlhyph/mull.pdf
 Fionnphort - Iona,fionnphort-iona,2026-10-01,Mull,749,715,54,0,72,661,0,90.39,100.0,https://corporate.calmac.co.uk/media/gvvlhyph/mull.pdf
 Fionnphort - Iona,fionnphort-iona,2026-11-01,Mull,438,467,39,0,10,421,7,97.72,98.36,https://corporate.calmac.co.uk/media/gvvlhyph/mull.pdf
+Fishnish - Lochaline,fishnish-lochaline,2023-11-01,,591,587,4,0,8,581,2,98.6,99.7,https://corporate.calmac.co.uk/media/n04ay3ie/fishnish-lochaline.pdf
+Fishnish - Lochaline,fishnish-lochaline,2023-12-01,,560,539,0,0,21,539,0,96.3,100.0,https://corporate.calmac.co.uk/media/n04ay3ie/fishnish-lochaline.pdf
+Fishnish - Lochaline,fishnish-lochaline,2024-01-01,,577,571,0,0,6,571,0,99.0,100.0,https://corporate.calmac.co.uk/media/n04ay3ie/fishnish-lochaline.pdf
+Fishnish - Lochaline,fishnish-lochaline,2024-02-01,,574,571,1,0,4,567,3,99.3,99.5,https://corporate.calmac.co.uk/media/n04ay3ie/fishnish-lochaline.pdf
+Fishnish - Lochaline,fishnish-lochaline,2024-03-01,,626,668,51,2,9,568,49,98.6,92.1,https://corporate.calmac.co.uk/media/n04ay3ie/fishnish-lochaline.pdf
+Fishnish - Lochaline,fishnish-lochaline,2024-04-01,,800,809,11,0,2,785,13,99.8,98.4,https://corporate.calmac.co.uk/media/n04ay3ie/fishnish-lochaline.pdf
+Fishnish - Lochaline,fishnish-lochaline,2024-05-01,,828,852,26,0,2,804,22,99.8,97.3,https://corporate.calmac.co.uk/media/n04ay3ie/fishnish-lochaline.pdf
+Fishnish - Lochaline,fishnish-lochaline,2024-06-01,,790,786,2,0,6,782,2,99.2,99.7,https://corporate.calmac.co.uk/media/n04ay3ie/fishnish-lochaline.pdf
+Fishnish - Lochaline,fishnish-lochaline,2024-07-01,,828,832,4,0,0,815,13,100.0,98.4,https://corporate.calmac.co.uk/media/n04ay3ie/fishnish-lochaline.pdf
+Fishnish - Lochaline,fishnish-lochaline,2024-08-01,,828,836,8,0,0,794,34,100.0,95.9,https://corporate.calmac.co.uk/media/n04ay3ie/fishnish-lochaline.pdf
+Fishnish - Lochaline,fishnish-lochaline,2024-09-01,,790,786,2,0,6,715,69,99.2,91.2,https://corporate.calmac.co.uk/media/n04ay3ie/fishnish-lochaline.pdf
+Fishnish - Lochaline,fishnish-lochaline,2024-10-01,,722,731,37,0,28,692,2,96.1,99.7,https://corporate.calmac.co.uk/media/n04ay3ie/fishnish-lochaline.pdf
+Fishnish - Lochaline,fishnish-lochaline,2024-11-01,,594,584,0,0,10,579,5,98.3,99.1,https://corporate.calmac.co.uk/media/s3catehk/fishnish-lochaline.pdf
+Fishnish - Lochaline,fishnish-lochaline,2024-12-01,,562,527,0,0,35,518,9,93.8,98.3,https://corporate.calmac.co.uk/media/s3catehk/fishnish-lochaline.pdf
+Fishnish - Lochaline,fishnish-lochaline,2025-01-01,,578,554,2,0,26,550,2,95.5,99.6,https://corporate.calmac.co.uk/media/s3catehk/fishnish-lochaline.pdf
+Fishnish - Lochaline,fishnish-lochaline,2025-02-01,,552,542,0,0,10,527,15,98.2,97.2,https://corporate.calmac.co.uk/media/s3catehk/fishnish-lochaline.pdf
+Fishnish - Lochaline,fishnish-lochaline,2025-03-01,,632,638,6,0,0,628,4,100.0,99.4,https://corporate.calmac.co.uk/media/s3catehk/fishnish-lochaline.pdf
+Fishnish - Lochaline,fishnish-lochaline,2025-04-01,,800,800,2,0,2,767,31,99.8,96.1,https://corporate.calmac.co.uk/media/s3catehk/fishnish-lochaline.pdf
+Fishnish - Lochaline,fishnish-lochaline,2025-05-01,,828,806,4,0,26,722,80,96.9,90.0,https://corporate.calmac.co.uk/media/s3catehk/fishnish-lochaline.pdf
+Fishnish - Lochaline,fishnish-lochaline,2025-06-01,,790,792,2,0,0,780,10,100.0,98.7,https://corporate.calmac.co.uk/media/s3catehk/fishnish-lochaline.pdf
+Fishnish - Lochaline,fishnish-lochaline,2025-07-01,,828,886,64,0,6,759,63,99.3,92.3,https://corporate.calmac.co.uk/media/s3catehk/fishnish-lochaline.pdf
+Fishnish - Lochaline,fishnish-lochaline,2025-08-01,,818,802,4,0,20,771,27,97.6,96.6,https://corporate.calmac.co.uk/media/1z2jdb1g/fishnish-lochaline.pdf
+Fishnish - Lochaline,fishnish-lochaline,2025-09-01,,800,792,0,0,8,737,55,99.0,93.1,https://corporate.calmac.co.uk/media/1z2jdb1g/fishnish-lochaline.pdf
+Fishnish - Lochaline,fishnish-lochaline,2025-10-01,,718,760,64,0,22,605,91,96.9,86.9,https://corporate.calmac.co.uk/media/1z2jdb1g/fishnish-lochaline.pdf
+Fishnish - Lochaline,fishnish-lochaline,2025-11-01,,580,574,0,0,6,570,4,99.0,99.3,https://corporate.calmac.co.uk/media/1z2jdb1g/fishnish-lochaline.pdf
 Fishnish - Lochaline,fishnish-lochaline,2025-12-01,Mull,578,564,2,0,16,562,0,97.23,100.0,https://corporate.calmac.co.uk/media/gvvlhyph/mull.pdf
 Fishnish - Lochaline,fishnish-lochaline,2026-01-01,Mull,575,515,2,0,62,498,15,89.22,97.08,https://corporate.calmac.co.uk/media/gvvlhyph/mull.pdf
 Fishnish - Lochaline,fishnish-lochaline,2026-02-01,Mull,552,530,0,0,22,526,4,96.01,99.25,https://corporate.calmac.co.uk/media/gvvlhyph/mull.pdf
@@ -83,6 +250,64 @@ Fishnish - Lochaline,fishnish-lochaline,2026-08-01,Mull,766,756,0,0,10,747,9,98.
 Fishnish - Lochaline,fishnish-lochaline,2026-09-01,Mull,748,740,0,0,8,736,4,98.93,99.46,https://corporate.calmac.co.uk/media/gvvlhyph/mull.pdf
 Fishnish - Lochaline,fishnish-lochaline,2026-10-01,Mull,752,700,10,0,62,681,9,91.76,98.7,https://corporate.calmac.co.uk/media/gvvlhyph/mull.pdf
 Fishnish - Lochaline,fishnish-lochaline,2026-11-01,Mull,582,578,0,0,4,571,7,99.31,98.79,https://corporate.calmac.co.uk/media/gvvlhyph/mull.pdf
+Gallanach - Kerrera,gallanach-kerrera,2023-11-01,,662,821,159,0,0,662,0,100.0,100.0,https://corporate.calmac.co.uk/media/4ksp1fpy/gallanach-kerrera.pdf
+Gallanach - Kerrera,gallanach-kerrera,2023-12-01,,638,748,126,0,16,622,0,97.5,100.0,https://corporate.calmac.co.uk/media/4ksp1fpy/gallanach-kerrera.pdf
+Gallanach - Kerrera,gallanach-kerrera,2024-01-01,,641,714,122,0,49,585,7,92.4,98.8,https://corporate.calmac.co.uk/media/4ksp1fpy/gallanach-kerrera.pdf
+Gallanach - Kerrera,gallanach-kerrera,2024-02-01,,638,804,176,0,10,628,0,98.4,100.0,https://corporate.calmac.co.uk/media/4ksp1fpy/gallanach-kerrera.pdf
+Gallanach - Kerrera,gallanach-kerrera,2024-03-01,,712,712,0,0,0,711,1,100.0,99.9,https://corporate.calmac.co.uk/media/4ksp1fpy/gallanach-kerrera.pdf
+Gallanach - Kerrera,gallanach-kerrera,2024-04-01,,960,928,0,0,32,928,0,96.7,100.0,https://corporate.calmac.co.uk/media/4ksp1fpy/gallanach-kerrera.pdf
+Gallanach - Kerrera,gallanach-kerrera,2024-05-01,,992,990,0,0,2,990,0,99.8,100.0,https://corporate.calmac.co.uk/media/4ksp1fpy/gallanach-kerrera.pdf
+Gallanach - Kerrera,gallanach-kerrera,2024-06-01,,962,940,0,0,22,940,0,97.7,100.0,https://corporate.calmac.co.uk/media/4ksp1fpy/gallanach-kerrera.pdf
+Gallanach - Kerrera,gallanach-kerrera,2024-07-01,,996,845,0,0,151,845,0,84.8,100.0,https://corporate.calmac.co.uk/media/4ksp1fpy/gallanach-kerrera.pdf
+Gallanach - Kerrera,gallanach-kerrera,2024-08-01,,992,992,0,0,0,992,0,100.0,100.0,https://corporate.calmac.co.uk/media/4ksp1fpy/gallanach-kerrera.pdf
+Gallanach - Kerrera,gallanach-kerrera,2024-09-01,,960,952,0,0,8,952,0,99.2,100.0,https://corporate.calmac.co.uk/media/4ksp1fpy/gallanach-kerrera.pdf
+Gallanach - Kerrera,gallanach-kerrera,2024-10-01,,884,852,0,0,32,852,0,96.4,100.0,https://corporate.calmac.co.uk/media/4ksp1fpy/gallanach-kerrera.pdf
+Gallanach - Kerrera,gallanach-kerrera,2024-11-01,,678,670,0,0,8,668,2,98.8,99.7,https://corporate.calmac.co.uk/media/32flc3aj/gallanach-kerrera.pdf
+Gallanach - Kerrera,gallanach-kerrera,2024-12-01,,642,549,0,0,93,549,0,85.5,100.0,https://corporate.calmac.co.uk/media/32flc3aj/gallanach-kerrera.pdf
+Gallanach - Kerrera,gallanach-kerrera,2025-01-01,,651,614,0,0,37,613,1,94.3,99.8,https://corporate.calmac.co.uk/media/32flc3aj/gallanach-kerrera.pdf
+Gallanach - Kerrera,gallanach-kerrera,2025-02-01,,622,603,8,0,27,595,0,95.7,100.0,https://corporate.calmac.co.uk/media/32flc3aj/gallanach-kerrera.pdf
+Gallanach - Kerrera,gallanach-kerrera,2025-03-01,,728,728,0,0,0,728,0,100.0,100.0,https://corporate.calmac.co.uk/media/32flc3aj/gallanach-kerrera.pdf
+Gallanach - Kerrera,gallanach-kerrera,2025-04-01,,970,982,12,0,0,970,0,100.0,100.0,https://corporate.calmac.co.uk/media/32flc3aj/gallanach-kerrera.pdf
+Gallanach - Kerrera,gallanach-kerrera,2025-05-01,,1008,1071,63,0,0,1006,2,100.0,99.8,https://corporate.calmac.co.uk/media/32flc3aj/gallanach-kerrera.pdf
+Gallanach - Kerrera,gallanach-kerrera,2025-06-01,,969,1009,40,0,0,969,0,100.0,100.0,https://corporate.calmac.co.uk/media/32flc3aj/gallanach-kerrera.pdf
+Gallanach - Kerrera,gallanach-kerrera,2025-07-01,,1001,1018,21,0,4,996,1,99.6,99.9,https://corporate.calmac.co.uk/media/32flc3aj/gallanach-kerrera.pdf
+Gallanach - Kerrera,gallanach-kerrera,2025-08-01,,998,965,0,0,33,951,14,96.7,98.5,https://corporate.calmac.co.uk/media/bedomaw4/gallanach-kerrera.pdf
+Gallanach - Kerrera,gallanach-kerrera,2025-09-01,,974,974,0,0,0,974,0,100.0,100.0,https://corporate.calmac.co.uk/media/bedomaw4/gallanach-kerrera.pdf
+Gallanach - Kerrera,gallanach-kerrera,2025-10-01,,880,869,0,0,11,869,0,98.8,100.0,https://corporate.calmac.co.uk/media/bedomaw4/gallanach-kerrera.pdf
+Gallanach - Kerrera,gallanach-kerrera,2025-11-01,,672,724,80,0,28,644,0,95.8,100.0,https://corporate.calmac.co.uk/media/bedomaw4/gallanach-kerrera.pdf
+Gallanach - Kerrera,gallanach-kerrera,2025-12-01,,645,789,174,0,30,615,0,95.3,100.0,https://corporate.calmac.co.uk/media/bedomaw4/gallanach-kerrera.pdf
+Gallanach - Kerrera,gallanach-kerrera,2026-01-01,,647,792,145,0,0,646,1,100.0,99.8,https://corporate.calmac.co.uk/media/bedomaw4/gallanach-kerrera.pdf
+Gallanach - Kerrera,gallanach-kerrera,2026-02-01,,622,745,123,0,0,622,0,100.0,100.0,https://corporate.calmac.co.uk/media/bedomaw4/gallanach-kerrera.pdf
+Gallanach - Kerrera,gallanach-kerrera,2026-03-01,,744,854,158,0,48,692,4,93.5,99.4,https://corporate.calmac.co.uk/media/bedomaw4/gallanach-kerrera.pdf
+Gallanach - Kerrera,gallanach-kerrera,2026-04-01,,973,1238,265,0,0,970,3,100.0,99.7,https://corporate.calmac.co.uk/media/bedomaw4/gallanach-kerrera.pdf
+Gallanach - Kerrera,gallanach-kerrera,2026-05-01,,1004,1358,364,0,10,989,5,99.0,99.5,https://corporate.calmac.co.uk/media/bedomaw4/gallanach-kerrera.pdf
+Gallanach - Kerrera,gallanach-kerrera,2026-06-01,,977,1211,234,0,0,977,0,100.0,100.0,https://corporate.calmac.co.uk/media/bedomaw4/gallanach-kerrera.pdf
+Gallanach - Kerrera,gallanach-kerrera,2026-07-01,,997,1829,832,0,0,985,12,100.0,98.8,https://corporate.calmac.co.uk/media/bedomaw4/gallanach-kerrera.pdf
+Gourock - Dunoon,gourock-dunoon,2023-11-01,,1438,1317,0,0,121,1317,0,91.6,100.0,https://corporate.calmac.co.uk/media/remizdfr/gourock-dunoon.pdf
+Gourock - Dunoon,gourock-dunoon,2023-12-01,,1605,1224,0,0,381,1224,0,76.3,100.0,https://corporate.calmac.co.uk/media/remizdfr/gourock-dunoon.pdf
+Gourock - Dunoon,gourock-dunoon,2024-01-01,,1632,1365,0,0,267,1365,0,83.6,100.0,https://corporate.calmac.co.uk/media/remizdfr/gourock-dunoon.pdf
+Gourock - Dunoon,gourock-dunoon,2024-02-01,,1474,1225,0,0,249,1225,0,83.1,100.0,https://corporate.calmac.co.uk/media/remizdfr/gourock-dunoon.pdf
+Gourock - Dunoon,gourock-dunoon,2024-03-01,,1325,985,0,0,340,985,0,74.3,100.0,https://corporate.calmac.co.uk/media/remizdfr/gourock-dunoon.pdf
+Gourock - Dunoon,gourock-dunoon,2024-04-01,,1660,1527,0,0,133,1526,1,92.0,99.9,https://corporate.calmac.co.uk/media/remizdfr/gourock-dunoon.pdf
+Gourock - Dunoon,gourock-dunoon,2024-05-01,,1719,1559,0,0,160,1559,0,90.7,100.0,https://corporate.calmac.co.uk/media/remizdfr/gourock-dunoon.pdf
+Gourock - Dunoon,gourock-dunoon,2024-06-01,,1439,1374,0,0,65,1374,0,95.5,100.0,https://corporate.calmac.co.uk/media/remizdfr/gourock-dunoon.pdf
+Gourock - Dunoon,gourock-dunoon,2024-07-01,,1568,1412,0,0,156,1406,6,90.1,99.6,https://corporate.calmac.co.uk/media/remizdfr/gourock-dunoon.pdf
+Gourock - Dunoon,gourock-dunoon,2024-08-01,,1607,1525,14,0,96,1508,3,94.0,99.8,https://corporate.calmac.co.uk/media/remizdfr/gourock-dunoon.pdf
+Gourock - Dunoon,gourock-dunoon,2024-09-01,,1527,1443,0,0,84,1440,3,94.5,99.8,https://corporate.calmac.co.uk/media/remizdfr/gourock-dunoon.pdf
+Gourock - Dunoon,gourock-dunoon,2024-10-01,,1406,1150,0,0,256,1138,12,81.8,99.0,https://corporate.calmac.co.uk/media/remizdfr/gourock-dunoon.pdf
+Gourock - Dunoon,gourock-dunoon,2024-11-01,,1385,1221,0,0,164,1221,0,88.2,100.0,https://corporate.calmac.co.uk/media/klof3vwu/gourock-dunoon.pdf
+Gourock - Dunoon,gourock-dunoon,2024-12-01,,1497,1241,0,0,256,1239,2,82.9,99.8,https://corporate.calmac.co.uk/media/klof3vwu/gourock-dunoon.pdf
+Gourock - Dunoon,gourock-dunoon,2025-01-01,,1525,1096,0,0,429,1095,1,71.9,99.9,https://corporate.calmac.co.uk/media/klof3vwu/gourock-dunoon.pdf
+Gourock - Dunoon,gourock-dunoon,2025-02-01,,1104,914,0,0,190,912,2,82.8,99.8,https://corporate.calmac.co.uk/media/klof3vwu/gourock-dunoon.pdf
+Gourock - Dunoon,gourock-dunoon,2025-03-01,,1057,899,0,0,158,898,1,85.1,99.9,https://corporate.calmac.co.uk/media/klof3vwu/gourock-dunoon.pdf
+Gourock - Dunoon,gourock-dunoon,2025-04-01,,1546,857,0,0,689,857,0,55.4,100.0,https://corporate.calmac.co.uk/media/klof3vwu/gourock-dunoon.pdf
+Gourock - Dunoon,gourock-dunoon,2025-05-01,,1607,931,0,0,676,929,2,57.9,99.8,https://corporate.calmac.co.uk/media/klof3vwu/gourock-dunoon.pdf
+Gourock - Dunoon,gourock-dunoon,2025-06-01,,1527,868,0,0,659,868,0,56.8,100.0,https://corporate.calmac.co.uk/media/klof3vwu/gourock-dunoon.pdf
+Gourock - Dunoon,gourock-dunoon,2025-07-01,,1600,932,0,0,668,932,0,58.3,100.0,https://corporate.calmac.co.uk/media/klof3vwu/gourock-dunoon.pdf
+Gourock - Dunoon,gourock-dunoon,2025-08-01,,1586,870,2,0,718,828,40,54.7,95.4,https://corporate.calmac.co.uk/media/dvrjxk4l/gourock-dunoon.pdf
+Gourock - Dunoon,gourock-dunoon,2025-09-01,,1546,892,0,0,654,840,52,57.7,94.2,https://corporate.calmac.co.uk/media/dvrjxk4l/gourock-dunoon.pdf
+Gourock - Dunoon,gourock-dunoon,2025-10-01,,1471,853,26,0,644,795,32,56.2,96.1,https://corporate.calmac.co.uk/media/dvrjxk4l/gourock-dunoon.pdf
+Gourock - Dunoon,gourock-dunoon,2025-11-01,,1255,1002,0,0,253,984,18,79.8,98.2,https://corporate.calmac.co.uk/media/dvrjxk4l/gourock-dunoon.pdf
 Gourock - Dunoon,gourock-dunoon,2025-12-01,Cowal,1410,1180,0,0,230,1177,3,83.69,99.75,https://corporate.calmac.co.uk/media/qmnfzatz/cowal.pdf
 Gourock - Dunoon,gourock-dunoon,2026-01-01,Cowal,1425,994,0,0,431,993,1,69.75,99.9,https://corporate.calmac.co.uk/media/qmnfzatz/cowal.pdf
 Gourock - Dunoon,gourock-dunoon,2026-02-01,Cowal,1220,768,0,0,452,768,0,62.95,100.0,https://corporate.calmac.co.uk/media/qmnfzatz/cowal.pdf
@@ -95,6 +320,64 @@ Gourock - Dunoon,gourock-dunoon,2026-08-01,Cowal,1481,1241,0,0,240,1238,3,83.79,
 Gourock - Dunoon,gourock-dunoon,2026-09-01,Cowal,1442,886,0,0,556,884,2,61.44,99.77,https://corporate.calmac.co.uk/media/qmnfzatz/cowal.pdf
 Gourock - Dunoon,gourock-dunoon,2026-10-01,Cowal,1259,735,0,0,524,729,6,58.38,99.18,https://corporate.calmac.co.uk/media/qmnfzatz/cowal.pdf
 Gourock - Dunoon,gourock-dunoon,2026-11-01,Cowal,927,508,0,0,419,508,0,54.8,100.0,https://corporate.calmac.co.uk/media/qmnfzatz/cowal.pdf
+Gourock - Kilcreggan,gourock-kilcreggan,2023-11-01,,668,616,0,0,52,614,2,92.2,99.7,https://corporate.calmac.co.uk/media/lmulrgaa/gourock-kilcreggan.pdf
+Gourock - Kilcreggan,gourock-kilcreggan,2023-12-01,,614,473,0,0,141,470,3,77.0,99.4,https://corporate.calmac.co.uk/media/lmulrgaa/gourock-kilcreggan.pdf
+Gourock - Kilcreggan,gourock-kilcreggan,2024-01-01,,642,578,0,0,64,574,4,90.0,99.3,https://corporate.calmac.co.uk/media/lmulrgaa/gourock-kilcreggan.pdf
+Gourock - Kilcreggan,gourock-kilcreggan,2024-02-01,,642,545,0,0,97,541,4,84.9,99.3,https://corporate.calmac.co.uk/media/lmulrgaa/gourock-kilcreggan.pdf
+Gourock - Kilcreggan,gourock-kilcreggan,2024-03-01,,666,608,0,0,58,607,1,91.3,99.8,https://corporate.calmac.co.uk/media/lmulrgaa/gourock-kilcreggan.pdf
+Gourock - Kilcreggan,gourock-kilcreggan,2024-04-01,,668,626,0,0,42,624,2,93.7,99.7,https://corporate.calmac.co.uk/media/lmulrgaa/gourock-kilcreggan.pdf
+Gourock - Kilcreggan,gourock-kilcreggan,2024-05-01,,694,694,0,0,0,694,0,100.0,100.0,https://corporate.calmac.co.uk/media/lmulrgaa/gourock-kilcreggan.pdf
+Gourock - Kilcreggan,gourock-kilcreggan,2024-06-01,,591,589,0,0,2,589,0,99.7,100.0,https://corporate.calmac.co.uk/media/lmulrgaa/gourock-kilcreggan.pdf
+Gourock - Kilcreggan,gourock-kilcreggan,2024-07-01,,640,640,0,0,0,640,0,100.0,100.0,https://corporate.calmac.co.uk/media/lmulrgaa/gourock-kilcreggan.pdf
+Gourock - Kilcreggan,gourock-kilcreggan,2024-08-01,,638,620,0,0,18,617,3,97.2,99.5,https://corporate.calmac.co.uk/media/lmulrgaa/gourock-kilcreggan.pdf
+Gourock - Kilcreggan,gourock-kilcreggan,2024-09-01,,592,588,0,0,4,588,0,99.3,100.0,https://corporate.calmac.co.uk/media/lmulrgaa/gourock-kilcreggan.pdf
+Gourock - Kilcreggan,gourock-kilcreggan,2024-10-01,,640,635,0,0,5,635,0,99.2,100.0,https://corporate.calmac.co.uk/media/lmulrgaa/gourock-kilcreggan.pdf
+Gourock - Kilcreggan,gourock-kilcreggan,2024-11-01,,614,554,0,0,60,554,0,90.2,100.0,https://corporate.calmac.co.uk/media/xy2ddk4s/gourock-kilcreggan.pdf
+Gourock - Kilcreggan,gourock-kilcreggan,2024-12-01,,568,456,0,0,112,449,7,80.3,98.5,https://corporate.calmac.co.uk/media/xy2ddk4s/gourock-kilcreggan.pdf
+Gourock - Kilcreggan,gourock-kilcreggan,2025-01-01,,592,527,0,0,65,526,1,89.0,99.8,https://corporate.calmac.co.uk/media/xy2ddk4s/gourock-kilcreggan.pdf
+Gourock - Kilcreggan,gourock-kilcreggan,2025-02-01,,568,522,0,0,46,522,0,91.9,100.0,https://corporate.calmac.co.uk/media/xy2ddk4s/gourock-kilcreggan.pdf
+Gourock - Kilcreggan,gourock-kilcreggan,2025-03-01,,614,584,0,0,30,572,12,95.1,97.9,https://corporate.calmac.co.uk/media/xy2ddk4s/gourock-kilcreggan.pdf
+Gourock - Kilcreggan,gourock-kilcreggan,2025-04-01,,616,598,0,0,18,598,0,97.1,100.0,https://corporate.calmac.co.uk/media/xy2ddk4s/gourock-kilcreggan.pdf
+Gourock - Kilcreggan,gourock-kilcreggan,2025-05-01,,638,634,0,0,4,634,0,99.4,100.0,https://corporate.calmac.co.uk/media/xy2ddk4s/gourock-kilcreggan.pdf
+Gourock - Kilcreggan,gourock-kilcreggan,2025-06-01,,592,576,0,0,16,576,0,97.3,100.0,https://corporate.calmac.co.uk/media/xy2ddk4s/gourock-kilcreggan.pdf
+Gourock - Kilcreggan,gourock-kilcreggan,2025-07-01,,640,636,0,0,4,636,0,99.4,100.0,https://corporate.calmac.co.uk/media/xy2ddk4s/gourock-kilcreggan.pdf
+Gourock - Kilcreggan,gourock-kilcreggan,2025-08-01,,614,593,0,0,21,593,0,96.6,100.0,https://corporate.calmac.co.uk/media/ydoi3jyj/gourock-kilcreggan.pdf
+Gourock - Kilcreggan,gourock-kilcreggan,2025-09-01,,616,610,0,0,6,610,0,99.0,100.0,https://corporate.calmac.co.uk/media/ydoi3jyj/gourock-kilcreggan.pdf
+Gourock - Kilcreggan,gourock-kilcreggan,2025-10-01,,640,606,0,0,34,606,0,94.7,100.0,https://corporate.calmac.co.uk/media/ydoi3jyj/gourock-kilcreggan.pdf
+Gourock - Kilcreggan,gourock-kilcreggan,2025-11-01,,590,487,1,0,104,486,0,82.4,100.0,https://corporate.calmac.co.uk/media/ydoi3jyj/gourock-kilcreggan.pdf
+Gourock - Kilcreggan,gourock-kilcreggan,2025-12-01,,592,429,0,0,163,428,1,72.5,99.8,https://corporate.calmac.co.uk/media/ydoi3jyj/gourock-kilcreggan.pdf
+Gourock - Kilcreggan,gourock-kilcreggan,2026-01-01,,590,448,0,0,142,442,6,75.9,98.7,https://corporate.calmac.co.uk/media/ydoi3jyj/gourock-kilcreggan.pdf
+Gourock - Kilcreggan,gourock-kilcreggan,2026-02-01,,568,448,0,0,120,447,1,78.9,99.8,https://corporate.calmac.co.uk/media/ydoi3jyj/gourock-kilcreggan.pdf
+Gourock - Kilcreggan,gourock-kilcreggan,2026-03-01,,616,555,0,0,61,551,4,90.1,99.3,https://corporate.calmac.co.uk/media/ydoi3jyj/gourock-kilcreggan.pdf
+Gourock - Kilcreggan,gourock-kilcreggan,2026-04-01,,616,612,0,0,4,608,4,99.4,99.3,https://corporate.calmac.co.uk/media/ydoi3jyj/gourock-kilcreggan.pdf
+Gourock - Kilcreggan,gourock-kilcreggan,2026-05-01,,614,614,0,0,0,614,0,100.0,100.0,https://corporate.calmac.co.uk/media/ydoi3jyj/gourock-kilcreggan.pdf
+Gourock - Kilcreggan,gourock-kilcreggan,2026-06-01,,616,616,0,0,0,616,0,100.0,100.0,https://corporate.calmac.co.uk/media/ydoi3jyj/gourock-kilcreggan.pdf
+Gourock - Kilcreggan,gourock-kilcreggan,2026-07-01,,640,640,0,0,0,640,0,100.0,100.0,https://corporate.calmac.co.uk/media/ydoi3jyj/gourock-kilcreggan.pdf
+Kennacraig - Islay,kennacraig-islay,2023-11-01,,156,156,0,1,0,150,6,100.0,96.2,https://corporate.calmac.co.uk/media/tcnhff4h/kennacraig-islay.pdf
+Kennacraig - Islay,kennacraig-islay,2023-12-01,,142,170,38,10,10,114,18,93.0,86.4,https://corporate.calmac.co.uk/media/tcnhff4h/kennacraig-islay.pdf
+Kennacraig - Islay,kennacraig-islay,2024-01-01,,156,144,2,2,14,139,3,91.0,97.9,https://corporate.calmac.co.uk/media/tcnhff4h/kennacraig-islay.pdf
+Kennacraig - Islay,kennacraig-islay,2024-02-01,,150,130,4,3,24,122,4,84.0,96.8,https://corporate.calmac.co.uk/media/tcnhff4h/kennacraig-islay.pdf
+Kennacraig - Islay,kennacraig-islay,2024-03-01,,148,205,63,5,6,122,20,95.9,85.9,https://corporate.calmac.co.uk/media/tcnhff4h/kennacraig-islay.pdf
+Kennacraig - Islay,kennacraig-islay,2024-04-01,,256,233,18,12,41,142,73,84.0,66.0,https://corporate.calmac.co.uk/media/tcnhff4h/kennacraig-islay.pdf
+Kennacraig - Islay,kennacraig-islay,2024-05-01,,262,283,37,19,16,185,61,93.9,75.2,https://corporate.calmac.co.uk/media/tcnhff4h/kennacraig-islay.pdf
+Kennacraig - Islay,kennacraig-islay,2024-06-01,,249,250,38,21,37,196,16,85.1,92.5,https://corporate.calmac.co.uk/media/tcnhff4h/kennacraig-islay.pdf
+Kennacraig - Islay,kennacraig-islay,2024-07-01,,270,277,59,49,52,195,23,80.7,89.4,https://corporate.calmac.co.uk/media/tcnhff4h/kennacraig-islay.pdf
+Kennacraig - Islay,kennacraig-islay,2024-08-01,,269,262,12,4,19,239,11,92.9,95.6,https://corporate.calmac.co.uk/media/tcnhff4h/kennacraig-islay.pdf
+Kennacraig - Islay,kennacraig-islay,2024-09-01,,270,270,17,16,17,238,15,93.7,94.1,https://corporate.calmac.co.uk/media/tcnhff4h/kennacraig-islay.pdf
+Kennacraig - Islay,kennacraig-islay,2024-10-01,,230,218,14,6,26,186,18,88.7,91.2,https://corporate.calmac.co.uk/media/tcnhff4h/kennacraig-islay.pdf
+Kennacraig - Islay,kennacraig-islay,2024-11-01,,151,145,1,1,7,137,7,95.4,95.1,https://corporate.calmac.co.uk/media/mssdbyvd/kennacraig-islay.pdf
+Kennacraig - Islay,kennacraig-islay,2024-12-01,,147,139,7,6,15,119,13,89.8,90.2,https://corporate.calmac.co.uk/media/mssdbyvd/kennacraig-islay.pdf
+Kennacraig - Islay,kennacraig-islay,2025-01-01,,156,148,1,1,9,139,8,94.2,94.6,https://corporate.calmac.co.uk/media/mssdbyvd/kennacraig-islay.pdf
+Kennacraig - Islay,kennacraig-islay,2025-02-01,,144,140,5,3,9,111,24,93.8,82.2,https://corporate.calmac.co.uk/media/mssdbyvd/kennacraig-islay.pdf
+Kennacraig - Islay,kennacraig-islay,2025-03-01,,160,162,2,0,0,149,11,100.0,93.1,https://corporate.calmac.co.uk/media/mssdbyvd/kennacraig-islay.pdf
+Kennacraig - Islay,kennacraig-islay,2025-04-01,,264,267,9,3,6,245,13,97.7,95.0,https://corporate.calmac.co.uk/media/mssdbyvd/kennacraig-islay.pdf
+Kennacraig - Islay,kennacraig-islay,2025-05-01,,292,299,17,8,10,227,55,96.6,80.5,https://corporate.calmac.co.uk/media/mssdbyvd/kennacraig-islay.pdf
+Kennacraig - Islay,kennacraig-islay,2025-06-01,,270,270,6,6,6,250,14,97.8,94.7,https://corporate.calmac.co.uk/media/mssdbyvd/kennacraig-islay.pdf
+Kennacraig - Islay,kennacraig-islay,2025-07-01,,274,264,2,2,12,226,36,95.6,86.3,https://corporate.calmac.co.uk/media/mssdbyvd/kennacraig-islay.pdf
+Kennacraig - Islay,kennacraig-islay,2025-08-01,,279,265,8,7,22,222,35,92.1,86.4,https://corporate.calmac.co.uk/media/pvtbqibx/kennacraig-islay.pdf
+Kennacraig - Islay,kennacraig-islay,2025-09-01,,195,189,21,7,27,95,73,86.2,56.5,https://corporate.calmac.co.uk/media/pvtbqibx/kennacraig-islay.pdf
+Kennacraig - Islay,kennacraig-islay,2025-10-01,,174,170,19,2,23,117,34,86.8,77.5,https://corporate.calmac.co.uk/media/pvtbqibx/kennacraig-islay.pdf
+Kennacraig - Islay,kennacraig-islay,2025-11-01,,150,173,35,4,12,126,12,92.0,91.3,https://corporate.calmac.co.uk/media/pvtbqibx/kennacraig-islay.pdf
 Kennacraig - Islay,kennacraig-islay,2025-12-01,Islay,148,133,8,5,23,107,18,84.46,85.6,https://corporate.calmac.co.uk/media/zkbpny4v/islay.pdf
 Kennacraig - Islay,kennacraig-islay,2026-01-01,Islay,151,123,4,2,32,113,6,78.81,94.96,https://corporate.calmac.co.uk/media/zkbpny4v/islay.pdf
 Kennacraig - Islay,kennacraig-islay,2026-02-01,Islay,144,130,2,2,16,102,26,88.89,79.69,https://corporate.calmac.co.uk/media/zkbpny4v/islay.pdf
@@ -107,18 +390,68 @@ Kennacraig - Islay,kennacraig-islay,2026-08-01,Islay,265,266,2,0,1,242,22,99.62,
 Kennacraig - Islay,kennacraig-islay,2026-09-01,Islay,257,251,1,0,7,232,18,97.28,92.8,https://corporate.calmac.co.uk/media/zkbpny4v/islay.pdf
 Kennacraig - Islay,kennacraig-islay,2026-10-01,Islay,255,245,4,0,14,232,9,94.51,96.27,https://corporate.calmac.co.uk/media/zkbpny4v/islay.pdf
 Kennacraig - Islay,kennacraig-islay,2026-11-01,Islay,230,215,0,0,15,192,23,93.48,89.3,https://corporate.calmac.co.uk/media/zkbpny4v/islay.pdf
-Kennacraig - Islay/C'say/Oban,kennacraig-islay-csay-oban,2025-12-01,Colonsay,16,12,2,1,6,6,4,62.5,60.0,https://corporate.calmac.co.uk/media/vxvazjvo/colonsay.pdf
-Kennacraig - Islay/C'say/Oban,kennacraig-islay-csay-oban,2026-01-01,Colonsay,20,15,0,1,5,12,3,75.0,80.0,https://corporate.calmac.co.uk/media/vxvazjvo/colonsay.pdf
-Kennacraig - Islay/C'say/Oban,kennacraig-islay-csay-oban,2026-02-01,Colonsay,16,16,0,0,0,7,9,100.0,43.75,https://corporate.calmac.co.uk/media/vxvazjvo/colonsay.pdf
-Kennacraig - Islay/C'say/Oban,kennacraig-islay-csay-oban,2026-03-01,Colonsay,17,11,0,0,6,5,6,64.71,45.45,https://corporate.calmac.co.uk/media/vxvazjvo/colonsay.pdf
-Kennacraig - Islay/C'say/Oban,kennacraig-islay-csay-oban,2026-04-01,Colonsay,36,23,10,0,23,10,3,36.11,76.92,https://corporate.calmac.co.uk/media/vxvazjvo/colonsay.pdf
-Kennacraig - Islay/C'say/Oban,kennacraig-islay-csay-oban,2026-05-01,Colonsay,29,30,6,0,5,17,7,82.76,70.83,https://corporate.calmac.co.uk/media/vxvazjvo/colonsay.pdf
-Kennacraig - Islay/C'say/Oban,kennacraig-islay-csay-oban,2026-06-01,Colonsay,40,40,0,0,0,33,7,100.0,82.5,https://corporate.calmac.co.uk/media/vxvazjvo/colonsay.pdf
-Kennacraig - Islay/C'say/Oban,kennacraig-islay-csay-oban,2026-07-01,Colonsay,55,55,0,0,0,41,14,100.0,74.55,https://corporate.calmac.co.uk/media/vxvazjvo/colonsay.pdf
-Kennacraig - Islay/C'say/Oban,kennacraig-islay-csay-oban,2026-08-01,Colonsay,45,46,1,0,0,34,11,100.0,75.56,https://corporate.calmac.co.uk/media/vxvazjvo/colonsay.pdf
-Kennacraig - Islay/C'say/Oban,kennacraig-islay-csay-oban,2026-09-01,Colonsay,44,43,4,0,5,34,5,88.64,87.18,https://corporate.calmac.co.uk/media/vxvazjvo/colonsay.pdf
-Kennacraig - Islay/C'say/Oban,kennacraig-islay-csay-oban,2026-10-01,Colonsay,33,21,1,0,13,19,1,60.61,95.0,https://corporate.calmac.co.uk/media/vxvazjvo/colonsay.pdf
-Kennacraig - Islay/C'say/Oban,kennacraig-islay-csay-oban,2026-11-01,Colonsay,16,24,8,0,0,12,4,100.0,75.0,https://corporate.calmac.co.uk/media/vxvazjvo/colonsay.pdf
+Kennacraig - Islay/C'say/Oban,kennacraig-islay-csay-oban,2023-11-01,,16,19,3,0,0,13,3,100.0,81.3,https://corporate.calmac.co.uk/media/xbrd3ejk/kennacraig-islay-colonsay-oban.pdf
+Kennacraig - Islay/C'say/Oban,kennacraig-islay-csay-oban,2023-12-01,,20,20,4,4,4,11,5,80.0,68.8,https://corporate.calmac.co.uk/media/xbrd3ejk/kennacraig-islay-colonsay-oban.pdf
+Kennacraig - Islay/C'say/Oban,kennacraig-islay-csay-oban,2024-01-01,,16,16,0,0,0,11,5,100.0,68.8,https://corporate.calmac.co.uk/media/xbrd3ejk/kennacraig-islay-colonsay-oban.pdf
+Kennacraig - Islay/C'say/Oban,kennacraig-islay-csay-oban,2024-02-01,,16,16,0,0,0,10,6,100.0,62.5,https://corporate.calmac.co.uk/media/xbrd3ejk/kennacraig-islay-colonsay-oban.pdf
+Kennacraig - Islay/C'say/Oban,kennacraig-islay-csay-oban,2024-03-01,,20,22,4,2,2,12,6,90.0,66.7,https://corporate.calmac.co.uk/media/xbrd3ejk/kennacraig-islay-colonsay-oban.pdf
+Kennacraig - Islay/C'say/Oban,kennacraig-islay-csay-oban,2024-04-01,,44,26,0,4,18,19,7,59.1,73.1,https://corporate.calmac.co.uk/media/xbrd3ejk/kennacraig-islay-colonsay-oban.pdf
+Kennacraig - Islay/C'say/Oban,kennacraig-islay-csay-oban,2024-05-01,,50,33,3,5,19,16,14,62.0,53.3,https://corporate.calmac.co.uk/media/xbrd3ejk/kennacraig-islay-colonsay-oban.pdf
+Kennacraig - Islay/C'say/Oban,kennacraig-islay-csay-oban,2024-06-01,,49,33,5,9,21,19,9,57.1,67.9,https://corporate.calmac.co.uk/media/xbrd3ejk/kennacraig-islay-colonsay-oban.pdf
+Kennacraig - Islay/C'say/Oban,kennacraig-islay-csay-oban,2024-07-01,,38,25,3,9,16,16,6,57.9,72.7,https://corporate.calmac.co.uk/media/xbrd3ejk/kennacraig-islay-colonsay-oban.pdf
+Kennacraig - Islay/C'say/Oban,kennacraig-islay-csay-oban,2024-08-01,,49,32,0,4,17,28,4,65.3,87.5,https://corporate.calmac.co.uk/media/xbrd3ejk/kennacraig-islay-colonsay-oban.pdf
+Kennacraig - Islay/C'say/Oban,kennacraig-islay-csay-oban,2024-09-01,,44,29,0,4,15,24,5,65.9,82.8,https://corporate.calmac.co.uk/media/xbrd3ejk/kennacraig-islay-colonsay-oban.pdf
+Kennacraig - Islay/C'say/Oban,kennacraig-islay-csay-oban,2024-10-01,,32,17,0,3,15,12,5,53.1,70.6,https://corporate.calmac.co.uk/media/xbrd3ejk/kennacraig-islay-colonsay-oban.pdf
+Kennacraig - Islay/C'say/Oban,kennacraig-islay-csay-oban,2024-11-01,,20,16,0,0,4,12,4,80.0,75.0,https://corporate.calmac.co.uk/media/ee4oogeu/kennacraig-islay-csay-oban.pdf
+Kennacraig - Islay/C'say/Oban,kennacraig-islay-csay-oban,2024-12-01,,16,10,0,0,6,7,3,62.5,70.0,https://corporate.calmac.co.uk/media/ee4oogeu/kennacraig-islay-csay-oban.pdf
+Kennacraig - Islay/C'say/Oban,kennacraig-islay-csay-oban,2025-01-01,,16,12,0,0,4,6,6,75.0,50.0,https://corporate.calmac.co.uk/media/ee4oogeu/kennacraig-islay-csay-oban.pdf
+Kennacraig - Islay/C'say/Oban,kennacraig-islay-csay-oban,2025-02-01,,16,12,0,0,4,6,6,75.0,50.0,https://corporate.calmac.co.uk/media/ee4oogeu/kennacraig-islay-csay-oban.pdf
+Kennacraig - Islay/C'say/Oban,kennacraig-islay-csay-oban,2025-03-01,,16,16,1,0,1,7,8,93.8,46.7,https://corporate.calmac.co.uk/media/ee4oogeu/kennacraig-islay-csay-oban.pdf
+Kennacraig - Islay/C'say/Oban,kennacraig-islay-csay-oban,2025-04-01,,27,30,3,0,0,27,0,100.0,100.0,https://corporate.calmac.co.uk/media/ee4oogeu/kennacraig-islay-csay-oban.pdf
+Kennacraig - Islay/C'say/Oban,kennacraig-islay-csay-oban,2025-05-01,,28,19,0,2,9,14,5,67.9,73.7,https://corporate.calmac.co.uk/media/ee4oogeu/kennacraig-islay-csay-oban.pdf
+Kennacraig - Islay/C'say/Oban,kennacraig-islay-csay-oban,2025-06-01,,44,44,0,0,0,38,6,100.0,86.4,https://corporate.calmac.co.uk/media/ee4oogeu/kennacraig-islay-csay-oban.pdf
+Kennacraig - Islay/C'say/Oban,kennacraig-islay-csay-oban,2025-07-01,,58,51,0,2,7,35,16,87.9,68.6,https://corporate.calmac.co.uk/media/ee4oogeu/kennacraig-islay-csay-oban.pdf
+Kennacraig - Islay/C'say/Oban,kennacraig-islay-csay-oban,2025-08-01,,49,47,0,1,2,37,10,95.9,78.7,https://corporate.calmac.co.uk/media/bf5a32vs/kennacraig-islay-colonsay-oban.pdf
+Kennacraig - Islay/C'say/Oban,kennacraig-islay-csay-oban,2025-09-01,,11,7,0,0,4,7,0,63.6,100.0,https://corporate.calmac.co.uk/media/bf5a32vs/kennacraig-islay-colonsay-oban.pdf
+Kennacraig - Islay/C'say/Oban,kennacraig-islay-csay-oban,2025-10-01,,4,1,0,1,3,0,1,25.0,0.0,https://corporate.calmac.co.uk/media/bf5a32vs/kennacraig-islay-colonsay-oban.pdf
+Kennacraig - Islay/C'say/Oban,kennacraig-islay-csay-oban,2025-11-01,,20,12,0,0,8,10,2,60.0,83.3,https://corporate.calmac.co.uk/media/bf5a32vs/kennacraig-islay-colonsay-oban.pdf
+Kennacraig - Islay/C'say/Oban,kennacraig-islay-csay-oban,2025-12-01,Islay,16,12,2,1,6,6,4,62.5,60.0,https://corporate.calmac.co.uk/media/zkbpny4v/islay.pdf
+Kennacraig - Islay/C'say/Oban,kennacraig-islay-csay-oban,2026-01-01,Islay,20,15,0,1,5,12,3,75.0,80.0,https://corporate.calmac.co.uk/media/zkbpny4v/islay.pdf
+Kennacraig - Islay/C'say/Oban,kennacraig-islay-csay-oban,2026-02-01,Islay,16,16,0,0,0,7,9,100.0,43.75,https://corporate.calmac.co.uk/media/zkbpny4v/islay.pdf
+Kennacraig - Islay/C'say/Oban,kennacraig-islay-csay-oban,2026-03-01,Islay,17,11,0,0,6,5,6,64.71,45.45,https://corporate.calmac.co.uk/media/zkbpny4v/islay.pdf
+Kennacraig - Islay/C'say/Oban,kennacraig-islay-csay-oban,2026-04-01,Islay,36,23,10,0,23,10,3,36.11,76.92,https://corporate.calmac.co.uk/media/zkbpny4v/islay.pdf
+Kennacraig - Islay/C'say/Oban,kennacraig-islay-csay-oban,2026-05-01,Islay,29,30,6,0,5,17,7,82.76,70.83,https://corporate.calmac.co.uk/media/zkbpny4v/islay.pdf
+Kennacraig - Islay/C'say/Oban,kennacraig-islay-csay-oban,2026-06-01,Islay,40,40,0,0,0,33,7,100.0,82.5,https://corporate.calmac.co.uk/media/zkbpny4v/islay.pdf
+Kennacraig - Islay/C'say/Oban,kennacraig-islay-csay-oban,2026-07-01,Islay,55,55,0,0,0,41,14,100.0,74.55,https://corporate.calmac.co.uk/media/zkbpny4v/islay.pdf
+Kennacraig - Islay/C'say/Oban,kennacraig-islay-csay-oban,2026-08-01,Islay,45,46,1,0,0,34,11,100.0,75.56,https://corporate.calmac.co.uk/media/zkbpny4v/islay.pdf
+Kennacraig - Islay/C'say/Oban,kennacraig-islay-csay-oban,2026-09-01,Islay,44,43,4,0,5,34,5,88.64,87.18,https://corporate.calmac.co.uk/media/zkbpny4v/islay.pdf
+Kennacraig - Islay/C'say/Oban,kennacraig-islay-csay-oban,2026-10-01,Islay,33,21,1,0,13,19,1,60.61,95.0,https://corporate.calmac.co.uk/media/zkbpny4v/islay.pdf
+Kennacraig - Islay/C'say/Oban,kennacraig-islay-csay-oban,2026-11-01,Islay,16,24,8,0,0,12,4,100.0,75.0,https://corporate.calmac.co.uk/media/zkbpny4v/islay.pdf
+Largs - Cumbrae Slip,largs-cumbrae-slip,2023-11-01,,1536,1507,2,0,31,1497,8,98.0,99.5,https://corporate.calmac.co.uk/media/ahkpm2ak/largs-cumbrae.pdf
+Largs - Cumbrae Slip,largs-cumbrae-slip,2023-12-01,,1524,1468,2,0,58,1466,0,96.2,100.0,https://corporate.calmac.co.uk/media/ahkpm2ak/largs-cumbrae.pdf
+Largs - Cumbrae Slip,largs-cumbrae-slip,2024-01-01,,1530,1412,2,0,120,1403,7,92.2,99.5,https://corporate.calmac.co.uk/media/ahkpm2ak/largs-cumbrae.pdf
+Largs - Cumbrae Slip,largs-cumbrae-slip,2024-02-01,,1484,1460,2,0,26,1446,12,98.2,99.2,https://corporate.calmac.co.uk/media/ahkpm2ak/largs-cumbrae.pdf
+Largs - Cumbrae Slip,largs-cumbrae-slip,2024-03-01,,1592,1642,96,0,46,1250,296,97.1,80.9,https://corporate.calmac.co.uk/media/ahkpm2ak/largs-cumbrae.pdf
+Largs - Cumbrae Slip,largs-cumbrae-slip,2024-04-01,,1742,2267,588,0,63,1225,454,96.4,73.0,https://corporate.calmac.co.uk/media/ahkpm2ak/largs-cumbrae.pdf
+Largs - Cumbrae Slip,largs-cumbrae-slip,2024-05-01,,2234,2699,495,0,30,1598,606,98.7,72.5,https://corporate.calmac.co.uk/media/ahkpm2ak/largs-cumbrae.pdf
+Largs - Cumbrae Slip,largs-cumbrae-slip,2024-06-01,,2388,2633,320,0,75,1881,432,96.9,81.3,https://corporate.calmac.co.uk/media/ahkpm2ak/largs-cumbrae.pdf
+Largs - Cumbrae Slip,largs-cumbrae-slip,2024-07-01,,3022,2976,8,0,54,2712,256,98.2,91.4,https://corporate.calmac.co.uk/media/ahkpm2ak/largs-cumbrae.pdf
+Largs - Cumbrae Slip,largs-cumbrae-slip,2024-08-01,,2587,2581,75,0,81,2311,195,96.9,92.2,https://corporate.calmac.co.uk/media/ahkpm2ak/largs-cumbrae.pdf
+Largs - Cumbrae Slip,largs-cumbrae-slip,2024-09-01,,1606,1693,93,0,6,1551,49,99.6,96.9,https://corporate.calmac.co.uk/media/ahkpm2ak/largs-cumbrae.pdf
+Largs - Cumbrae Slip,largs-cumbrae-slip,2024-10-01,,1640,1596,0,0,44,1579,17,97.3,98.9,https://corporate.calmac.co.uk/media/ahkpm2ak/largs-cumbrae.pdf
+Largs - Cumbrae Slip,largs-cumbrae-slip,2024-11-01,,1536,1474,2,0,64,1468,4,95.8,99.7,https://corporate.calmac.co.uk/media/fvshkjt5/largs-cumbrae.pdf
+Largs - Cumbrae Slip,largs-cumbrae-slip,2024-12-01,,1524,1434,2,0,92,1432,0,94.0,100.0,https://corporate.calmac.co.uk/media/fvshkjt5/largs-cumbrae.pdf
+Largs - Cumbrae Slip,largs-cumbrae-slip,2025-01-01,,1530,1442,0,0,88,1433,9,94.2,99.4,https://corporate.calmac.co.uk/media/fvshkjt5/largs-cumbrae.pdf
+Largs - Cumbrae Slip,largs-cumbrae-slip,2025-02-01,,1432,1360,2,0,74,1352,6,94.8,99.6,https://corporate.calmac.co.uk/media/fvshkjt5/largs-cumbrae.pdf
+Largs - Cumbrae Slip,largs-cumbrae-slip,2025-03-01,,1594,1594,4,0,4,1565,25,99.7,98.4,https://corporate.calmac.co.uk/media/fvshkjt5/largs-cumbrae.pdf
+Largs - Cumbrae Slip,largs-cumbrae-slip,2025-04-01,,1742,1798,132,0,76,1482,184,95.6,89.0,https://corporate.calmac.co.uk/media/fvshkjt5/largs-cumbrae.pdf
+Largs - Cumbrae Slip,largs-cumbrae-slip,2025-05-01,,2278,2300,54,0,32,2037,209,98.6,90.7,https://corporate.calmac.co.uk/media/fvshkjt5/largs-cumbrae.pdf
+Largs - Cumbrae Slip,largs-cumbrae-slip,2025-06-01,,2388,2374,16,0,30,2234,124,98.7,94.7,https://corporate.calmac.co.uk/media/fvshkjt5/largs-cumbrae.pdf
+Largs - Cumbrae Slip,largs-cumbrae-slip,2025-07-01,,3022,2836,2,0,188,2557,277,93.8,90.2,https://corporate.calmac.co.uk/media/fvshkjt5/largs-cumbrae.pdf
+Largs - Cumbrae Slip,largs-cumbrae-slip,2025-08-01,,2536,2350,32,0,218,2018,300,91.4,87.1,https://corporate.calmac.co.uk/media/xxqpplc4/largs-cumbrae-slip.pdf
+Largs - Cumbrae Slip,largs-cumbrae-slip,2025-09-01,,1612,1707,96,0,1,1546,65,99.9,96.0,https://corporate.calmac.co.uk/media/xxqpplc4/largs-cumbrae-slip.pdf
+Largs - Cumbrae Slip,largs-cumbrae-slip,2025-10-01,,1638,1552,0,0,86,1549,3,94.7,99.8,https://corporate.calmac.co.uk/media/xxqpplc4/largs-cumbrae-slip.pdf
+Largs - Cumbrae Slip,largs-cumbrae-slip,2025-11-01,,1530,1496,6,0,40,1457,33,97.4,97.8,https://corporate.calmac.co.uk/media/xxqpplc4/largs-cumbrae-slip.pdf
 Largs - Cumbrae Slip,largs-cumbrae-slip,2025-12-01,Cumbrae,1530,1450,4,0,84,1441,5,94.51,99.65,https://corporate.calmac.co.uk/media/mqzbgxq1/cumbrae.pdf
 Largs - Cumbrae Slip,largs-cumbrae-slip,2026-01-01,Cumbrae,1530,1453,0,0,77,1363,90,94.97,93.81,https://corporate.calmac.co.uk/media/mqzbgxq1/cumbrae.pdf
 Largs - Cumbrae Slip,largs-cumbrae-slip,2026-02-01,Cumbrae,1432,1430,46,0,48,1144,240,96.65,82.66,https://corporate.calmac.co.uk/media/mqzbgxq1/cumbrae.pdf
@@ -131,6 +464,94 @@ Largs - Cumbrae Slip,largs-cumbrae-slip,2026-08-01,Cumbrae,2218,2175,1,0,44,2155
 Largs - Cumbrae Slip,largs-cumbrae-slip,2026-09-01,Cumbrae,2152,2118,10,0,44,2106,2,97.96,99.91,https://corporate.calmac.co.uk/media/mqzbgxq1/cumbrae.pdf
 Largs - Cumbrae Slip,largs-cumbrae-slip,2026-10-01,Cumbrae,1856,1706,0,0,150,1680,26,91.92,98.48,https://corporate.calmac.co.uk/media/mqzbgxq1/cumbrae.pdf
 Largs - Cumbrae Slip,largs-cumbrae-slip,2026-11-01,Cumbrae,1290,1290,0,0,0,1288,2,100.0,99.84,https://corporate.calmac.co.uk/media/mqzbgxq1/cumbrae.pdf
+Mallaig - Armadale,mallaig-armadale,2023-11-01,,118,93,0,0,25,92,1,78.8,98.9,https://corporate.calmac.co.uk/media/k1kdjgyl/mallaig-armadale.pdf
+Mallaig - Armadale,mallaig-armadale,2023-12-01,,106,73,0,0,33,68,5,68.9,93.2,https://corporate.calmac.co.uk/media/k1kdjgyl/mallaig-armadale.pdf
+Mallaig - Armadale,mallaig-armadale,2024-01-01,,108,70,0,0,38,66,4,64.8,94.3,https://corporate.calmac.co.uk/media/k1kdjgyl/mallaig-armadale.pdf
+Mallaig - Armadale,mallaig-armadale,2024-02-01,,108,76,4,0,36,69,3,66.7,95.8,https://corporate.calmac.co.uk/media/k1kdjgyl/mallaig-armadale.pdf
+Mallaig - Armadale,mallaig-armadale,2024-03-01,,180,134,2,0,48,93,39,73.3,70.5,https://corporate.calmac.co.uk/media/k1kdjgyl/mallaig-armadale.pdf
+Mallaig - Armadale,mallaig-armadale,2024-04-01,,520,284,0,0,236,244,40,54.6,85.9,https://corporate.calmac.co.uk/media/k1kdjgyl/mallaig-armadale.pdf
+Mallaig - Armadale,mallaig-armadale,2024-05-01,,542,326,0,0,216,298,28,60.1,91.4,https://corporate.calmac.co.uk/media/k1kdjgyl/mallaig-armadale.pdf
+Mallaig - Armadale,mallaig-armadale,2024-06-01,,525,446,10,0,89,395,41,83.0,90.6,https://corporate.calmac.co.uk/media/k1kdjgyl/mallaig-armadale.pdf
+Mallaig - Armadale,mallaig-armadale,2024-07-01,,542,543,17,0,16,484,42,97.0,92.0,https://corporate.calmac.co.uk/media/k1kdjgyl/mallaig-armadale.pdf
+Mallaig - Armadale,mallaig-armadale,2024-08-01,,536,452,10,0,94,398,44,82.5,90.0,https://corporate.calmac.co.uk/media/k1kdjgyl/mallaig-armadale.pdf
+Mallaig - Armadale,mallaig-armadale,2024-09-01,,505,342,8,0,171,283,51,66.1,84.7,https://corporate.calmac.co.uk/media/k1kdjgyl/mallaig-armadale.pdf
+Mallaig - Armadale,mallaig-armadale,2024-10-01,,366,253,2,0,115,232,19,68.6,92.4,https://corporate.calmac.co.uk/media/k1kdjgyl/mallaig-armadale.pdf
+Mallaig - Armadale,mallaig-armadale,2024-11-01,,114,98,0,0,16,87,11,86.0,88.8,https://corporate.calmac.co.uk/media/modmklnp/mallaig-armadale.pdf
+Mallaig - Armadale,mallaig-armadale,2024-12-01,,106,56,2,0,52,38,16,50.9,70.4,https://corporate.calmac.co.uk/media/modmklnp/mallaig-armadale.pdf
+Mallaig - Armadale,mallaig-armadale,2025-01-01,,108,90,30,0,48,59,1,55.6,98.3,https://corporate.calmac.co.uk/media/modmklnp/mallaig-armadale.pdf
+Mallaig - Armadale,mallaig-armadale,2025-02-01,,104,78,0,0,26,73,5,75.0,93.6,https://corporate.calmac.co.uk/media/modmklnp/mallaig-armadale.pdf
+Mallaig - Armadale,mallaig-armadale,2025-03-01,,148,142,2,0,8,140,0,94.6,100.0,https://corporate.calmac.co.uk/media/modmklnp/mallaig-armadale.pdf
+Mallaig - Armadale,mallaig-armadale,2025-04-01,,275,239,2,0,38,207,30,86.2,87.3,https://corporate.calmac.co.uk/media/modmklnp/mallaig-armadale.pdf
+Mallaig - Armadale,mallaig-armadale,2025-05-01,,288,292,6,0,2,277,9,99.3,96.9,https://corporate.calmac.co.uk/media/modmklnp/mallaig-armadale.pdf
+Mallaig - Armadale,mallaig-armadale,2025-06-01,,288,268,1,0,21,267,0,92.7,100.0,https://corporate.calmac.co.uk/media/modmklnp/mallaig-armadale.pdf
+Mallaig - Armadale,mallaig-armadale,2025-07-01,,377,354,2,0,25,343,9,93.4,97.4,https://corporate.calmac.co.uk/media/modmklnp/mallaig-armadale.pdf
+Mallaig - Armadale,mallaig-armadale,2025-08-01,,533,461,3,0,75,421,37,85.9,91.9,https://corporate.calmac.co.uk/media/f5qlhr4c/mallaig-armadale.pdf
+Mallaig - Armadale,mallaig-armadale,2025-09-01,,521,467,2,0,56,431,34,89.3,92.7,https://corporate.calmac.co.uk/media/f5qlhr4c/mallaig-armadale.pdf
+Mallaig - Armadale,mallaig-armadale,2025-10-01,,349,190,62,0,221,116,12,36.7,90.6,https://corporate.calmac.co.uk/media/f5qlhr4c/mallaig-armadale.pdf
+Mallaig - Armadale,mallaig-armadale,2025-11-01,,114,96,0,0,18,92,4,84.2,95.8,https://corporate.calmac.co.uk/media/f5qlhr4c/mallaig-armadale.pdf
+Mallaig - Armadale,mallaig-armadale,2025-12-01,,108,76,2,0,34,61,13,68.5,82.4,https://corporate.calmac.co.uk/media/f5qlhr4c/mallaig-armadale.pdf
+Mallaig - Armadale,mallaig-armadale,2026-01-01,,108,86,18,0,40,65,3,63.0,95.6,https://corporate.calmac.co.uk/media/f5qlhr4c/mallaig-armadale.pdf
+Mallaig - Armadale,mallaig-armadale,2026-02-01,,104,96,0,0,8,90,6,92.3,93.8,https://corporate.calmac.co.uk/media/f5qlhr4c/mallaig-armadale.pdf
+Mallaig - Armadale,mallaig-armadale,2026-03-01,,170,68,0,0,102,53,15,40.0,77.9,https://corporate.calmac.co.uk/media/f5qlhr4c/mallaig-armadale.pdf
+Mallaig - Armadale,mallaig-armadale,2026-04-01,,316,320,205,0,201,87,28,36.4,75.7,https://corporate.calmac.co.uk/media/f5qlhr4c/mallaig-armadale.pdf
+Mallaig - Armadale,mallaig-armadale,2026-05-01,,393,360,48,0,81,262,50,79.4,84.0,https://corporate.calmac.co.uk/media/f5qlhr4c/mallaig-armadale.pdf
+Mallaig - Armadale,mallaig-armadale,2026-06-01,,468,469,3,0,2,428,38,99.6,91.8,https://corporate.calmac.co.uk/media/f5qlhr4c/mallaig-armadale.pdf
+Mallaig - Armadale,mallaig-armadale,2026-07-01,,475,388,1,0,88,334,53,81.5,86.3,https://corporate.calmac.co.uk/media/f5qlhr4c/mallaig-armadale.pdf
+Mallaig - Eigg/Muck/Rum/Canna,mallaig-eigg-muck-rum-canna,2023-11-01,,112,101,5,1,16,89,7,85.7,92.7,https://corporate.calmac.co.uk/media/rziiz1s4/mallaig-small-isles.pdf
+Mallaig - Eigg/Muck/Rum/Canna,mallaig-eigg-muck-rum-canna,2023-12-01,,111,91,2,8,22,79,10,80.2,88.8,https://corporate.calmac.co.uk/media/rziiz1s4/mallaig-small-isles.pdf
+Mallaig - Eigg/Muck/Rum/Canna,mallaig-eigg-muck-rum-canna,2024-01-01,,111,95,1,7,17,79,15,84.7,84.0,https://corporate.calmac.co.uk/media/rziiz1s4/mallaig-small-isles.pdf
+Mallaig - Eigg/Muck/Rum/Canna,mallaig-eigg-muck-rum-canna,2024-02-01,,108,93,5,7,20,74,14,81.5,84.1,https://corporate.calmac.co.uk/media/rziiz1s4/mallaig-small-isles.pdf
+Mallaig - Eigg/Muck/Rum/Canna,mallaig-eigg-muck-rum-canna,2024-03-01,,126,118,4,3,12,107,7,90.5,93.9,https://corporate.calmac.co.uk/media/rziiz1s4/mallaig-small-isles.pdf
+Mallaig - Eigg/Muck/Rum/Canna,mallaig-eigg-muck-rum-canna,2024-04-01,,174,156,16,11,34,134,6,80.5,95.7,https://corporate.calmac.co.uk/media/rziiz1s4/mallaig-small-isles.pdf
+Mallaig - Eigg/Muck/Rum/Canna,mallaig-eigg-muck-rum-canna,2024-05-01,,179,178,10,1,11,159,9,93.9,94.6,https://corporate.calmac.co.uk/media/rziiz1s4/mallaig-small-isles.pdf
+Mallaig - Eigg/Muck/Rum/Canna,mallaig-eigg-muck-rum-canna,2024-06-01,,180,171,0,0,9,167,4,95.0,97.7,https://corporate.calmac.co.uk/media/rziiz1s4/mallaig-small-isles.pdf
+Mallaig - Eigg/Muck/Rum/Canna,mallaig-eigg-muck-rum-canna,2024-07-01,,178,185,15,2,8,166,4,95.5,97.6,https://corporate.calmac.co.uk/media/rziiz1s4/mallaig-small-isles.pdf
+Mallaig - Eigg/Muck/Rum/Canna,mallaig-eigg-muck-rum-canna,2024-08-01,,185,166,4,5,23,150,12,87.6,92.6,https://corporate.calmac.co.uk/media/rziiz1s4/mallaig-small-isles.pdf
+Mallaig - Eigg/Muck/Rum/Canna,mallaig-eigg-muck-rum-canna,2024-09-01,,151,270,136,7,17,125,9,88.7,93.3,https://corporate.calmac.co.uk/media/rziiz1s4/mallaig-small-isles.pdf
+Mallaig - Eigg/Muck/Rum/Canna,mallaig-eigg-muck-rum-canna,2024-10-01,,162,151,43,4,54,102,6,66.7,94.4,https://corporate.calmac.co.uk/media/rziiz1s4/mallaig-small-isles.pdf
+Mallaig - Eigg/Muck/Rum/Canna,mallaig-eigg-muck-rum-canna,2024-11-01,,112,102,3,2,13,92,7,88.4,92.9,https://corporate.calmac.co.uk/media/b52aikqv/mallaig-eigg-muck-rum-canna.pdf
+Mallaig - Eigg/Muck/Rum/Canna,mallaig-eigg-muck-rum-canna,2024-12-01,,111,113,60,12,58,44,9,47.7,83.0,https://corporate.calmac.co.uk/media/b52aikqv/mallaig-eigg-muck-rum-canna.pdf
+Mallaig - Eigg/Muck/Rum/Canna,mallaig-eigg-muck-rum-canna,2025-01-01,,113,121,36,9,28,68,17,75.2,80.0,https://corporate.calmac.co.uk/media/b52aikqv/mallaig-eigg-muck-rum-canna.pdf
+Mallaig - Eigg/Muck/Rum/Canna,mallaig-eigg-muck-rum-canna,2025-02-01,,104,84,1,4,23,75,6,77.9,92.6,https://corporate.calmac.co.uk/media/b52aikqv/mallaig-eigg-muck-rum-canna.pdf
+Mallaig - Eigg/Muck/Rum/Canna,mallaig-eigg-muck-rum-canna,2025-03-01,,130,121,2,1,11,117,2,91.5,98.3,https://corporate.calmac.co.uk/media/b52aikqv/mallaig-eigg-muck-rum-canna.pdf
+Mallaig - Eigg/Muck/Rum/Canna,mallaig-eigg-muck-rum-canna,2025-04-01,,172,172,0,0,0,172,0,100.0,100.0,https://corporate.calmac.co.uk/media/b52aikqv/mallaig-eigg-muck-rum-canna.pdf
+Mallaig - Eigg/Muck/Rum/Canna,mallaig-eigg-muck-rum-canna,2025-05-01,,184,184,0,1,0,178,6,100.0,96.7,https://corporate.calmac.co.uk/media/b52aikqv/mallaig-eigg-muck-rum-canna.pdf
+Mallaig - Eigg/Muck/Rum/Canna,mallaig-eigg-muck-rum-canna,2025-06-01,,176,168,0,4,8,162,6,95.5,96.4,https://corporate.calmac.co.uk/media/b52aikqv/mallaig-eigg-muck-rum-canna.pdf
+Mallaig - Eigg/Muck/Rum/Canna,mallaig-eigg-muck-rum-canna,2025-07-01,,176,169,0,3,7,167,2,96.0,98.8,https://corporate.calmac.co.uk/media/b52aikqv/mallaig-eigg-muck-rum-canna.pdf
+Mallaig - Eigg/Muck/Rum/Canna,mallaig-eigg-muck-rum-canna,2025-08-01,,181,202,81,24,60,95,26,66.9,78.5,https://corporate.calmac.co.uk/media/vzyorp2d/mallaig-small-isles.pdf
+Mallaig - Eigg/Muck/Rum/Canna,mallaig-eigg-muck-rum-canna,2025-09-01,,149,200,102,12,51,83,15,65.8,84.7,https://corporate.calmac.co.uk/media/vzyorp2d/mallaig-small-isles.pdf
+Mallaig - Eigg/Muck/Rum/Canna,mallaig-eigg-muck-rum-canna,2025-10-01,,162,153,49,18,58,53,51,64.2,51.0,https://corporate.calmac.co.uk/media/vzyorp2d/mallaig-small-isles.pdf
+Mallaig - Eigg/Muck/Rum/Canna,mallaig-eigg-muck-rum-canna,2025-11-01,,109,97,0,8,12,91,6,89.0,93.8,https://corporate.calmac.co.uk/media/vzyorp2d/mallaig-small-isles.pdf
+Mallaig - Eigg/Muck/Rum/Canna,mallaig-eigg-muck-rum-canna,2025-12-01,,113,95,8,4,26,72,15,77.0,82.8,https://corporate.calmac.co.uk/media/vzyorp2d/mallaig-small-isles.pdf
+Mallaig - Eigg/Muck/Rum/Canna,mallaig-eigg-muck-rum-canna,2026-01-01,,113,111,25,0,27,80,6,76.1,93.0,https://corporate.calmac.co.uk/media/vzyorp2d/mallaig-small-isles.pdf
+Mallaig - Eigg/Muck/Rum/Canna,mallaig-eigg-muck-rum-canna,2026-02-01,,103,100,0,4,3,94,6,97.1,94.0,https://corporate.calmac.co.uk/media/vzyorp2d/mallaig-small-isles.pdf
+Mallaig - Eigg/Muck/Rum/Canna,mallaig-eigg-muck-rum-canna,2026-03-01,,131,94,1,9,38,81,12,71.0,87.1,https://corporate.calmac.co.uk/media/vzyorp2d/mallaig-small-isles.pdf
+Mallaig - Eigg/Muck/Rum/Canna,mallaig-eigg-muck-rum-canna,2026-04-01,,183,156,11,1,38,138,7,79.2,95.2,https://corporate.calmac.co.uk/media/vzyorp2d/mallaig-small-isles.pdf
+Mallaig - Eigg/Muck/Rum/Canna,mallaig-eigg-muck-rum-canna,2026-05-01,,197,202,27,2,22,155,20,88.8,88.6,https://corporate.calmac.co.uk/media/vzyorp2d/mallaig-small-isles.pdf
+Mallaig - Eigg/Muck/Rum/Canna,mallaig-eigg-muck-rum-canna,2026-06-01,,182,180,0,0,2,177,3,98.9,98.3,https://corporate.calmac.co.uk/media/vzyorp2d/mallaig-small-isles.pdf
+Mallaig - Eigg/Muck/Rum/Canna,mallaig-eigg-muck-rum-canna,2026-07-01,,186,195,15,0,6,166,14,96.8,92.2,https://corporate.calmac.co.uk/media/vzyorp2d/mallaig-small-isles.pdf
+Mallaig - Lochboisdale,mallaig-lochboisdale,2023-11-01,,6,5,1,0,2,2,2,66.7,50.0,https://corporate.calmac.co.uk/media/u0ll5wty/mallaig-lochboisdale.pdf
+Mallaig - Lochboisdale,mallaig-lochboisdale,2023-12-01,,32,15,4,7,21,4,7,34.4,36.4,https://corporate.calmac.co.uk/media/u0ll5wty/mallaig-lochboisdale.pdf
+Mallaig - Lochboisdale,mallaig-lochboisdale,2024-03-01,,24,26,8,0,6,14,4,75.0,77.8,https://corporate.calmac.co.uk/media/u0ll5wty/mallaig-lochboisdale.pdf
+Mallaig - Lochboisdale,mallaig-lochboisdale,2024-04-01,,80,35,4,17,49,22,9,38.8,71.0,https://corporate.calmac.co.uk/media/u0ll5wty/mallaig-lochboisdale.pdf
+Mallaig - Lochboisdale,mallaig-lochboisdale,2024-05-01,,82,48,0,18,34,39,9,58.5,81.3,https://corporate.calmac.co.uk/media/u0ll5wty/mallaig-lochboisdale.pdf
+Mallaig - Lochboisdale,mallaig-lochboisdale,2024-06-01,,84,80,5,5,9,64,11,89.3,85.3,https://corporate.calmac.co.uk/media/u0ll5wty/mallaig-lochboisdale.pdf
+Mallaig - Lochboisdale,mallaig-lochboisdale,2024-07-01,,84,75,0,1,9,59,16,89.3,78.7,https://corporate.calmac.co.uk/media/u0ll5wty/mallaig-lochboisdale.pdf
+Mallaig - Lochboisdale,mallaig-lochboisdale,2024-08-01,,86,38,1,5,49,29,8,43.0,78.4,https://corporate.calmac.co.uk/media/u0ll5wty/mallaig-lochboisdale.pdf
+Mallaig - Lochboisdale,mallaig-lochboisdale,2024-09-01,,84,55,0,6,29,42,13,65.5,76.4,https://corporate.calmac.co.uk/media/u0ll5wty/mallaig-lochboisdale.pdf
+Mallaig - Lochboisdale,mallaig-lochboisdale,2024-10-01,,64,6,0,6,58,1,5,9.4,16.7,https://corporate.calmac.co.uk/media/u0ll5wty/mallaig-lochboisdale.pdf
+Mallaig - Lochboisdale,mallaig-lochboisdale,2024-11-01,,8,2,0,2,6,1,1,25.0,50.0,https://corporate.calmac.co.uk/media/h4plascm/mallaig-lochboisdale.pdf
+Mallaig - Lochboisdale,mallaig-lochboisdale,2024-12-01,,42,14,2,4,30,8,4,28.6,66.7,https://corporate.calmac.co.uk/media/h4plascm/mallaig-lochboisdale.pdf
+Mallaig - Lochboisdale,mallaig-lochboisdale,2025-01-01,,4,5,2,1,1,3,0,75.0,100.0,https://corporate.calmac.co.uk/media/h4plascm/mallaig-lochboisdale.pdf
+Mallaig - Lochboisdale,mallaig-lochboisdale,2025-03-01,,4,0,0,0,4,0,0,0.0,100.0,https://corporate.calmac.co.uk/media/h4plascm/mallaig-lochboisdale.pdf
+Mallaig - Lochboisdale,mallaig-lochboisdale,2025-04-01,,38,12,0,12,26,4,8,31.6,33.3,https://corporate.calmac.co.uk/media/h4plascm/mallaig-lochboisdale.pdf
+Mallaig - Lochboisdale,mallaig-lochboisdale,2025-05-01,,46,29,0,9,17,15,14,63.0,51.7,https://corporate.calmac.co.uk/media/h4plascm/mallaig-lochboisdale.pdf
+Mallaig - Lochboisdale,mallaig-lochboisdale,2025-06-01,,56,48,2,0,10,42,4,82.1,91.3,https://corporate.calmac.co.uk/media/h4plascm/mallaig-lochboisdale.pdf
+Mallaig - Lochboisdale,mallaig-lochboisdale,2025-07-01,,20,19,0,1,1,15,4,95.0,78.9,https://corporate.calmac.co.uk/media/h4plascm/mallaig-lochboisdale.pdf
+Mallaig - Lochboisdale,mallaig-lochboisdale,2025-08-01,,84,72,1,3,13,56,15,84.5,78.9,https://corporate.calmac.co.uk/media/fedpflkh/mallaig-lochboisdale.pdf
+Mallaig - Lochboisdale,mallaig-lochboisdale,2025-09-01,,82,55,0,7,27,39,16,67.1,70.9,https://corporate.calmac.co.uk/media/fedpflkh/mallaig-lochboisdale.pdf
+Mallaig - Lochboisdale,mallaig-lochboisdale,2025-10-01,,68,52,0,0,16,42,10,76.5,80.8,https://corporate.calmac.co.uk/media/fedpflkh/mallaig-lochboisdale.pdf
+Mallaig - Lochboisdale,mallaig-lochboisdale,2025-11-01,,8,6,2,0,4,3,1,50.0,75.0,https://corporate.calmac.co.uk/media/fedpflkh/mallaig-lochboisdale.pdf
 Mallaig - Lochboisdale,mallaig-lochboisdale,2025-12-01,South Uist,32,15,0,1,17,10,5,46.88,66.67,https://corporate.calmac.co.uk/media/1wpklqbn/south-uist.pdf
 Mallaig - Lochboisdale,mallaig-lochboisdale,2026-01-01,South Uist,7,2,0,2,5,1,1,28.57,50.0,https://corporate.calmac.co.uk/media/1wpklqbn/south-uist.pdf
 Mallaig - Lochboisdale,mallaig-lochboisdale,2026-02-01,South Uist,33,16,0,8,17,9,7,48.48,56.25,https://corporate.calmac.co.uk/media/1wpklqbn/south-uist.pdf
@@ -142,18 +563,68 @@ Mallaig - Lochboisdale,mallaig-lochboisdale,2026-08-01,South Uist,82,79,2,1,5,64
 Mallaig - Lochboisdale,mallaig-lochboisdale,2026-09-01,South Uist,74,42,2,0,34,26,14,54.05,65.0,https://corporate.calmac.co.uk/media/1wpklqbn/south-uist.pdf
 Mallaig - Lochboisdale,mallaig-lochboisdale,2026-10-01,South Uist,54,38,2,0,18,26,10,66.67,72.22,https://corporate.calmac.co.uk/media/1wpklqbn/south-uist.pdf
 Mallaig - Lochboisdale,mallaig-lochboisdale,2026-11-01,South Uist,12,4,2,0,10,2,0,16.67,100.0,https://corporate.calmac.co.uk/media/1wpklqbn/south-uist.pdf
-Oban - Castlebay/Lochboisdale,oban-castlebay-lochboisdale,2025-12-01,Barra,58,47,0,1,11,34,13,81.03,72.34,https://corporate.calmac.co.uk/media/df0h5gbt/barra.pdf
-Oban - Castlebay/Lochboisdale,oban-castlebay-lochboisdale,2026-01-01,Barra,80,49,10,0,41,30,9,48.75,76.92,https://corporate.calmac.co.uk/media/df0h5gbt/barra.pdf
-Oban - Castlebay/Lochboisdale,oban-castlebay-lochboisdale,2026-02-01,Barra,46,47,11,4,10,27,9,78.26,75.0,https://corporate.calmac.co.uk/media/df0h5gbt/barra.pdf
-Oban - Castlebay/Lochboisdale,oban-castlebay-lochboisdale,2026-03-01,Barra,82,49,18,5,51,16,15,37.8,51.61,https://corporate.calmac.co.uk/media/df0h5gbt/barra.pdf
-Oban - Castlebay/Lochboisdale,oban-castlebay-lochboisdale,2026-04-01,Barra,67,37,0,0,30,28,9,55.22,75.68,https://corporate.calmac.co.uk/media/df0h5gbt/barra.pdf
-Oban - Castlebay/Lochboisdale,oban-castlebay-lochboisdale,2026-05-01,Barra,62,63,1,0,0,43,19,100.0,69.35,https://corporate.calmac.co.uk/media/df0h5gbt/barra.pdf
-Oban - Castlebay/Lochboisdale,oban-castlebay-lochboisdale,2026-06-01,Barra,60,60,0,0,0,56,4,100.0,93.33,https://corporate.calmac.co.uk/media/df0h5gbt/barra.pdf
-Oban - Castlebay/Lochboisdale,oban-castlebay-lochboisdale,2026-07-01,Barra,62,62,0,0,0,46,16,100.0,74.19,https://corporate.calmac.co.uk/media/df0h5gbt/barra.pdf
-Oban - Castlebay/Lochboisdale,oban-castlebay-lochboisdale,2026-08-01,Barra,66,63,0,0,3,54,9,95.45,85.71,https://corporate.calmac.co.uk/media/df0h5gbt/barra.pdf
-Oban - Castlebay/Lochboisdale,oban-castlebay-lochboisdale,2026-09-01,Barra,64,44,0,0,20,28,16,68.75,63.64,https://corporate.calmac.co.uk/media/df0h5gbt/barra.pdf
-Oban - Castlebay/Lochboisdale,oban-castlebay-lochboisdale,2026-10-01,Barra,63,52,2,1,13,37,13,79.37,74.0,https://corporate.calmac.co.uk/media/df0h5gbt/barra.pdf
-Oban - Castlebay/Lochboisdale,oban-castlebay-lochboisdale,2026-11-01,Barra,66,59,8,0,15,44,7,77.27,86.27,https://corporate.calmac.co.uk/media/df0h5gbt/barra.pdf
+Oban - Castlebay/Lochboisdale,oban-castlebay-lochboisdale,2023-11-01,,98,84,4,2,18,59,21,81.6,73.8,https://corporate.calmac.co.uk/media/zwqaujxw/oban-castlebay-lochboisdale.pdf
+Oban - Castlebay/Lochboisdale,oban-castlebay-lochboisdale,2023-12-01,,60,51,8,2,17,31,12,71.7,72.1,https://corporate.calmac.co.uk/media/zwqaujxw/oban-castlebay-lochboisdale.pdf
+Oban - Castlebay/Lochboisdale,oban-castlebay-lochboisdale,2024-01-01,,86,56,2,0,32,44,10,62.8,81.5,https://corporate.calmac.co.uk/media/zwqaujxw/oban-castlebay-lochboisdale.pdf
+Oban - Castlebay/Lochboisdale,oban-castlebay-lochboisdale,2024-02-01,,82,56,8,5,34,38,10,58.5,79.2,https://corporate.calmac.co.uk/media/zwqaujxw/oban-castlebay-lochboisdale.pdf
+Oban - Castlebay/Lochboisdale,oban-castlebay-lochboisdale,2024-03-01,,70,54,12,1,28,19,23,60.0,45.2,https://corporate.calmac.co.uk/media/zwqaujxw/oban-castlebay-lochboisdale.pdf
+Oban - Castlebay/Lochboisdale,oban-castlebay-lochboisdale,2024-04-01,,60,63,17,3,14,41,5,76.7,89.1,https://corporate.calmac.co.uk/media/zwqaujxw/oban-castlebay-lochboisdale.pdf
+Oban - Castlebay/Lochboisdale,oban-castlebay-lochboisdale,2024-05-01,,62,77,15,0,0,60,2,100.0,96.8,https://corporate.calmac.co.uk/media/zwqaujxw/oban-castlebay-lochboisdale.pdf
+Oban - Castlebay/Lochboisdale,oban-castlebay-lochboisdale,2024-06-01,,60,58,0,0,2,49,9,96.7,84.5,https://corporate.calmac.co.uk/media/zwqaujxw/oban-castlebay-lochboisdale.pdf
+Oban - Castlebay/Lochboisdale,oban-castlebay-lochboisdale,2024-07-01,,62,61,1,0,2,50,10,96.8,83.3,https://corporate.calmac.co.uk/media/zwqaujxw/oban-castlebay-lochboisdale.pdf
+Oban - Castlebay/Lochboisdale,oban-castlebay-lochboisdale,2024-08-01,,62,65,5,0,2,51,9,96.8,85.0,https://corporate.calmac.co.uk/media/zwqaujxw/oban-castlebay-lochboisdale.pdf
+Oban - Castlebay/Lochboisdale,oban-castlebay-lochboisdale,2024-09-01,,60,64,6,0,2,54,4,96.7,93.1,https://corporate.calmac.co.uk/media/zwqaujxw/oban-castlebay-lochboisdale.pdf
+Oban - Castlebay/Lochboisdale,oban-castlebay-lochboisdale,2024-10-01,,56,58,13,1,11,38,7,80.4,84.4,https://corporate.calmac.co.uk/media/zwqaujxw/oban-castlebay-lochboisdale.pdf
+Oban - Castlebay/Lochboisdale,oban-castlebay-lochboisdale,2024-11-01,,78,50,16,2,44,33,1,43.6,97.1,https://corporate.calmac.co.uk/media/xk1bzkio/oban-castlebay-lochboisdale.pdf
+Oban - Castlebay/Lochboisdale,oban-castlebay-lochboisdale,2024-12-01,,44,45,8,0,7,26,11,84.1,70.3,https://corporate.calmac.co.uk/media/xk1bzkio/oban-castlebay-lochboisdale.pdf
+Oban - Castlebay/Lochboisdale,oban-castlebay-lochboisdale,2025-01-01,,80,71,6,0,15,49,16,81.3,75.4,https://corporate.calmac.co.uk/media/xk1bzkio/oban-castlebay-lochboisdale.pdf
+Oban - Castlebay/Lochboisdale,oban-castlebay-lochboisdale,2025-02-01,,76,45,9,7,40,20,16,47.4,55.6,https://corporate.calmac.co.uk/media/xk1bzkio/oban-castlebay-lochboisdale.pdf
+Oban - Castlebay/Lochboisdale,oban-castlebay-lochboisdale,2025-03-01,,88,68,19,8,39,27,22,55.7,55.1,https://corporate.calmac.co.uk/media/xk1bzkio/oban-castlebay-lochboisdale.pdf
+Oban - Castlebay/Lochboisdale,oban-castlebay-lochboisdale,2025-04-01,,92,103,12,2,1,79,12,98.9,86.8,https://corporate.calmac.co.uk/media/xk1bzkio/oban-castlebay-lochboisdale.pdf
+Oban - Castlebay/Lochboisdale,oban-castlebay-lochboisdale,2025-05-01,,90,89,8,3,9,70,11,90.0,86.4,https://corporate.calmac.co.uk/media/xk1bzkio/oban-castlebay-lochboisdale.pdf
+Oban - Castlebay/Lochboisdale,oban-castlebay-lochboisdale,2025-06-01,,78,73,1,1,6,66,6,92.3,91.7,https://corporate.calmac.co.uk/media/xk1bzkio/oban-castlebay-lochboisdale.pdf
+Oban - Castlebay/Lochboisdale,oban-castlebay-lochboisdale,2025-07-01,,102,103,1,0,0,85,17,100.0,83.3,https://corporate.calmac.co.uk/media/xk1bzkio/oban-castlebay-lochboisdale.pdf
+Oban - Castlebay/Lochboisdale,oban-castlebay-lochboisdale,2025-08-01,,62,61,3,0,4,48,10,93.5,82.8,https://corporate.calmac.co.uk/media/0omf3qwe/oban-castlebay-lochboisdale.pdf
+Oban - Castlebay/Lochboisdale,oban-castlebay-lochboisdale,2025-09-01,,60,63,9,0,6,40,14,90.0,74.1,https://corporate.calmac.co.uk/media/0omf3qwe/oban-castlebay-lochboisdale.pdf
+Oban - Castlebay/Lochboisdale,oban-castlebay-lochboisdale,2025-10-01,,56,45,3,0,14,33,9,75.0,78.6,https://corporate.calmac.co.uk/media/0omf3qwe/oban-castlebay-lochboisdale.pdf
+Oban - Castlebay/Lochboisdale,oban-castlebay-lochboisdale,2025-11-01,,71,52,3,1,22,37,12,69.0,75.5,https://corporate.calmac.co.uk/media/0omf3qwe/oban-castlebay-lochboisdale.pdf
+Oban - Castlebay/Lochboisdale,oban-castlebay-lochboisdale,2025-12-01,South Uist,58,47,0,1,11,34,13,81.03,72.34,https://corporate.calmac.co.uk/media/1wpklqbn/south-uist.pdf
+Oban - Castlebay/Lochboisdale,oban-castlebay-lochboisdale,2026-01-01,South Uist,80,49,10,0,41,30,9,48.75,76.92,https://corporate.calmac.co.uk/media/1wpklqbn/south-uist.pdf
+Oban - Castlebay/Lochboisdale,oban-castlebay-lochboisdale,2026-02-01,South Uist,46,47,11,4,10,27,9,78.26,75.0,https://corporate.calmac.co.uk/media/1wpklqbn/south-uist.pdf
+Oban - Castlebay/Lochboisdale,oban-castlebay-lochboisdale,2026-03-01,South Uist,82,49,18,5,51,16,15,37.8,51.61,https://corporate.calmac.co.uk/media/1wpklqbn/south-uist.pdf
+Oban - Castlebay/Lochboisdale,oban-castlebay-lochboisdale,2026-04-01,South Uist,67,37,0,0,30,28,9,55.22,75.68,https://corporate.calmac.co.uk/media/1wpklqbn/south-uist.pdf
+Oban - Castlebay/Lochboisdale,oban-castlebay-lochboisdale,2026-05-01,South Uist,62,63,1,0,0,43,19,100.0,69.35,https://corporate.calmac.co.uk/media/1wpklqbn/south-uist.pdf
+Oban - Castlebay/Lochboisdale,oban-castlebay-lochboisdale,2026-06-01,South Uist,60,60,0,0,0,56,4,100.0,93.33,https://corporate.calmac.co.uk/media/1wpklqbn/south-uist.pdf
+Oban - Castlebay/Lochboisdale,oban-castlebay-lochboisdale,2026-07-01,South Uist,62,62,0,0,0,46,16,100.0,74.19,https://corporate.calmac.co.uk/media/1wpklqbn/south-uist.pdf
+Oban - Castlebay/Lochboisdale,oban-castlebay-lochboisdale,2026-08-01,South Uist,66,63,0,0,3,54,9,95.45,85.71,https://corporate.calmac.co.uk/media/1wpklqbn/south-uist.pdf
+Oban - Castlebay/Lochboisdale,oban-castlebay-lochboisdale,2026-09-01,South Uist,64,44,0,0,20,28,16,68.75,63.64,https://corporate.calmac.co.uk/media/1wpklqbn/south-uist.pdf
+Oban - Castlebay/Lochboisdale,oban-castlebay-lochboisdale,2026-10-01,South Uist,63,52,2,1,13,37,13,79.37,74.0,https://corporate.calmac.co.uk/media/1wpklqbn/south-uist.pdf
+Oban - Castlebay/Lochboisdale,oban-castlebay-lochboisdale,2026-11-01,South Uist,66,59,8,0,15,44,7,77.27,86.27,https://corporate.calmac.co.uk/media/1wpklqbn/south-uist.pdf
+Oban - Coll/Tiree,oban-coll-tiree,2023-11-01,,84,83,0,1,1,79,4,98.8,95.2,https://corporate.calmac.co.uk/media/ty2kqdwo/oban-coll-tiree.pdf
+Oban - Coll/Tiree,oban-coll-tiree,2023-12-01,,80,58,7,5,29,39,12,63.8,76.5,https://corporate.calmac.co.uk/media/ty2kqdwo/oban-coll-tiree.pdf
+Oban - Coll/Tiree,oban-coll-tiree,2024-01-01,,86,67,4,6,23,50,13,73.3,79.4,https://corporate.calmac.co.uk/media/ty2kqdwo/oban-coll-tiree.pdf
+Oban - Coll/Tiree,oban-coll-tiree,2024-02-01,,92,79,4,5,17,63,12,81.5,84.0,https://corporate.calmac.co.uk/media/ty2kqdwo/oban-coll-tiree.pdf
+Oban - Coll/Tiree,oban-coll-tiree,2024-03-01,,92,87,4,2,9,75,8,90.2,90.4,https://corporate.calmac.co.uk/media/ty2kqdwo/oban-coll-tiree.pdf
+Oban - Coll/Tiree,oban-coll-tiree,2024-04-01,,119,101,0,3,18,86,15,84.9,85.1,https://corporate.calmac.co.uk/media/ty2kqdwo/oban-coll-tiree.pdf
+Oban - Coll/Tiree,oban-coll-tiree,2024-05-01,,125,112,5,2,18,93,14,85.6,86.9,https://corporate.calmac.co.uk/media/ty2kqdwo/oban-coll-tiree.pdf
+Oban - Coll/Tiree,oban-coll-tiree,2024-06-01,,129,123,0,2,6,108,15,95.3,87.8,https://corporate.calmac.co.uk/media/ty2kqdwo/oban-coll-tiree.pdf
+Oban - Coll/Tiree,oban-coll-tiree,2024-07-01,,144,144,1,2,1,115,28,99.3,80.4,https://corporate.calmac.co.uk/media/ty2kqdwo/oban-coll-tiree.pdf
+Oban - Coll/Tiree,oban-coll-tiree,2024-08-01,,132,129,0,5,3,110,19,97.7,85.3,https://corporate.calmac.co.uk/media/ty2kqdwo/oban-coll-tiree.pdf
+Oban - Coll/Tiree,oban-coll-tiree,2024-09-01,,120,113,2,1,9,98,13,92.5,88.3,https://corporate.calmac.co.uk/media/ty2kqdwo/oban-coll-tiree.pdf
+Oban - Coll/Tiree,oban-coll-tiree,2024-10-01,,112,108,12,4,16,80,16,85.7,83.3,https://corporate.calmac.co.uk/media/ty2kqdwo/oban-coll-tiree.pdf
+Oban - Coll/Tiree,oban-coll-tiree,2024-11-01,,84,74,1,1,11,58,15,86.9,79.5,https://corporate.calmac.co.uk/media/vxwivl5k/oban-coll-tiree.pdf
+Oban - Coll/Tiree,oban-coll-tiree,2024-12-01,,89,72,1,11,18,46,25,79.8,64.8,https://corporate.calmac.co.uk/media/vxwivl5k/oban-coll-tiree.pdf
+Oban - Coll/Tiree,oban-coll-tiree,2025-01-01,,87,82,5,4,10,60,17,88.5,77.9,https://corporate.calmac.co.uk/media/vxwivl5k/oban-coll-tiree.pdf
+Oban - Coll/Tiree,oban-coll-tiree,2025-02-01,,88,64,0,7,24,44,20,72.7,68.8,https://corporate.calmac.co.uk/media/vxwivl5k/oban-coll-tiree.pdf
+Oban - Coll/Tiree,oban-coll-tiree,2025-03-01,,104,93,3,3,14,59,31,86.5,65.6,https://corporate.calmac.co.uk/media/vxwivl5k/oban-coll-tiree.pdf
+Oban - Coll/Tiree,oban-coll-tiree,2025-04-01,,118,115,3,3,6,95,17,94.9,84.8,https://corporate.calmac.co.uk/media/vxwivl5k/oban-coll-tiree.pdf
+Oban - Coll/Tiree,oban-coll-tiree,2025-05-01,,121,111,0,4,10,86,25,91.7,77.5,https://corporate.calmac.co.uk/media/vxwivl5k/oban-coll-tiree.pdf
+Oban - Coll/Tiree,oban-coll-tiree,2025-06-01,,129,130,1,1,0,100,29,100.0,77.5,https://corporate.calmac.co.uk/media/vxwivl5k/oban-coll-tiree.pdf
+Oban - Coll/Tiree,oban-coll-tiree,2025-07-01,,144,145,1,1,0,115,29,100.0,79.9,https://corporate.calmac.co.uk/media/vxwivl5k/oban-coll-tiree.pdf
+Oban - Coll/Tiree,oban-coll-tiree,2025-08-01,,132,124,0,3,8,107,17,93.9,86.3,https://corporate.calmac.co.uk/media/4zte31l0/oban-coll-tiree.pdf
+Oban - Coll/Tiree,oban-coll-tiree,2025-09-01,,118,111,3,3,10,83,25,91.5,76.9,https://corporate.calmac.co.uk/media/4zte31l0/oban-coll-tiree.pdf
+Oban - Coll/Tiree,oban-coll-tiree,2025-10-01,,108,100,6,2,14,83,11,87.0,88.3,https://corporate.calmac.co.uk/media/4zte31l0/oban-coll-tiree.pdf
+Oban - Coll/Tiree,oban-coll-tiree,2025-11-01,,84,79,2,2,7,72,5,91.7,93.5,https://corporate.calmac.co.uk/media/4zte31l0/oban-coll-tiree.pdf
 Oban - Coll/Tiree,oban-coll-tiree,2025-12-01,Coll / Tiree,88,66,1,6,23,54,11,73.86,83.08,https://corporate.calmac.co.uk/media/k2hpere2/coll-tiree.pdf
 Oban - Coll/Tiree,oban-coll-tiree,2026-01-01,Coll / Tiree,90,58,1,3,33,36,21,63.33,63.16,https://corporate.calmac.co.uk/media/k2hpere2/coll-tiree.pdf
 Oban - Coll/Tiree,oban-coll-tiree,2026-02-01,Coll / Tiree,81,78,3,4,6,63,12,92.59,84.0,https://corporate.calmac.co.uk/media/k2hpere2/coll-tiree.pdf
@@ -166,6 +637,31 @@ Oban - Coll/Tiree,oban-coll-tiree,2026-08-01,Coll / Tiree,136,132,5,1,9,102,25,9
 Oban - Coll/Tiree,oban-coll-tiree,2026-09-01,Coll / Tiree,123,114,3,3,12,91,20,90.24,81.98,https://corporate.calmac.co.uk/media/k2hpere2/coll-tiree.pdf
 Oban - Coll/Tiree,oban-coll-tiree,2026-10-01,Coll / Tiree,111,97,7,7,21,72,18,81.08,80.0,https://corporate.calmac.co.uk/media/k2hpere2/coll-tiree.pdf
 Oban - Coll/Tiree,oban-coll-tiree,2026-11-01,Coll / Tiree,88,72,4,2,20,57,11,77.27,83.82,https://corporate.calmac.co.uk/media/k2hpere2/coll-tiree.pdf
+Oban - Colonsay,oban-colonsay,2023-11-01,,22,22,0,0,0,18,4,100.0,81.8,https://corporate.calmac.co.uk/media/5kthec3b/oban-colonsay.pdf
+Oban - Colonsay,oban-colonsay,2023-12-01,,24,20,0,1,4,13,7,83.3,65.0,https://corporate.calmac.co.uk/media/5kthec3b/oban-colonsay.pdf
+Oban - Colonsay,oban-colonsay,2024-01-01,,20,22,4,0,2,15,3,90.0,83.3,https://corporate.calmac.co.uk/media/5kthec3b/oban-colonsay.pdf
+Oban - Colonsay,oban-colonsay,2024-02-01,,24,18,2,0,8,8,8,66.7,50.0,https://corporate.calmac.co.uk/media/5kthec3b/oban-colonsay.pdf
+Oban - Colonsay,oban-colonsay,2024-03-01,,28,28,0,0,0,21,7,100.0,75.0,https://corporate.calmac.co.uk/media/5kthec3b/oban-colonsay.pdf
+Oban - Colonsay,oban-colonsay,2024-04-01,,44,40,0,0,4,34,6,90.9,85.0,https://corporate.calmac.co.uk/media/5kthec3b/oban-colonsay.pdf
+Oban - Colonsay,oban-colonsay,2024-05-01,,44,42,0,0,2,40,2,95.5,95.2,https://corporate.calmac.co.uk/media/5kthec3b/oban-colonsay.pdf
+Oban - Colonsay,oban-colonsay,2024-06-01,,42,47,5,1,0,41,1,100.0,97.6,https://corporate.calmac.co.uk/media/5kthec3b/oban-colonsay.pdf
+Oban - Colonsay,oban-colonsay,2024-07-01,,46,50,4,0,0,36,10,100.0,78.3,https://corporate.calmac.co.uk/media/5kthec3b/oban-colonsay.pdf
+Oban - Colonsay,oban-colonsay,2024-08-01,,44,48,4,0,0,35,9,100.0,79.5,https://corporate.calmac.co.uk/media/5kthec3b/oban-colonsay.pdf
+Oban - Colonsay,oban-colonsay,2024-09-01,,44,43,2,0,3,39,2,93.2,95.1,https://corporate.calmac.co.uk/media/5kthec3b/oban-colonsay.pdf
+Oban - Colonsay,oban-colonsay,2024-10-01,,40,36,0,0,4,30,6,90.0,83.3,https://corporate.calmac.co.uk/media/5kthec3b/oban-colonsay.pdf
+Oban - Colonsay,oban-colonsay,2024-11-01,,20,20,2,0,2,18,0,90.0,100.0,https://corporate.calmac.co.uk/media/5z0jlu4q/oban-colonsay.pdf
+Oban - Colonsay,oban-colonsay,2024-12-01,,24,24,2,1,2,14,8,91.7,63.6,https://corporate.calmac.co.uk/media/5z0jlu4q/oban-colonsay.pdf
+Oban - Colonsay,oban-colonsay,2025-01-01,,26,22,0,0,4,22,0,84.6,100.0,https://corporate.calmac.co.uk/media/5z0jlu4q/oban-colonsay.pdf
+Oban - Colonsay,oban-colonsay,2025-02-01,,24,22,0,0,2,18,4,91.7,81.8,https://corporate.calmac.co.uk/media/5z0jlu4q/oban-colonsay.pdf
+Oban - Colonsay,oban-colonsay,2025-03-01,,28,24,0,0,4,19,5,85.7,79.2,https://corporate.calmac.co.uk/media/5z0jlu4q/oban-colonsay.pdf
+Oban - Colonsay,oban-colonsay,2025-04-01,,46,45,0,0,1,42,3,97.8,93.3,https://corporate.calmac.co.uk/media/5z0jlu4q/oban-colonsay.pdf
+Oban - Colonsay,oban-colonsay,2025-05-01,,52,47,2,0,7,43,2,86.5,95.6,https://corporate.calmac.co.uk/media/5z0jlu4q/oban-colonsay.pdf
+Oban - Colonsay,oban-colonsay,2025-06-01,,44,41,0,0,3,36,5,93.2,87.8,https://corporate.calmac.co.uk/media/5z0jlu4q/oban-colonsay.pdf
+Oban - Colonsay,oban-colonsay,2025-07-01,,38,43,5,1,0,38,0,100.0,100.0,https://corporate.calmac.co.uk/media/5z0jlu4q/oban-colonsay.pdf
+Oban - Colonsay,oban-colonsay,2025-08-01,,44,36,0,1,8,32,4,81.8,88.9,https://corporate.calmac.co.uk/media/xyybe4te/oban-colonsay.pdf
+Oban - Colonsay,oban-colonsay,2025-09-01,,56,46,0,1,10,37,9,82.1,80.4,https://corporate.calmac.co.uk/media/xyybe4te/oban-colonsay.pdf
+Oban - Colonsay,oban-colonsay,2025-10-01,,50,42,0,0,8,35,7,84.0,83.3,https://corporate.calmac.co.uk/media/xyybe4te/oban-colonsay.pdf
+Oban - Colonsay,oban-colonsay,2025-11-01,,24,28,6,1,2,18,4,91.7,81.8,https://corporate.calmac.co.uk/media/xyybe4te/oban-colonsay.pdf
 Oban - Colonsay,oban-colonsay,2025-12-01,Colonsay,28,26,0,0,2,24,2,92.86,92.31,https://corporate.calmac.co.uk/media/vxvazjvo/colonsay.pdf
 Oban - Colonsay,oban-colonsay,2026-01-01,Colonsay,26,22,0,0,4,17,5,84.62,77.27,https://corporate.calmac.co.uk/media/vxvazjvo/colonsay.pdf
 Oban - Colonsay,oban-colonsay,2026-02-01,Colonsay,24,20,0,1,4,18,2,83.33,90.0,https://corporate.calmac.co.uk/media/vxvazjvo/colonsay.pdf
@@ -178,6 +674,19 @@ Oban - Colonsay,oban-colonsay,2026-08-01,Colonsay,44,40,0,0,4,36,4,90.91,90.0,ht
 Oban - Colonsay,oban-colonsay,2026-09-01,Colonsay,41,37,0,0,4,34,3,90.24,91.89,https://corporate.calmac.co.uk/media/vxvazjvo/colonsay.pdf
 Oban - Colonsay,oban-colonsay,2026-10-01,Colonsay,38,32,0,0,6,28,4,84.21,87.5,https://corporate.calmac.co.uk/media/vxvazjvo/colonsay.pdf
 Oban - Colonsay,oban-colonsay,2026-11-01,Colonsay,26,22,2,0,6,17,3,76.92,85.0,https://corporate.calmac.co.uk/media/vxvazjvo/colonsay.pdf
+Oban - Craignure,oban-craignure,2024-11-01,,363,355,21,0,29,308,26,92.0,92.2,https://corporate.calmac.co.uk/media/ipsj52c1/oban-craignure.pdf
+Oban - Craignure,oban-craignure,2024-12-01,,404,285,9,0,128,116,160,68.3,42.0,https://corporate.calmac.co.uk/media/ipsj52c1/oban-craignure.pdf
+Oban - Craignure,oban-craignure,2025-01-01,,348,394,63,0,17,266,65,95.1,80.4,https://corporate.calmac.co.uk/media/ipsj52c1/oban-craignure.pdf
+Oban - Craignure,oban-craignure,2025-02-01,,377,366,9,0,20,332,25,94.7,93.0,https://corporate.calmac.co.uk/media/ipsj52c1/oban-craignure.pdf
+Oban - Craignure,oban-craignure,2025-03-01,,291,282,3,0,12,243,36,95.9,87.1,https://corporate.calmac.co.uk/media/ipsj52c1/oban-craignure.pdf
+Oban - Craignure,oban-craignure,2025-04-01,,592,545,2,0,49,506,37,91.7,93.2,https://corporate.calmac.co.uk/media/ipsj52c1/oban-craignure.pdf
+Oban - Craignure,oban-craignure,2025-05-01,,612,613,1,0,0,567,45,100.0,92.6,https://corporate.calmac.co.uk/media/ipsj52c1/oban-craignure.pdf
+Oban - Craignure,oban-craignure,2025-06-01,,588,589,1,0,0,539,49,100.0,91.7,https://corporate.calmac.co.uk/media/ipsj52c1/oban-craignure.pdf
+Oban - Craignure,oban-craignure,2025-07-01,,644,644,0,0,0,594,50,100.0,92.2,https://corporate.calmac.co.uk/media/ipsj52c1/oban-craignure.pdf
+Oban - Craignure,oban-craignure,2025-08-01,,624,585,0,0,39,536,49,93.8,91.6,https://corporate.calmac.co.uk/media/mg0fancr/oban-craignure.pdf
+Oban - Craignure,oban-craignure,2025-09-01,,602,601,3,0,4,565,33,99.3,94.5,https://corporate.calmac.co.uk/media/mg0fancr/oban-craignure.pdf
+Oban - Craignure,oban-craignure,2025-10-01,,501,436,3,0,68,420,13,86.4,97.0,https://corporate.calmac.co.uk/media/mg0fancr/oban-craignure.pdf
+Oban - Craignure,oban-craignure,2025-11-01,,350,360,36,0,26,304,20,92.6,93.8,https://corporate.calmac.co.uk/media/mg0fancr/oban-craignure.pdf
 Oban - Craignure,oban-craignure,2025-12-01,Mull,386,354,13,0,45,317,24,88.34,92.96,https://corporate.calmac.co.uk/media/gvvlhyph/mull.pdf
 Oban - Craignure,oban-craignure,2026-01-01,Mull,416,380,12,0,48,319,49,88.46,86.68,https://corporate.calmac.co.uk/media/gvvlhyph/mull.pdf
 Oban - Craignure,oban-craignure,2026-02-01,Mull,392,387,2,0,7,363,22,98.21,94.29,https://corporate.calmac.co.uk/media/gvvlhyph/mull.pdf
@@ -190,6 +699,108 @@ Oban - Craignure,oban-craignure,2026-08-01,Mull,626,619,0,0,7,510,109,98.88,82.3
 Oban - Craignure,oban-craignure,2026-09-01,Mull,602,590,2,0,14,505,83,97.67,85.88,https://corporate.calmac.co.uk/media/gvvlhyph/mull.pdf
 Oban - Craignure,oban-craignure,2026-10-01,Mull,541,499,2,0,44,422,75,91.87,84.91,https://corporate.calmac.co.uk/media/gvvlhyph/mull.pdf
 Oban - Craignure,oban-craignure,2026-11-01,Mull,412,352,3,0,63,250,99,84.71,71.63,https://corporate.calmac.co.uk/media/gvvlhyph/mull.pdf
+Oban - Lismore,oban-lismore,2023-11-01,,208,202,0,0,6,199,3,97.1,98.5,https://corporate.calmac.co.uk/media/2ojbiyg4/oban-lismore.pdf
+Oban - Lismore,oban-lismore,2023-12-01,,207,192,4,0,19,184,4,90.8,97.9,https://corporate.calmac.co.uk/media/2ojbiyg4/oban-lismore.pdf
+Oban - Lismore,oban-lismore,2024-01-01,,212,187,0,0,25,185,2,88.2,98.9,https://corporate.calmac.co.uk/media/2ojbiyg4/oban-lismore.pdf
+Oban - Lismore,oban-lismore,2024-02-01,,204,202,0,0,2,202,0,99.0,100.0,https://corporate.calmac.co.uk/media/2ojbiyg4/oban-lismore.pdf
+Oban - Lismore,oban-lismore,2024-03-01,,215,213,0,0,2,213,0,99.1,100.0,https://corporate.calmac.co.uk/media/2ojbiyg4/oban-lismore.pdf
+Oban - Lismore,oban-lismore,2024-04-01,,212,204,0,0,8,204,0,96.2,100.0,https://corporate.calmac.co.uk/media/2ojbiyg4/oban-lismore.pdf
+Oban - Lismore,oban-lismore,2024-05-01,,226,224,0,0,2,222,2,99.1,99.1,https://corporate.calmac.co.uk/media/2ojbiyg4/oban-lismore.pdf
+Oban - Lismore,oban-lismore,2024-06-01,,220,220,0,0,0,220,0,100.0,100.0,https://corporate.calmac.co.uk/media/2ojbiyg4/oban-lismore.pdf
+Oban - Lismore,oban-lismore,2024-07-01,,225,225,0,0,0,221,4,100.0,98.2,https://corporate.calmac.co.uk/media/2ojbiyg4/oban-lismore.pdf
+Oban - Lismore,oban-lismore,2024-08-01,,223,223,0,0,0,223,0,100.0,100.0,https://corporate.calmac.co.uk/media/2ojbiyg4/oban-lismore.pdf
+Oban - Lismore,oban-lismore,2024-09-01,,209,213,3,0,0,206,3,100.0,98.6,https://corporate.calmac.co.uk/media/2ojbiyg4/oban-lismore.pdf
+Oban - Lismore,oban-lismore,2024-10-01,,220,215,0,0,5,213,2,97.7,99.1,https://corporate.calmac.co.uk/media/2ojbiyg4/oban-lismore.pdf
+Oban - Lismore,oban-lismore,2024-11-01,,213,205,0,0,8,204,1,96.2,99.5,https://corporate.calmac.co.uk/media/k51hgjqs/oban-lismore.pdf
+Oban - Lismore,oban-lismore,2024-12-01,,208,168,0,0,40,168,0,80.8,100.0,https://corporate.calmac.co.uk/media/k51hgjqs/oban-lismore.pdf
+Oban - Lismore,oban-lismore,2025-01-01,,211,201,0,0,10,201,0,95.3,100.0,https://corporate.calmac.co.uk/media/k51hgjqs/oban-lismore.pdf
+Oban - Lismore,oban-lismore,2025-02-01,,202,196,0,0,6,194,2,97.0,99.0,https://corporate.calmac.co.uk/media/k51hgjqs/oban-lismore.pdf
+Oban - Lismore,oban-lismore,2025-03-01,,214,203,0,0,11,203,0,94.9,100.0,https://corporate.calmac.co.uk/media/k51hgjqs/oban-lismore.pdf
+Oban - Lismore,oban-lismore,2025-04-01,,210,207,0,0,3,207,0,98.6,100.0,https://corporate.calmac.co.uk/media/k51hgjqs/oban-lismore.pdf
+Oban - Lismore,oban-lismore,2025-05-01,,228,229,1,0,0,221,7,100.0,96.9,https://corporate.calmac.co.uk/media/k51hgjqs/oban-lismore.pdf
+Oban - Lismore,oban-lismore,2025-06-01,,218,216,0,0,2,214,2,99.1,99.1,https://corporate.calmac.co.uk/media/k51hgjqs/oban-lismore.pdf
+Oban - Lismore,oban-lismore,2025-07-01,,229,230,1,0,0,229,0,100.0,100.0,https://corporate.calmac.co.uk/media/k51hgjqs/oban-lismore.pdf
+Oban - Lismore,oban-lismore,2025-08-01,,221,217,4,0,8,211,2,96.4,99.1,https://corporate.calmac.co.uk/media/r4poas12/oban-lismore.pdf
+Oban - Lismore,oban-lismore,2025-09-01,,204,207,7,0,4,196,4,98.0,98.0,https://corporate.calmac.co.uk/media/r4poas12/oban-lismore.pdf
+Oban - Lismore,oban-lismore,2025-10-01,,211,199,2,0,14,192,5,93.4,97.5,https://corporate.calmac.co.uk/media/r4poas12/oban-lismore.pdf
+Oban - Lismore,oban-lismore,2025-11-01,,207,202,3,0,8,199,0,96.1,100.0,https://corporate.calmac.co.uk/media/r4poas12/oban-lismore.pdf
+Oban - Lismore,oban-lismore,2025-12-01,,211,191,6,0,26,184,1,87.7,99.5,https://corporate.calmac.co.uk/media/r4poas12/oban-lismore.pdf
+Oban - Lismore,oban-lismore,2026-01-01,,209,197,0,0,12,196,1,94.3,99.5,https://corporate.calmac.co.uk/media/r4poas12/oban-lismore.pdf
+Oban - Lismore,oban-lismore,2026-02-01,,193,192,0,0,1,190,2,99.5,99.0,https://corporate.calmac.co.uk/media/r4poas12/oban-lismore.pdf
+Oban - Lismore,oban-lismore,2026-03-01,,216,203,1,0,14,202,0,93.5,100.0,https://corporate.calmac.co.uk/media/r4poas12/oban-lismore.pdf
+Oban - Lismore,oban-lismore,2026-04-01,,209,207,0,0,2,207,0,99.0,100.0,https://corporate.calmac.co.uk/media/r4poas12/oban-lismore.pdf
+Oban - Lismore,oban-lismore,2026-05-01,,222,224,2,0,0,222,0,100.0,100.0,https://corporate.calmac.co.uk/media/r4poas12/oban-lismore.pdf
+Oban - Lismore,oban-lismore,2026-06-01,,218,225,24,0,17,201,0,92.2,100.0,https://corporate.calmac.co.uk/media/r4poas12/oban-lismore.pdf
+Oban - Lismore,oban-lismore,2026-07-01,,224,225,1,0,0,224,0,100.0,100.0,https://corporate.calmac.co.uk/media/r4poas12/oban-lismore.pdf
+Sconser - Raasay,sconser-raasay,2023-11-01,,504,498,0,0,6,497,1,98.8,99.8,https://corporate.calmac.co.uk/media/vyenbjfs/sconser-raasay.pdf
+Sconser - Raasay,sconser-raasay,2023-12-01,,474,426,2,0,50,417,7,89.5,98.3,https://corporate.calmac.co.uk/media/vyenbjfs/sconser-raasay.pdf
+Sconser - Raasay,sconser-raasay,2024-01-01,,484,436,2,0,50,429,5,89.7,98.8,https://corporate.calmac.co.uk/media/vyenbjfs/sconser-raasay.pdf
+Sconser - Raasay,sconser-raasay,2024-02-01,,486,474,0,0,12,469,5,97.5,98.9,https://corporate.calmac.co.uk/media/vyenbjfs/sconser-raasay.pdf
+Sconser - Raasay,sconser-raasay,2024-03-01,,510,494,0,0,16,493,1,96.9,99.8,https://corporate.calmac.co.uk/media/vyenbjfs/sconser-raasay.pdf
+Sconser - Raasay,sconser-raasay,2024-04-01,,504,482,0,0,22,480,2,95.6,99.6,https://corporate.calmac.co.uk/media/vyenbjfs/sconser-raasay.pdf
+Sconser - Raasay,sconser-raasay,2024-05-01,,528,528,0,0,0,523,5,100.0,99.1,https://corporate.calmac.co.uk/media/vyenbjfs/sconser-raasay.pdf
+Sconser - Raasay,sconser-raasay,2024-06-01,,496,497,1,0,0,492,4,100.0,99.2,https://corporate.calmac.co.uk/media/vyenbjfs/sconser-raasay.pdf
+Sconser - Raasay,sconser-raasay,2024-07-01,,518,518,0,0,0,518,0,100.0,100.0,https://corporate.calmac.co.uk/media/vyenbjfs/sconser-raasay.pdf
+Sconser - Raasay,sconser-raasay,2024-08-01,,524,522,0,0,2,517,5,99.6,99.0,https://corporate.calmac.co.uk/media/vyenbjfs/sconser-raasay.pdf
+Sconser - Raasay,sconser-raasay,2024-09-01,,496,516,26,0,6,483,7,98.8,98.6,https://corporate.calmac.co.uk/media/vyenbjfs/sconser-raasay.pdf
+Sconser - Raasay,sconser-raasay,2024-10-01,,520,525,27,0,22,488,10,95.8,98.0,https://corporate.calmac.co.uk/media/vyenbjfs/sconser-raasay.pdf
+Sconser - Raasay,sconser-raasay,2024-11-01,,507,482,0,0,25,481,1,95.1,99.8,https://corporate.calmac.co.uk/media/0stnuoaq/sconser-raasay.pdf
+Sconser - Raasay,sconser-raasay,2024-12-01,,474,422,0,0,52,418,4,89.0,99.1,https://corporate.calmac.co.uk/media/0stnuoaq/sconser-raasay.pdf
+Sconser - Raasay,sconser-raasay,2025-01-01,,484,443,1,0,42,439,3,91.3,99.3,https://corporate.calmac.co.uk/media/0stnuoaq/sconser-raasay.pdf
+Sconser - Raasay,sconser-raasay,2025-02-01,,468,410,2,0,60,408,0,87.2,100.0,https://corporate.calmac.co.uk/media/0stnuoaq/sconser-raasay.pdf
+Sconser - Raasay,sconser-raasay,2025-03-01,,512,504,4,0,12,499,1,97.7,99.8,https://corporate.calmac.co.uk/media/0stnuoaq/sconser-raasay.pdf
+Sconser - Raasay,sconser-raasay,2025-04-01,,502,504,2,0,0,502,0,100.0,100.0,https://corporate.calmac.co.uk/media/0stnuoaq/sconser-raasay.pdf
+Sconser - Raasay,sconser-raasay,2025-05-01,,530,530,0,0,0,525,5,100.0,99.1,https://corporate.calmac.co.uk/media/0stnuoaq/sconser-raasay.pdf
+Sconser - Raasay,sconser-raasay,2025-06-01,,496,498,2,0,0,493,3,100.0,99.4,https://corporate.calmac.co.uk/media/0stnuoaq/sconser-raasay.pdf
+Sconser - Raasay,sconser-raasay,2025-07-01,,518,516,0,0,2,508,8,99.6,98.4,https://corporate.calmac.co.uk/media/0stnuoaq/sconser-raasay.pdf
+Sconser - Raasay,sconser-raasay,2025-08-01,,512,490,2,0,24,487,1,95.3,99.8,https://corporate.calmac.co.uk/media/ocade2qs/sconser-raasay.pdf
+Sconser - Raasay,sconser-raasay,2025-09-01,,508,586,80,0,2,501,5,99.6,99.0,https://corporate.calmac.co.uk/media/ocade2qs/sconser-raasay.pdf
+Sconser - Raasay,sconser-raasay,2025-10-01,,522,619,151,0,54,466,2,89.7,99.6,https://corporate.calmac.co.uk/media/ocade2qs/sconser-raasay.pdf
+Sconser - Raasay,sconser-raasay,2025-11-01,,496,472,0,0,24,468,4,95.2,99.2,https://corporate.calmac.co.uk/media/ocade2qs/sconser-raasay.pdf
+Sconser - Raasay,sconser-raasay,2025-12-01,,489,446,0,0,43,444,2,91.2,99.6,https://corporate.calmac.co.uk/media/ocade2qs/sconser-raasay.pdf
+Sconser - Raasay,sconser-raasay,2026-01-01,,491,487,0,0,4,485,2,99.2,99.6,https://corporate.calmac.co.uk/media/ocade2qs/sconser-raasay.pdf
+Sconser - Raasay,sconser-raasay,2026-02-01,,468,468,0,0,0,466,2,100.0,99.6,https://corporate.calmac.co.uk/media/ocade2qs/sconser-raasay.pdf
+Sconser - Raasay,sconser-raasay,2026-03-01,,512,488,0,0,24,486,2,95.3,99.6,https://corporate.calmac.co.uk/media/ocade2qs/sconser-raasay.pdf
+Sconser - Raasay,sconser-raasay,2026-04-01,,502,482,0,0,20,480,2,96.0,99.6,https://corporate.calmac.co.uk/media/ocade2qs/sconser-raasay.pdf
+Sconser - Raasay,sconser-raasay,2026-05-01,,518,518,0,0,0,518,0,100.0,100.0,https://corporate.calmac.co.uk/media/ocade2qs/sconser-raasay.pdf
+Sconser - Raasay,sconser-raasay,2026-06-01,,508,502,2,0,8,493,7,98.4,98.6,https://corporate.calmac.co.uk/media/ocade2qs/sconser-raasay.pdf
+Sconser - Raasay,sconser-raasay,2026-07-01,,518,520,2,0,0,514,4,100.0,99.2,https://corporate.calmac.co.uk/media/ocade2qs/sconser-raasay.pdf
+Tarbert LF - Lochranza,tarbert-lf-lochranza,2023-11-01,,48,46,0,0,2,46,0,95.8,100.0,https://corporate.calmac.co.uk/media/k11prfhz/tarbert-lf-lochranza.pdf
+Tarbert LF - Lochranza,tarbert-lf-lochranza,2023-12-01,,57,49,2,0,10,43,4,82.5,91.5,https://corporate.calmac.co.uk/media/k11prfhz/tarbert-lf-lochranza.pdf
+Tarbert LF - Lochranza,tarbert-lf-lochranza,2024-01-01,,57,48,6,2,15,40,2,73.7,95.2,https://corporate.calmac.co.uk/media/k11prfhz/tarbert-lf-lochranza.pdf
+Tarbert LF - Lochranza,tarbert-lf-lochranza,2024-02-01,,57,30,0,27,28,27,2,50.9,93.1,https://corporate.calmac.co.uk/media/k11prfhz/tarbert-lf-lochranza.pdf
+Tarbert LF - Lochranza,tarbert-lf-lochranza,2024-03-01,,56,11,5,1,50,6,0,10.7,100.0,https://corporate.calmac.co.uk/media/k11prfhz/tarbert-lf-lochranza.pdf
+Tarbert LF - Lochranza,tarbert-lf-lochranza,2024-10-01,,10,12,7,9,5,5,0,50.0,100.0,https://corporate.calmac.co.uk/media/k11prfhz/tarbert-lf-lochranza.pdf
+Tarbert LF - Lochranza,tarbert-lf-lochranza,2024-11-01,,60,48,4,15,16,28,16,73.3,63.6,https://corporate.calmac.co.uk/media/b5tjht0u/tarbert-lochranza.pdf
+Tarbert LF - Lochranza,tarbert-lf-lochranza,2024-12-01,,58,57,5,2,6,30,22,89.7,57.7,https://corporate.calmac.co.uk/media/b5tjht0u/tarbert-lochranza.pdf
+Tarbert LF - Lochranza,tarbert-lf-lochranza,2025-01-01,,58,68,12,0,2,27,29,96.6,48.2,https://corporate.calmac.co.uk/media/b5tjht0u/tarbert-lochranza.pdf
+Tarbert LF - Lochranza,tarbert-lf-lochranza,2025-02-01,,56,67,18,1,7,25,24,87.5,51.0,https://corporate.calmac.co.uk/media/b5tjht0u/tarbert-lochranza.pdf
+Tarbert LF - Lochranza,tarbert-lf-lochranza,2025-03-01,,54,52,0,1,2,27,25,96.3,51.9,https://corporate.calmac.co.uk/media/b5tjht0u/tarbert-lochranza.pdf
+Tarbert LF - Portavadie,tarbert-lf-portavadie,2023-11-01,,432,314,0,0,118,314,0,72.7,100.0,https://corporate.calmac.co.uk/media/5cbpfeqa/tarbert-lf-portavadie.pdf
+Tarbert LF - Portavadie,tarbert-lf-portavadie,2023-12-01,,415,313,0,0,102,307,6,75.4,98.1,https://corporate.calmac.co.uk/media/5cbpfeqa/tarbert-lf-portavadie.pdf
+Tarbert LF - Portavadie,tarbert-lf-portavadie,2024-01-01,,418,325,0,0,93,325,0,77.8,100.0,https://corporate.calmac.co.uk/media/5cbpfeqa/tarbert-lf-portavadie.pdf
+Tarbert LF - Portavadie,tarbert-lf-portavadie,2024-02-01,,407,383,0,0,24,383,0,94.1,100.0,https://corporate.calmac.co.uk/media/5cbpfeqa/tarbert-lf-portavadie.pdf
+Tarbert LF - Portavadie,tarbert-lf-portavadie,2024-03-01,,457,441,6,0,22,432,3,95.2,99.3,https://corporate.calmac.co.uk/media/5cbpfeqa/tarbert-lf-portavadie.pdf
+Tarbert LF - Portavadie,tarbert-lf-portavadie,2024-04-01,,644,470,0,0,174,466,4,73.0,99.1,https://corporate.calmac.co.uk/media/5cbpfeqa/tarbert-lf-portavadie.pdf
+Tarbert LF - Portavadie,tarbert-lf-portavadie,2024-05-01,,674,650,0,0,24,570,80,96.4,87.7,https://corporate.calmac.co.uk/media/5cbpfeqa/tarbert-lf-portavadie.pdf
+Tarbert LF - Portavadie,tarbert-lf-portavadie,2024-06-01,,661,661,0,0,0,661,0,100.0,100.0,https://corporate.calmac.co.uk/media/5cbpfeqa/tarbert-lf-portavadie.pdf
+Tarbert LF - Portavadie,tarbert-lf-portavadie,2024-07-01,,691,653,0,0,38,648,5,94.5,99.2,https://corporate.calmac.co.uk/media/5cbpfeqa/tarbert-lf-portavadie.pdf
+Tarbert LF - Portavadie,tarbert-lf-portavadie,2024-08-01,,681,347,24,0,358,311,12,47.4,96.3,https://corporate.calmac.co.uk/media/5cbpfeqa/tarbert-lf-portavadie.pdf
+Tarbert LF - Portavadie,tarbert-lf-portavadie,2024-09-01,,650,608,2,0,44,602,4,93.2,99.3,https://corporate.calmac.co.uk/media/5cbpfeqa/tarbert-lf-portavadie.pdf
+Tarbert LF - Portavadie,tarbert-lf-portavadie,2024-10-01,,625,563,0,0,62,548,15,90.1,97.3,https://corporate.calmac.co.uk/media/5cbpfeqa/tarbert-lf-portavadie.pdf
+Tarbert LF - Portavadie,tarbert-lf-portavadie,2024-11-01,,443,288,0,0,155,286,2,65.0,99.3,https://corporate.calmac.co.uk/media/vtzdiibj/tarbert-portavadie.pdf
+Tarbert LF - Portavadie,tarbert-lf-portavadie,2024-12-01,,414,140,0,0,274,139,1,33.8,99.3,https://corporate.calmac.co.uk/media/vtzdiibj/tarbert-portavadie.pdf
+Tarbert LF - Portavadie,tarbert-lf-portavadie,2025-01-01,,407,169,0,0,238,169,0,41.5,100.0,https://corporate.calmac.co.uk/media/vtzdiibj/tarbert-portavadie.pdf
+Tarbert LF - Portavadie,tarbert-lf-portavadie,2025-02-01,,399,167,0,0,232,166,1,41.9,99.4,https://corporate.calmac.co.uk/media/vtzdiibj/tarbert-portavadie.pdf
+Tarbert LF - Portavadie,tarbert-lf-portavadie,2025-03-01,,474,236,0,0,238,236,0,49.8,100.0,https://corporate.calmac.co.uk/media/vtzdiibj/tarbert-portavadie.pdf
+Tarbert LF - Portavadie,tarbert-lf-portavadie,2025-04-01,,652,640,0,0,12,640,0,98.2,100.0,https://corporate.calmac.co.uk/media/vtzdiibj/tarbert-portavadie.pdf
+Tarbert LF - Portavadie,tarbert-lf-portavadie,2025-05-01,,674,638,0,0,36,625,13,94.7,98.0,https://corporate.calmac.co.uk/media/vtzdiibj/tarbert-portavadie.pdf
+Tarbert LF - Portavadie,tarbert-lf-portavadie,2025-06-01,,659,657,0,0,2,657,0,99.7,100.0,https://corporate.calmac.co.uk/media/vtzdiibj/tarbert-portavadie.pdf
+Tarbert LF - Portavadie,tarbert-lf-portavadie,2025-07-01,,695,674,0,0,21,674,0,97.0,100.0,https://corporate.calmac.co.uk/media/vtzdiibj/tarbert-portavadie.pdf
+Tarbert LF - Portavadie,tarbert-lf-portavadie,2025-08-01,,674,622,2,0,54,609,11,92.0,98.2,https://corporate.calmac.co.uk/media/0ejf4gpw/tarbert-portavadie.pdf
+Tarbert LF - Portavadie,tarbert-lf-portavadie,2025-09-01,,652,586,0,0,66,559,27,89.9,95.4,https://corporate.calmac.co.uk/media/0ejf4gpw/tarbert-portavadie.pdf
+Tarbert LF - Portavadie,tarbert-lf-portavadie,2025-10-01,,637,580,0,0,57,577,3,91.1,99.5,https://corporate.calmac.co.uk/media/0ejf4gpw/tarbert-portavadie.pdf
+Tarbert LF - Portavadie,tarbert-lf-portavadie,2025-11-01,,454,420,0,0,34,415,5,92.5,98.8,https://corporate.calmac.co.uk/media/0ejf4gpw/tarbert-portavadie.pdf
 Tarbert LF - Portavadie,tarbert-lf-portavadie,2025-12-01,Cowal,440,372,0,0,68,352,20,84.55,94.62,https://corporate.calmac.co.uk/media/qmnfzatz/cowal.pdf
 Tarbert LF - Portavadie,tarbert-lf-portavadie,2026-01-01,Cowal,440,378,0,0,62,367,11,85.91,97.09,https://corporate.calmac.co.uk/media/qmnfzatz/cowal.pdf
 Tarbert LF - Portavadie,tarbert-lf-portavadie,2026-02-01,Cowal,424,372,0,0,52,367,5,87.74,98.66,https://corporate.calmac.co.uk/media/qmnfzatz/cowal.pdf
@@ -202,6 +813,64 @@ Tarbert LF - Portavadie,tarbert-lf-portavadie,2026-08-01,Cowal,648,590,170,0,228
 Tarbert LF - Portavadie,tarbert-lf-portavadie,2026-09-01,Cowal,630,591,127,0,166,426,38,73.65,91.81,https://corporate.calmac.co.uk/media/qmnfzatz/cowal.pdf
 Tarbert LF - Portavadie,tarbert-lf-portavadie,2026-10-01,Cowal,574,528,190,0,236,318,20,58.89,94.08,https://corporate.calmac.co.uk/media/qmnfzatz/cowal.pdf
 Tarbert LF - Portavadie,tarbert-lf-portavadie,2026-11-01,Cowal,454,548,548,0,454,0,0,0.0,100.0,https://corporate.calmac.co.uk/media/qmnfzatz/cowal.pdf
+Tayinloan - Gigha,tayinloan-gigha,2023-11-01,,492,440,0,0,52,440,0,89.4,100.0,https://corporate.calmac.co.uk/media/1vjdezm3/tayinloan-gigha.pdf
+Tayinloan - Gigha,tayinloan-gigha,2023-12-01,,478,363,2,0,117,356,5,75.5,98.6,https://corporate.calmac.co.uk/media/1vjdezm3/tayinloan-gigha.pdf
+Tayinloan - Gigha,tayinloan-gigha,2024-01-01,,500,351,0,0,149,348,3,70.2,99.1,https://corporate.calmac.co.uk/media/1vjdezm3/tayinloan-gigha.pdf
+Tayinloan - Gigha,tayinloan-gigha,2024-02-01,,488,447,4,0,45,442,1,90.8,99.8,https://corporate.calmac.co.uk/media/1vjdezm3/tayinloan-gigha.pdf
+Tayinloan - Gigha,tayinloan-gigha,2024-03-01,,521,499,4,0,26,492,3,95.0,99.4,https://corporate.calmac.co.uk/media/1vjdezm3/tayinloan-gigha.pdf
+Tayinloan - Gigha,tayinloan-gigha,2024-04-01,,579,543,2,0,38,540,1,93.4,99.8,https://corporate.calmac.co.uk/media/1vjdezm3/tayinloan-gigha.pdf
+Tayinloan - Gigha,tayinloan-gigha,2024-05-01,,602,598,4,0,8,571,23,98.7,96.1,https://corporate.calmac.co.uk/media/1vjdezm3/tayinloan-gigha.pdf
+Tayinloan - Gigha,tayinloan-gigha,2024-06-01,,574,574,0,0,0,574,0,100.0,100.0,https://corporate.calmac.co.uk/media/1vjdezm3/tayinloan-gigha.pdf
+Tayinloan - Gigha,tayinloan-gigha,2024-07-01,,600,604,4,0,0,597,3,100.0,99.5,https://corporate.calmac.co.uk/media/1vjdezm3/tayinloan-gigha.pdf
+Tayinloan - Gigha,tayinloan-gigha,2024-08-01,,600,604,4,0,0,593,7,100.0,98.8,https://corporate.calmac.co.uk/media/1vjdezm3/tayinloan-gigha.pdf
+Tayinloan - Gigha,tayinloan-gigha,2024-09-01,,578,578,0,0,0,575,3,100.0,99.5,https://corporate.calmac.co.uk/media/1vjdezm3/tayinloan-gigha.pdf
+Tayinloan - Gigha,tayinloan-gigha,2024-10-01,,575,482,0,0,93,482,0,83.8,100.0,https://corporate.calmac.co.uk/media/1vjdezm3/tayinloan-gigha.pdf
+Tayinloan - Gigha,tayinloan-gigha,2024-11-01,,509,454,4,0,59,449,1,88.4,99.8,https://corporate.calmac.co.uk/media/4qbj12ey/tayinloan-gigha.pdf
+Tayinloan - Gigha,tayinloan-gigha,2024-12-01,,492,384,4,0,112,375,5,77.2,98.7,https://corporate.calmac.co.uk/media/4qbj12ey/tayinloan-gigha.pdf
+Tayinloan - Gigha,tayinloan-gigha,2025-01-01,,499,441,3,0,61,428,10,87.8,97.7,https://corporate.calmac.co.uk/media/4qbj12ey/tayinloan-gigha.pdf
+Tayinloan - Gigha,tayinloan-gigha,2025-02-01,,476,424,2,0,54,413,9,88.7,97.9,https://corporate.calmac.co.uk/media/4qbj12ey/tayinloan-gigha.pdf
+Tayinloan - Gigha,tayinloan-gigha,2025-03-01,,533,496,0,0,37,493,3,93.1,99.4,https://corporate.calmac.co.uk/media/4qbj12ey/tayinloan-gigha.pdf
+Tayinloan - Gigha,tayinloan-gigha,2025-04-01,,582,560,0,0,22,558,2,96.2,99.6,https://corporate.calmac.co.uk/media/4qbj12ey/tayinloan-gigha.pdf
+Tayinloan - Gigha,tayinloan-gigha,2025-05-01,,602,588,0,0,14,587,1,97.7,99.8,https://corporate.calmac.co.uk/media/4qbj12ey/tayinloan-gigha.pdf
+Tayinloan - Gigha,tayinloan-gigha,2025-06-01,,577,577,0,0,0,577,0,100.0,100.0,https://corporate.calmac.co.uk/media/4qbj12ey/tayinloan-gigha.pdf
+Tayinloan - Gigha,tayinloan-gigha,2025-07-01,,601,611,12,0,2,599,0,99.7,100.0,https://corporate.calmac.co.uk/media/4qbj12ey/tayinloan-gigha.pdf
+Tayinloan - Gigha,tayinloan-gigha,2025-08-01,,598,571,36,0,63,524,11,89.5,97.9,https://corporate.calmac.co.uk/media/xy0bj34k/tayinloan-gigha.pdf
+Tayinloan - Gigha,tayinloan-gigha,2025-09-01,,580,575,0,0,5,567,8,99.1,98.6,https://corporate.calmac.co.uk/media/xy0bj34k/tayinloan-gigha.pdf
+Tayinloan - Gigha,tayinloan-gigha,2025-10-01,,573,474,0,0,99,461,13,82.7,97.3,https://corporate.calmac.co.uk/media/xy0bj34k/tayinloan-gigha.pdf
+Tayinloan - Gigha,tayinloan-gigha,2025-11-01,,502,451,6,0,57,420,25,88.6,94.4,https://corporate.calmac.co.uk/media/xy0bj34k/tayinloan-gigha.pdf
+Tayinloan - Gigha,tayinloan-gigha,2025-12-01,,502,416,3,0,89,403,10,82.3,97.6,https://corporate.calmac.co.uk/media/xy0bj34k/tayinloan-gigha.pdf
+Tayinloan - Gigha,tayinloan-gigha,2026-01-01,,500,421,0,0,79,418,3,84.2,99.3,https://corporate.calmac.co.uk/media/xy0bj34k/tayinloan-gigha.pdf
+Tayinloan - Gigha,tayinloan-gigha,2026-02-01,,468,391,11,0,88,363,17,81.2,95.5,https://corporate.calmac.co.uk/media/xy0bj34k/tayinloan-gigha.pdf
+Tayinloan - Gigha,tayinloan-gigha,2026-03-01,,536,499,5,0,42,483,11,92.2,97.8,https://corporate.calmac.co.uk/media/xy0bj34k/tayinloan-gigha.pdf
+Tayinloan - Gigha,tayinloan-gigha,2026-04-01,,582,544,12,0,50,528,4,91.4,99.2,https://corporate.calmac.co.uk/media/xy0bj34k/tayinloan-gigha.pdf
+Tayinloan - Gigha,tayinloan-gigha,2026-05-01,,593,592,3,0,4,584,5,99.3,99.2,https://corporate.calmac.co.uk/media/xy0bj34k/tayinloan-gigha.pdf
+Tayinloan - Gigha,tayinloan-gigha,2026-06-01,,576,568,2,0,10,561,5,98.3,99.1,https://corporate.calmac.co.uk/media/xy0bj34k/tayinloan-gigha.pdf
+Tayinloan - Gigha,tayinloan-gigha,2026-07-01,,605,612,13,0,6,591,8,99.0,98.7,https://corporate.calmac.co.uk/media/xy0bj34k/tayinloan-gigha.pdf
+Tobermory - Kilchoan,tobermory-kilchoan,2023-11-01,,174,172,0,0,2,171,1,98.9,99.4,https://corporate.calmac.co.uk/media/vm4lze1f/tobermory-kilchoan.pdf
+Tobermory - Kilchoan,tobermory-kilchoan,2023-12-01,,158,141,0,0,17,130,11,89.2,92.2,https://corporate.calmac.co.uk/media/vm4lze1f/tobermory-kilchoan.pdf
+Tobermory - Kilchoan,tobermory-kilchoan,2024-01-01,,167,153,0,0,14,149,4,91.6,97.4,https://corporate.calmac.co.uk/media/vm4lze1f/tobermory-kilchoan.pdf
+Tobermory - Kilchoan,tobermory-kilchoan,2024-02-01,,168,166,0,0,2,155,11,98.8,93.4,https://corporate.calmac.co.uk/media/vm4lze1f/tobermory-kilchoan.pdf
+Tobermory - Kilchoan,tobermory-kilchoan,2024-03-01,,198,182,0,0,16,176,6,91.9,96.7,https://corporate.calmac.co.uk/media/vm4lze1f/tobermory-kilchoan.pdf
+Tobermory - Kilchoan,tobermory-kilchoan,2024-04-01,,404,378,0,0,26,375,3,93.6,99.2,https://corporate.calmac.co.uk/media/vm4lze1f/tobermory-kilchoan.pdf
+Tobermory - Kilchoan,tobermory-kilchoan,2024-05-01,,418,414,2,0,6,365,47,98.6,88.6,https://corporate.calmac.co.uk/media/vm4lze1f/tobermory-kilchoan.pdf
+Tobermory - Kilchoan,tobermory-kilchoan,2024-06-01,,400,398,0,0,2,380,18,99.5,95.5,https://corporate.calmac.co.uk/media/vm4lze1f/tobermory-kilchoan.pdf
+Tobermory - Kilchoan,tobermory-kilchoan,2024-07-01,,418,410,0,0,8,406,4,98.1,99.0,https://corporate.calmac.co.uk/media/vm4lze1f/tobermory-kilchoan.pdf
+Tobermory - Kilchoan,tobermory-kilchoan,2024-08-01,,418,400,12,0,30,383,5,92.8,98.7,https://corporate.calmac.co.uk/media/vm4lze1f/tobermory-kilchoan.pdf
+Tobermory - Kilchoan,tobermory-kilchoan,2024-09-01,,400,380,0,0,20,374,6,95.0,98.4,https://corporate.calmac.co.uk/media/vm4lze1f/tobermory-kilchoan.pdf
+Tobermory - Kilchoan,tobermory-kilchoan,2024-10-01,,336,320,0,0,16,317,3,95.2,99.1,https://corporate.calmac.co.uk/media/vm4lze1f/tobermory-kilchoan.pdf
+Tobermory - Kilchoan,tobermory-kilchoan,2024-11-01,,172,166,0,0,6,151,15,96.5,91.0,https://corporate.calmac.co.uk/media/gpoetmi5/tobermory-kilchoan.pdf
+Tobermory - Kilchoan,tobermory-kilchoan,2024-12-01,,164,146,0,0,18,138,8,89.0,94.5,https://corporate.calmac.co.uk/media/gpoetmi5/tobermory-kilchoan.pdf
+Tobermory - Kilchoan,tobermory-kilchoan,2025-01-01,,170,158,0,0,12,156,2,92.9,98.7,https://corporate.calmac.co.uk/media/gpoetmi5/tobermory-kilchoan.pdf
+Tobermory - Kilchoan,tobermory-kilchoan,2025-02-01,,160,140,2,0,22,138,0,86.3,100.0,https://corporate.calmac.co.uk/media/gpoetmi5/tobermory-kilchoan.pdf
+Tobermory - Kilchoan,tobermory-kilchoan,2025-03-01,,206,196,0,0,10,193,3,95.1,98.5,https://corporate.calmac.co.uk/media/gpoetmi5/tobermory-kilchoan.pdf
+Tobermory - Kilchoan,tobermory-kilchoan,2025-04-01,,404,390,0,0,14,384,6,96.5,98.5,https://corporate.calmac.co.uk/media/gpoetmi5/tobermory-kilchoan.pdf
+Tobermory - Kilchoan,tobermory-kilchoan,2025-05-01,,418,416,2,0,4,407,7,99.0,98.3,https://corporate.calmac.co.uk/media/gpoetmi5/tobermory-kilchoan.pdf
+Tobermory - Kilchoan,tobermory-kilchoan,2025-06-01,,400,400,0,0,0,387,13,100.0,96.8,https://corporate.calmac.co.uk/media/gpoetmi5/tobermory-kilchoan.pdf
+Tobermory - Kilchoan,tobermory-kilchoan,2025-07-01,,418,417,0,0,1,408,9,99.8,97.8,https://corporate.calmac.co.uk/media/gpoetmi5/tobermory-kilchoan.pdf
+Tobermory - Kilchoan,tobermory-kilchoan,2025-08-01,,414,370,1,0,45,365,4,89.1,98.9,https://corporate.calmac.co.uk/media/0bme3xog/tobermory-kilchoan.pdf
+Tobermory - Kilchoan,tobermory-kilchoan,2025-09-01,,404,445,103,0,62,341,1,84.7,99.7,https://corporate.calmac.co.uk/media/0bme3xog/tobermory-kilchoan.pdf
+Tobermory - Kilchoan,tobermory-kilchoan,2025-10-01,,328,296,8,0,40,286,2,87.8,99.3,https://corporate.calmac.co.uk/media/0bme3xog/tobermory-kilchoan.pdf
+Tobermory - Kilchoan,tobermory-kilchoan,2025-11-01,,166,157,0,0,9,154,3,94.6,98.1,https://corporate.calmac.co.uk/media/0bme3xog/tobermory-kilchoan.pdf
 Tobermory - Kilchoan,tobermory-kilchoan,2025-12-01,Mull,168,155,0,0,13,152,3,92.26,98.06,https://corporate.calmac.co.uk/media/gvvlhyph/mull.pdf
 Tobermory - Kilchoan,tobermory-kilchoan,2026-01-01,Mull,168,156,2,0,14,154,0,91.67,100.0,https://corporate.calmac.co.uk/media/gvvlhyph/mull.pdf
 Tobermory - Kilchoan,tobermory-kilchoan,2026-02-01,Mull,160,148,0,0,12,146,2,92.5,98.65,https://corporate.calmac.co.uk/media/gvvlhyph/mull.pdf
@@ -214,6 +883,31 @@ Tobermory - Kilchoan,tobermory-kilchoan,2026-08-01,Mull,414,406,2,0,10,383,21,97
 Tobermory - Kilchoan,tobermory-kilchoan,2026-09-01,Mull,404,372,0,0,32,359,13,92.08,96.51,https://corporate.calmac.co.uk/media/gvvlhyph/mull.pdf
 Tobermory - Kilchoan,tobermory-kilchoan,2026-10-01,Mull,320,288,4,0,36,271,13,88.75,95.42,https://corporate.calmac.co.uk/media/gvvlhyph/mull.pdf
 Tobermory - Kilchoan,tobermory-kilchoan,2026-11-01,Mull,166,135,0,0,31,135,0,81.33,100.0,https://corporate.calmac.co.uk/media/gvvlhyph/mull.pdf
+Uig - Tarbert/Lochmaddy,uig-tarbert-lochmaddy,2023-11-01,,60,108,48,0,0,50,10,100.0,83.3,https://corporate.calmac.co.uk/media/wsyjpni2/uig-tarbert-lochmaddy.pdf
+Uig - Tarbert/Lochmaddy,uig-tarbert-lochmaddy,2023-12-01,,122,141,76,0,57,38,27,53.3,58.5,https://corporate.calmac.co.uk/media/wsyjpni2/uig-tarbert-lochmaddy.pdf
+Uig - Tarbert/Lochmaddy,uig-tarbert-lochmaddy,2024-01-01,,162,155,4,4,11,118,33,93.2,78.1,https://corporate.calmac.co.uk/media/wsyjpni2/uig-tarbert-lochmaddy.pdf
+Uig - Tarbert/Lochmaddy,uig-tarbert-lochmaddy,2024-02-01,,156,111,6,1,51,82,23,67.3,78.1,https://corporate.calmac.co.uk/media/wsyjpni2/uig-tarbert-lochmaddy.pdf
+Uig - Tarbert/Lochmaddy,uig-tarbert-lochmaddy,2024-03-01,,170,163,0,1,7,107,56,95.9,65.6,https://corporate.calmac.co.uk/media/wsyjpni2/uig-tarbert-lochmaddy.pdf
+Uig - Tarbert/Lochmaddy,uig-tarbert-lochmaddy,2024-04-01,,182,177,3,1,8,152,22,95.6,87.4,https://corporate.calmac.co.uk/media/wsyjpni2/uig-tarbert-lochmaddy.pdf
+Uig - Tarbert/Lochmaddy,uig-tarbert-lochmaddy,2024-05-01,,194,194,0,0,0,182,12,100.0,93.8,https://corporate.calmac.co.uk/media/wsyjpni2/uig-tarbert-lochmaddy.pdf
+Uig - Tarbert/Lochmaddy,uig-tarbert-lochmaddy,2024-06-01,,195,195,0,0,0,175,20,100.0,89.7,https://corporate.calmac.co.uk/media/wsyjpni2/uig-tarbert-lochmaddy.pdf
+Uig - Tarbert/Lochmaddy,uig-tarbert-lochmaddy,2024-07-01,,207,205,0,0,2,169,36,99.0,82.4,https://corporate.calmac.co.uk/media/wsyjpni2/uig-tarbert-lochmaddy.pdf
+Uig - Tarbert/Lochmaddy,uig-tarbert-lochmaddy,2024-08-01,,203,205,2,0,0,154,49,100.0,75.9,https://corporate.calmac.co.uk/media/wsyjpni2/uig-tarbert-lochmaddy.pdf
+Uig - Tarbert/Lochmaddy,uig-tarbert-lochmaddy,2024-09-01,,181,183,2,0,0,165,16,100.0,91.2,https://corporate.calmac.co.uk/media/wsyjpni2/uig-tarbert-lochmaddy.pdf
+Uig - Tarbert/Lochmaddy,uig-tarbert-lochmaddy,2024-10-01,,180,166,1,0,15,124,41,91.7,75.2,https://corporate.calmac.co.uk/media/wsyjpni2/uig-tarbert-lochmaddy.pdf
+Uig - Tarbert/Lochmaddy,uig-tarbert-lochmaddy,2024-11-01,,164,166,12,14,10,113,41,93.9,73.4,https://corporate.calmac.co.uk/media/a55j2j5a/uig-tarbert-lochmaddy.pdf
+Uig - Tarbert/Lochmaddy,uig-tarbert-lochmaddy,2024-12-01,,162,145,2,4,19,115,28,88.3,80.4,https://corporate.calmac.co.uk/media/a55j2j5a/uig-tarbert-lochmaddy.pdf
+Uig - Tarbert/Lochmaddy,uig-tarbert-lochmaddy,2025-01-01,,162,155,1,2,8,140,14,95.1,90.9,https://corporate.calmac.co.uk/media/a55j2j5a/uig-tarbert-lochmaddy.pdf
+Uig - Tarbert/Lochmaddy,uig-tarbert-lochmaddy,2025-02-01,,152,142,4,3,14,120,18,90.8,87.0,https://corporate.calmac.co.uk/media/a55j2j5a/uig-tarbert-lochmaddy.pdf
+Uig - Tarbert/Lochmaddy,uig-tarbert-lochmaddy,2025-03-01,,170,167,1,2,4,135,31,97.6,81.3,https://corporate.calmac.co.uk/media/a55j2j5a/uig-tarbert-lochmaddy.pdf
+Uig - Tarbert/Lochmaddy,uig-tarbert-lochmaddy,2025-04-01,,182,182,3,2,3,139,40,98.4,77.7,https://corporate.calmac.co.uk/media/a55j2j5a/uig-tarbert-lochmaddy.pdf
+Uig - Tarbert/Lochmaddy,uig-tarbert-lochmaddy,2025-05-01,,195,190,0,0,5,100,90,97.4,52.6,https://corporate.calmac.co.uk/media/a55j2j5a/uig-tarbert-lochmaddy.pdf
+Uig - Tarbert/Lochmaddy,uig-tarbert-lochmaddy,2025-06-01,,195,176,1,0,20,52,123,89.7,29.7,https://corporate.calmac.co.uk/media/a55j2j5a/uig-tarbert-lochmaddy.pdf
+Uig - Tarbert/Lochmaddy,uig-tarbert-lochmaddy,2025-07-01,,205,206,1,0,0,180,25,100.0,87.8,https://corporate.calmac.co.uk/media/a55j2j5a/uig-tarbert-lochmaddy.pdf
+Uig - Tarbert/Lochmaddy,uig-tarbert-lochmaddy,2025-08-01,,203,199,0,0,4,183,16,98.0,92.0,https://corporate.calmac.co.uk/media/cjkjw4i0/uig-tarbert-lochmaddy.pdf
+Uig - Tarbert/Lochmaddy,uig-tarbert-lochmaddy,2025-09-01,,181,177,0,0,4,158,19,97.8,89.3,https://corporate.calmac.co.uk/media/cjkjw4i0/uig-tarbert-lochmaddy.pdf
+Uig - Tarbert/Lochmaddy,uig-tarbert-lochmaddy,2025-10-01,,172,171,10,1,11,138,23,93.6,85.7,https://corporate.calmac.co.uk/media/cjkjw4i0/uig-tarbert-lochmaddy.pdf
+Uig - Tarbert/Lochmaddy,uig-tarbert-lochmaddy,2025-11-01,,162,159,8,4,11,116,35,93.2,76.8,https://corporate.calmac.co.uk/media/cjkjw4i0/uig-tarbert-lochmaddy.pdf
 Uig - Tarbert/Lochmaddy,uig-tarbert-lochmaddy,2025-12-01,Harris and North Uist,164,132,4,2,36,110,18,78.05,85.94,https://corporate.calmac.co.uk/media/0zgf4jbo/harrisnorth-uist.pdf
 Uig - Tarbert/Lochmaddy,uig-tarbert-lochmaddy,2026-01-01,Harris and North Uist,162,160,8,0,10,134,18,93.83,88.16,https://corporate.calmac.co.uk/media/0zgf4jbo/harrisnorth-uist.pdf
 Uig - Tarbert/Lochmaddy,uig-tarbert-lochmaddy,2026-02-01,Harris and North Uist,152,152,14,22,14,117,21,90.79,84.78,https://corporate.calmac.co.uk/media/0zgf4jbo/harrisnorth-uist.pdf
@@ -226,6 +920,31 @@ Uig - Tarbert/Lochmaddy,uig-tarbert-lochmaddy,2026-08-01,Harris and North Uist,2
 Uig - Tarbert/Lochmaddy,uig-tarbert-lochmaddy,2026-09-01,Harris and North Uist,182,260,82,0,4,136,42,97.8,76.4,https://corporate.calmac.co.uk/media/0zgf4jbo/harrisnorth-uist.pdf
 Uig - Tarbert/Lochmaddy,uig-tarbert-lochmaddy,2026-10-01,Harris and North Uist,180,177,15,0,18,121,41,90.0,74.69,https://corporate.calmac.co.uk/media/0zgf4jbo/harrisnorth-uist.pdf
 Uig - Tarbert/Lochmaddy,uig-tarbert-lochmaddy,2026-11-01,Harris and North Uist,163,170,11,5,4,129,30,97.55,81.13,https://corporate.calmac.co.uk/media/0zgf4jbo/harrisnorth-uist.pdf
+Ullapool - Stornoway,ullapool-stornoway,2023-11-01,,166,155,0,0,11,136,19,93.4,87.7,https://corporate.calmac.co.uk/media/1ukna3qx/ullapool-stornoway.pdf
+Ullapool - Stornoway,ullapool-stornoway,2023-12-01,,155,138,0,0,17,129,9,89.0,93.5,https://corporate.calmac.co.uk/media/1ukna3qx/ullapool-stornoway.pdf
+Ullapool - Stornoway,ullapool-stornoway,2024-01-01,,163,129,0,0,34,124,5,79.1,96.1,https://corporate.calmac.co.uk/media/1ukna3qx/ullapool-stornoway.pdf
+Ullapool - Stornoway,ullapool-stornoway,2024-02-01,,158,150,2,0,10,138,10,93.7,93.2,https://corporate.calmac.co.uk/media/1ukna3qx/ullapool-stornoway.pdf
+Ullapool - Stornoway,ullapool-stornoway,2024-03-01,,168,156,0,0,12,138,18,92.9,88.5,https://corporate.calmac.co.uk/media/1ukna3qx/ullapool-stornoway.pdf
+Ullapool - Stornoway,ullapool-stornoway,2024-04-01,,172,164,0,0,8,146,18,95.3,89.0,https://corporate.calmac.co.uk/media/1ukna3qx/ullapool-stornoway.pdf
+Ullapool - Stornoway,ullapool-stornoway,2024-05-01,,178,178,0,0,0,161,17,100.0,90.4,https://corporate.calmac.co.uk/media/1ukna3qx/ullapool-stornoway.pdf
+Ullapool - Stornoway,ullapool-stornoway,2024-06-01,,170,170,0,0,0,156,14,100.0,91.8,https://corporate.calmac.co.uk/media/1ukna3qx/ullapool-stornoway.pdf
+Ullapool - Stornoway,ullapool-stornoway,2024-07-01,,178,178,0,0,0,160,18,100.0,89.9,https://corporate.calmac.co.uk/media/1ukna3qx/ullapool-stornoway.pdf
+Ullapool - Stornoway,ullapool-stornoway,2024-08-01,,177,175,0,0,2,125,50,98.9,71.4,https://corporate.calmac.co.uk/media/1ukna3qx/ullapool-stornoway.pdf
+Ullapool - Stornoway,ullapool-stornoway,2024-09-01,,171,167,0,0,4,129,38,97.7,77.2,https://corporate.calmac.co.uk/media/1ukna3qx/ullapool-stornoway.pdf
+Ullapool - Stornoway,ullapool-stornoway,2024-10-01,,191,176,5,0,20,128,43,89.5,74.9,https://corporate.calmac.co.uk/media/1ukna3qx/ullapool-stornoway.pdf
+Ullapool - Stornoway,ullapool-stornoway,2024-11-01,,180,146,0,0,34,105,41,81.1,71.9,https://corporate.calmac.co.uk/media/w1lnaxn1/ullapool-stornoway.pdf
+Ullapool - Stornoway,ullapool-stornoway,2024-12-01,,156,128,0,0,28,117,11,82.1,91.4,https://corporate.calmac.co.uk/media/w1lnaxn1/ullapool-stornoway.pdf
+Ullapool - Stornoway,ullapool-stornoway,2025-01-01,,163,139,0,0,24,136,3,85.3,97.8,https://corporate.calmac.co.uk/media/w1lnaxn1/ullapool-stornoway.pdf
+Ullapool - Stornoway,ullapool-stornoway,2025-02-01,,152,136,1,0,17,131,4,88.8,97.0,https://corporate.calmac.co.uk/media/w1lnaxn1/ullapool-stornoway.pdf
+Ullapool - Stornoway,ullapool-stornoway,2025-03-01,,168,150,0,0,18,136,14,89.3,90.7,https://corporate.calmac.co.uk/media/w1lnaxn1/ullapool-stornoway.pdf
+Ullapool - Stornoway,ullapool-stornoway,2025-04-01,,172,170,0,0,2,160,10,98.8,94.1,https://corporate.calmac.co.uk/media/w1lnaxn1/ullapool-stornoway.pdf
+Ullapool - Stornoway,ullapool-stornoway,2025-05-01,,177,182,5,0,0,161,16,100.0,91.0,https://corporate.calmac.co.uk/media/w1lnaxn1/ullapool-stornoway.pdf
+Ullapool - Stornoway,ullapool-stornoway,2025-06-01,,171,176,7,0,2,146,23,98.8,86.4,https://corporate.calmac.co.uk/media/w1lnaxn1/ullapool-stornoway.pdf
+Ullapool - Stornoway,ullapool-stornoway,2025-07-01,,178,178,0,0,0,152,26,100.0,85.4,https://corporate.calmac.co.uk/media/w1lnaxn1/ullapool-stornoway.pdf
+Ullapool - Stornoway,ullapool-stornoway,2025-08-01,,176,172,0,0,4,120,52,97.7,69.8,https://corporate.calmac.co.uk/media/0zofylyd/ullapool-stornoway.pdf
+Ullapool - Stornoway,ullapool-stornoway,2025-09-01,,172,164,0,0,8,109,55,95.3,66.5,https://corporate.calmac.co.uk/media/0zofylyd/ullapool-stornoway.pdf
+Ullapool - Stornoway,ullapool-stornoway,2025-10-01,,187,157,0,0,30,118,39,84.0,75.2,https://corporate.calmac.co.uk/media/0zofylyd/ullapool-stornoway.pdf
+Ullapool - Stornoway,ullapool-stornoway,2025-11-01,,161,132,2,0,31,111,19,80.7,85.4,https://corporate.calmac.co.uk/media/0zofylyd/ullapool-stornoway.pdf
 Ullapool - Stornoway,ullapool-stornoway,2025-12-01,Lewis,159,145,0,0,14,139,6,91.19,95.86,https://corporate.calmac.co.uk/media/vl5nonud/lewis.pdf
 Ullapool - Stornoway,ullapool-stornoway,2026-01-01,Lewis,162,130,1,0,33,120,9,79.63,93.02,https://corporate.calmac.co.uk/media/vl5nonud/lewis.pdf
 Ullapool - Stornoway,ullapool-stornoway,2026-02-01,Lewis,152,150,0,0,2,145,5,98.68,96.67,https://corporate.calmac.co.uk/media/vl5nonud/lewis.pdf
@@ -238,15 +957,40 @@ Ullapool - Stornoway,ullapool-stornoway,2026-08-01,Lewis,176,176,0,0,0,160,16,10
 Ullapool - Stornoway,ullapool-stornoway,2026-09-01,Lewis,172,171,1,0,2,146,24,98.84,85.88,https://corporate.calmac.co.uk/media/vl5nonud/lewis.pdf
 Ullapool - Stornoway,ullapool-stornoway,2026-10-01,Lewis,173,157,2,0,18,125,30,89.6,80.65,https://corporate.calmac.co.uk/media/vl5nonud/lewis.pdf
 Ullapool - Stornoway,ullapool-stornoway,2026-11-01,Lewis,161,153,2,0,10,104,47,93.79,68.87,https://corporate.calmac.co.uk/media/vl5nonud/lewis.pdf
-Wemyss Bay - Rothesay,wemyss-bay-rothesay,2025-12-01,Bute,802,714,19,19,107,669,26,86.66,96.26,https://corporate.calmac.co.uk/media/yxtpyiul/bute.pdf
-Wemyss Bay - Rothesay,wemyss-bay-rothesay,2026-01-01,Bute,804,758,3,3,49,744,11,93.91,98.54,https://corporate.calmac.co.uk/media/yxtpyiul/bute.pdf
-Wemyss Bay - Rothesay,wemyss-bay-rothesay,2026-02-01,Bute,752,711,0,0,41,689,22,94.55,96.91,https://corporate.calmac.co.uk/media/yxtpyiul/bute.pdf
-Wemyss Bay - Rothesay,wemyss-bay-rothesay,2026-03-01,Bute,833,783,21,21,71,737,25,91.48,96.72,https://corporate.calmac.co.uk/media/yxtpyiul/bute.pdf
-Wemyss Bay - Rothesay,wemyss-bay-rothesay,2026-04-01,Bute,784,766,0,6,18,747,19,97.7,97.52,https://corporate.calmac.co.uk/media/yxtpyiul/bute.pdf
-Wemyss Bay - Rothesay,wemyss-bay-rothesay,2026-05-01,Bute,816,814,0,0,2,801,13,99.75,98.4,https://corporate.calmac.co.uk/media/yxtpyiul/bute.pdf
-Wemyss Bay - Rothesay,wemyss-bay-rothesay,2026-06-01,Bute,792,786,0,0,6,779,7,99.24,99.11,https://corporate.calmac.co.uk/media/yxtpyiul/bute.pdf
-Wemyss Bay - Rothesay,wemyss-bay-rothesay,2026-07-01,Bute,814,812,0,0,2,771,41,99.75,94.95,https://corporate.calmac.co.uk/media/yxtpyiul/bute.pdf
-Wemyss Bay - Rothesay,wemyss-bay-rothesay,2026-08-01,Bute,814,814,0,0,0,779,35,100.0,95.7,https://corporate.calmac.co.uk/media/yxtpyiul/bute.pdf
-Wemyss Bay - Rothesay,wemyss-bay-rothesay,2026-09-01,Bute,784,752,0,10,32,725,27,95.92,96.41,https://corporate.calmac.co.uk/media/yxtpyiul/bute.pdf
-Wemyss Bay - Rothesay,wemyss-bay-rothesay,2026-10-01,Bute,814,736,0,17,78,677,59,90.42,91.98,https://corporate.calmac.co.uk/media/yxtpyiul/bute.pdf
-Wemyss Bay - Rothesay,wemyss-bay-rothesay,2026-11-01,Bute,770,744,0,7,26,718,26,96.62,96.51,https://corporate.calmac.co.uk/media/yxtpyiul/bute.pdf
+Wemyss Bay - Rothesay,wemyss-bay-rothesay,2023-11-01,,808,808,0,0,0,798,10,100.0,98.8,https://corporate.calmac.co.uk/media/paimpmwn/wemyss-bay-rothesay.pdf
+Wemyss Bay - Rothesay,wemyss-bay-rothesay,2023-12-01,,794,743,3,4,54,722,18,93.2,97.6,https://corporate.calmac.co.uk/media/paimpmwn/wemyss-bay-rothesay.pdf
+Wemyss Bay - Rothesay,wemyss-bay-rothesay,2024-01-01,,806,753,5,8,58,729,19,92.8,97.5,https://corporate.calmac.co.uk/media/paimpmwn/wemyss-bay-rothesay.pdf
+Wemyss Bay - Rothesay,wemyss-bay-rothesay,2024-02-01,,780,770,2,2,12,764,4,98.5,99.5,https://corporate.calmac.co.uk/media/paimpmwn/wemyss-bay-rothesay.pdf
+Wemyss Bay - Rothesay,wemyss-bay-rothesay,2024-03-01,,832,830,0,0,2,826,4,99.8,99.5,https://corporate.calmac.co.uk/media/paimpmwn/wemyss-bay-rothesay.pdf
+Wemyss Bay - Rothesay,wemyss-bay-rothesay,2024-04-01,,824,790,2,2,36,772,16,95.6,98.0,https://corporate.calmac.co.uk/media/paimpmwn/wemyss-bay-rothesay.pdf
+Wemyss Bay - Rothesay,wemyss-bay-rothesay,2024-05-01,,845,845,0,0,0,826,19,100.0,97.8,https://corporate.calmac.co.uk/media/paimpmwn/wemyss-bay-rothesay.pdf
+Wemyss Bay - Rothesay,wemyss-bay-rothesay,2024-06-01,,763,763,0,0,0,751,12,100.0,98.4,https://corporate.calmac.co.uk/media/paimpmwn/wemyss-bay-rothesay.pdf
+Wemyss Bay - Rothesay,wemyss-bay-rothesay,2024-07-01,,794,796,2,0,0,764,30,100.0,96.2,https://corporate.calmac.co.uk/media/paimpmwn/wemyss-bay-rothesay.pdf
+Wemyss Bay - Rothesay,wemyss-bay-rothesay,2024-08-01,,796,768,24,20,52,669,75,93.5,89.9,https://corporate.calmac.co.uk/media/paimpmwn/wemyss-bay-rothesay.pdf
+Wemyss Bay - Rothesay,wemyss-bay-rothesay,2024-09-01,,763,743,1,2,21,724,18,97.2,97.6,https://corporate.calmac.co.uk/media/paimpmwn/wemyss-bay-rothesay.pdf
+Wemyss Bay - Rothesay,wemyss-bay-rothesay,2024-10-01,,790,753,23,16,60,709,21,92.4,97.1,https://corporate.calmac.co.uk/media/paimpmwn/wemyss-bay-rothesay.pdf
+Wemyss Bay - Rothesay,wemyss-bay-rothesay,2024-11-01,,750,716,4,5,38,686,26,94.9,96.3,https://corporate.calmac.co.uk/media/qfyjbiop/wemyss-bay-rothesay.pdf
+Wemyss Bay - Rothesay,wemyss-bay-rothesay,2024-12-01,,781,607,23,22,197,550,34,74.8,94.2,https://corporate.calmac.co.uk/media/qfyjbiop/wemyss-bay-rothesay.pdf
+Wemyss Bay - Rothesay,wemyss-bay-rothesay,2025-01-01,,806,760,5,5,51,749,6,93.7,99.2,https://corporate.calmac.co.uk/media/qfyjbiop/wemyss-bay-rothesay.pdf
+Wemyss Bay - Rothesay,wemyss-bay-rothesay,2025-02-01,,752,684,9,9,77,665,10,89.8,98.5,https://corporate.calmac.co.uk/media/qfyjbiop/wemyss-bay-rothesay.pdf
+Wemyss Bay - Rothesay,wemyss-bay-rothesay,2025-03-01,,832,808,9,9,33,785,14,96.0,98.2,https://corporate.calmac.co.uk/media/qfyjbiop/wemyss-bay-rothesay.pdf
+Wemyss Bay - Rothesay,wemyss-bay-rothesay,2025-04-01,,824,815,2,2,11,802,11,98.7,98.6,https://corporate.calmac.co.uk/media/qfyjbiop/wemyss-bay-rothesay.pdf
+Wemyss Bay - Rothesay,wemyss-bay-rothesay,2025-05-01,,854,854,0,0,0,823,31,100.0,96.4,https://corporate.calmac.co.uk/media/qfyjbiop/wemyss-bay-rothesay.pdf
+Wemyss Bay - Rothesay,wemyss-bay-rothesay,2025-06-01,,818,812,0,0,6,802,10,99.3,98.8,https://corporate.calmac.co.uk/media/qfyjbiop/wemyss-bay-rothesay.pdf
+Wemyss Bay - Rothesay,wemyss-bay-rothesay,2025-07-01,,852,848,0,0,4,795,53,99.5,93.8,https://corporate.calmac.co.uk/media/qfyjbiop/wemyss-bay-rothesay.pdf
+Wemyss Bay - Rothesay,wemyss-bay-rothesay,2025-08-01,,848,808,7,7,47,762,39,94.5,95.1,https://corporate.calmac.co.uk/media/uegfod5z/wemyss-bay-rothesay.pdf
+Wemyss Bay - Rothesay,wemyss-bay-rothesay,2025-09-01,,824,807,0,0,17,777,30,97.9,96.3,https://corporate.calmac.co.uk/media/uegfod5z/wemyss-bay-rothesay.pdf
+Wemyss Bay - Rothesay,wemyss-bay-rothesay,2025-10-01,,848,758,1,0,91,748,9,89.3,98.8,https://corporate.calmac.co.uk/media/uegfod5z/wemyss-bay-rothesay.pdf
+Wemyss Bay - Rothesay,wemyss-bay-rothesay,2025-11-01,,800,730,14,14,84,702,14,89.5,98.0,https://corporate.calmac.co.uk/media/uegfod5z/wemyss-bay-rothesay.pdf
+Wemyss Bay - Rothesay,wemyss-bay-rothesay,2025-12-01,Cowal,802,714,19,19,107,669,26,86.66,96.26,https://corporate.calmac.co.uk/media/qmnfzatz/cowal.pdf
+Wemyss Bay - Rothesay,wemyss-bay-rothesay,2026-01-01,Cowal,804,758,3,3,49,744,11,93.91,98.54,https://corporate.calmac.co.uk/media/qmnfzatz/cowal.pdf
+Wemyss Bay - Rothesay,wemyss-bay-rothesay,2026-02-01,Cowal,752,711,0,0,41,689,22,94.55,96.91,https://corporate.calmac.co.uk/media/qmnfzatz/cowal.pdf
+Wemyss Bay - Rothesay,wemyss-bay-rothesay,2026-03-01,Cowal,833,783,21,21,71,737,25,91.48,96.72,https://corporate.calmac.co.uk/media/qmnfzatz/cowal.pdf
+Wemyss Bay - Rothesay,wemyss-bay-rothesay,2026-04-01,Cowal,784,766,0,6,18,747,19,97.7,97.52,https://corporate.calmac.co.uk/media/qmnfzatz/cowal.pdf
+Wemyss Bay - Rothesay,wemyss-bay-rothesay,2026-05-01,Cowal,816,814,0,0,2,801,13,99.75,98.4,https://corporate.calmac.co.uk/media/qmnfzatz/cowal.pdf
+Wemyss Bay - Rothesay,wemyss-bay-rothesay,2026-06-01,Cowal,792,786,0,0,6,779,7,99.24,99.11,https://corporate.calmac.co.uk/media/qmnfzatz/cowal.pdf
+Wemyss Bay - Rothesay,wemyss-bay-rothesay,2026-07-01,Cowal,814,812,0,0,2,771,41,99.75,94.95,https://corporate.calmac.co.uk/media/qmnfzatz/cowal.pdf
+Wemyss Bay - Rothesay,wemyss-bay-rothesay,2026-08-01,Cowal,814,814,0,0,0,779,35,100.0,95.7,https://corporate.calmac.co.uk/media/qmnfzatz/cowal.pdf
+Wemyss Bay - Rothesay,wemyss-bay-rothesay,2026-09-01,Cowal,784,752,0,10,32,725,27,95.92,96.41,https://corporate.calmac.co.uk/media/qmnfzatz/cowal.pdf
+Wemyss Bay - Rothesay,wemyss-bay-rothesay,2026-10-01,Cowal,814,736,0,17,78,677,59,90.42,91.98,https://corporate.calmac.co.uk/media/qmnfzatz/cowal.pdf
+Wemyss Bay - Rothesay,wemyss-bay-rothesay,2026-11-01,Cowal,770,744,0,7,26,718,26,96.62,96.51,https://corporate.calmac.co.uk/media/qmnfzatz/cowal.pdf
