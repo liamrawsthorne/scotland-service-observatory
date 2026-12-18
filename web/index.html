@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Scotland ferry reliability: live status and a year of history</title>
+  <meta name="description" content="Live CalMac ferry status, checked every five minutes, and a year of published reliability for every island and route.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23182630'/%3E%3Cpath d='M5 20c3 0 3-2 5.5-2s2.5 2 5.5 2 3-2 5.5-2 2.5 2 5.5 2' stroke='%23dbe6e9' stroke-width='2.2' fill='none' stroke-linecap='round'/%3E%3Cpath d='M9 15h14l-2 3H11z' fill='%23dc3c3d'/%3E%3Cpath d='M15 9h2v6h-2z' fill='%23dbe6e9'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@1,6..72,400;1,6..72,500&family=Sofia+Sans+Condensed:wght@600;700;800&family=Sofia+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    // Apply a saved theme before first paint
+    try {
+      const t = localStorage.getItem("observatory-theme");
+      if (t === "light" || t === "dark") document.documentElement.dataset.theme = t;
+    } catch (e) {}
+  </script>
+</head>
+<body>
+  <a class="skip" href="#routes">Skip to the route list</a>
+
+  <header class="masthead">
+    <div class="masthead-text">
+      <h1>Scotland ferry reliability</h1>
+      <p class="lede">Live CalMac service status, checked every five minutes, and a year of published reliability for every island.</p>
+    </div>
+    <div class="masthead-meta">
+      <p class="checked" id="checked" aria-live="polite">Loading the latest status…</p>
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to dark theme">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9z"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="live" aria-labelledby="live-title">
+      <h2 id="live-title" class="visually-hidden">Live status map</h2>
+      <div class="map-wrap">
+        <div id="map" role="region" aria-label="Map of CalMac routes coloured by current status"></div>
+        <div class="map-key" aria-hidden="true">
+          <span class="key-item"><svg viewBox="0 0 28 8"><line x1="1" y1="4" x2="27" y2="4" class="k-disrupted"/></svg>Disruptions</span>
+          <span class="key-item"><svg viewBox="0 0 28 8"><line x1="1" y1="4" x2="27" y2="4" class="k-aware-casing"/><line x1="1" y1="4" x2="27" y2="4" class="k-aware"/></svg>Be aware</span>
+          <span class="key-item"><svg viewBox="0 0 28 8"><line x1="1" y1="4" x2="27" y2="4" class="k-normal"/></svg>Normal service</span>
+        </div>
+      </div>
+
+      <aside class="panel" id="routes" aria-labelledby="panel-title" tabindex="-1">
+        <div id="panel-list">
+          <h2 id="panel-title" class="panel-title">Routes right now</h2>
+          <div id="route-groups"><p class="muted">Loading routes…</p></div>
+        </div>
+        <div id="panel-detail" hidden></div>
+      </aside>
+    </section>
+
+    <section class="history" aria-labelledby="history-title">
+      <div class="section-head">
+        <div>
+          <h2 id="history-title">Island reliability, month by month</h2>
+          <p class="section-sub">Share of scheduled sailings that ran, across every route serving each island. Stronger colour means more sailings lost. Worst islands first.</p>
+        </div>
+        <div class="section-tools">
+          <div class="heat-key" id="heat-key" aria-hidden="true"></div>
+          <button class="text-button" id="table-toggle" type="button" aria-pressed="false">Show as table</button>
+        </div>
+      </div>
+      <div class="heat-scroll">
+        <div id="heatmap" class="heatmap"></div>
+        <div id="heat-table" class="heat-table" hidden></div>
+      </div>
+      <div class="tooltip" id="tooltip" role="status" hidden></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p><strong>Where the numbers come from.</strong> Live status comes from the feed behind <a id="calmac-link" href="https://www.calmac.co.uk/en-gb/service-status/" rel="noopener">CalMac's service status page</a>, checked every five minutes and saved whenever a route changes. Monthly figures come from CalMac's island performance packs, December 2025 to November 2026. Reliability is the share of scheduled sailings that ran; punctuality is the share of those that left on time.</p>
+    <p>Status history starts on 18 December 2026. Some routes are reported by CalMac together with another route, and the route panel says when. <a id="repo-link" href="https://github.com/liamrawsthorne/scotland-service-observatory" rel="noopener">Code and data on GitHub</a>.</p>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
