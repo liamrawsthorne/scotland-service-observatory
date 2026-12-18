@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Scotland ferry reliability: live status and a year of history</title>
-  <meta name="description" content="Live CalMac ferry status, checked every five minutes, and a year of published reliability for every island and route.">
+  <title>Scotland ferry reliability: live status and three years of history</title>
+  <meta name="description" content="Live CalMac ferry status, checked every five minutes, and every month of published reliability since November 2023 for each island and route.">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23182630'/%3E%3Cpath d='M5 20c3 0 3-2 5.5-2s2.5 2 5.5 2 3-2 5.5-2 2.5 2 5.5 2' stroke='%23dbe6e9' stroke-width='2.2' fill='none' stroke-linecap='round'/%3E%3Cpath d='M9 15h14l-2 3H11z' fill='%23dc3c3d'/%3E%3Cpath d='M15 9h2v6h-2z' fill='%23dbe6e9'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -25,7 +25,7 @@
   <header class="masthead">
     <div class="masthead-text">
       <h1>Scotland ferry reliability</h1>
-      <p class="lede">Live CalMac service status, checked every five minutes, and a year of published reliability for every island.</p>
+      <p class="lede">Live CalMac service status, checked every five minutes, and every month of published reliability since November 2023.</p>
     </div>
     <div class="masthead-meta">
       <p class="checked" id="checked" aria-live="polite">Loading the latest status…</p>
@@ -63,6 +63,10 @@
           <p class="section-sub">Share of scheduled sailings that ran, across every route serving each island. Stronger colour means more sailings lost. Worst islands first.</p>
         </div>
         <div class="section-tools">
+          <div class="segmented" role="group" aria-label="Period">
+            <button type="button" data-period="12" aria-pressed="true">Last 12 months</button>
+            <button type="button" data-period="all" aria-pressed="false">Since Nov 2023</button>
+          </div>
           <div class="heat-key" id="heat-key" aria-hidden="true"></div>
           <button class="text-button" id="table-toggle" type="button" aria-pressed="false">Show as table</button>
         </div>
@@ -71,12 +75,13 @@
         <div id="heatmap" class="heatmap"></div>
         <div id="heat-table" class="heat-table" hidden></div>
       </div>
+      <p class="heat-note" id="heat-note"></p>
       <div class="tooltip" id="tooltip" role="status" hidden></div>
     </section>
   </main>
 
   <footer class="footer">
-    <p><strong>Where the numbers come from.</strong> Live status comes from the feed behind <a id="calmac-link" href="https://www.calmac.co.uk/en-gb/service-status/" rel="noopener">CalMac's service status page</a>, checked every five minutes and saved whenever a route changes. Monthly figures come from CalMac's island performance packs, December 2025 to November 2026. Reliability is the share of scheduled sailings that ran; punctuality is the share of those that left on time.</p>
+    <p><strong>Where the numbers come from.</strong> Live status comes from the feed behind <a id="calmac-link" href="https://www.calmac.co.uk/en-gb/service-status/" rel="noopener">CalMac's service status page</a>, checked every five minutes and saved whenever a route changes. Monthly figures come from CalMac's route performance reports and island performance packs, November 2023 onwards, and are imported every week. Reliability is the share of scheduled sailings that ran; punctuality is the share of those that left on time.</p>
     <p>Status history starts on 18 December 2026. Some routes are reported by CalMac together with another route, and the route panel says when. <a id="repo-link" href="https://github.com/liamrawsthorne/scotland-service-observatory" rel="noopener">Code and data on GitHub</a>.</p>
   </footer>
 

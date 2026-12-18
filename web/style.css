@@ -282,6 +282,10 @@ main { max-width: 1440px; margin: 0 auto; padding: 0 1.5rem 2rem; }
 .bars .bar-hit:hover + .bar, .bars .bar.hover { fill: var(--accent); }
 .bars text { fill: var(--ink-2); font: 11px var(--body); font-variant-numeric: tabular-nums; }
 .bars .bar-label { fill: var(--ink); font-weight: 600; }
+.bars .window { fill: var(--sea); opacity: 0.6; }
+.bars .window-label { fill: var(--ink-2); font-size: 10.5px; }
+.chart-title { margin: 1rem 0 0; font: 600 0.92rem var(--body); color: var(--ink); }
+.year-before { margin-top: -0.4rem; }
 
 /* History: heatmap */
 
@@ -309,7 +313,7 @@ main { max-width: 1440px; margin: 0 auto; padding: 0 1.5rem 2rem; }
 
 .heatmap {
   display: grid;
-  grid-template-columns: minmax(10.5rem, 13rem) repeat(var(--months, 12), minmax(2.9rem, 1fr)) 4.6rem;
+  grid-template-columns: minmax(10.5rem, 13rem) repeat(var(--months, 12), minmax(2.9rem, 1fr)) 4.6rem 6.2rem;
   gap: var(--gap);
   min-width: 52rem;
 }
@@ -334,6 +338,22 @@ main { max-width: 1440px; margin: 0 auto; padding: 0 1.5rem 2rem; }
 .hm-cell[data-bin="5"] { background: var(--heat-5); color: var(--heat-ink-5); box-shadow: none; }
 .hm-cell.empty { background: transparent; box-shadow: none; }
 .hm-cell:hover, .hm-cell:focus-visible { outline: 2px solid var(--ink); outline-offset: 1px; }
+.hm-change { display: flex; align-items: center; justify-content: flex-end; font: 600 0.9rem var(--body); font-variant-numeric: tabular-nums; color: var(--ink-2); padding-left: 0.5rem; white-space: nowrap; }
+.hm-total sup { font-weight: 500; color: var(--ink-2); margin-left: 1px; }
+
+/* Three years: narrow unlabelled cells, years marked at January */
+.heatmap.compact { grid-template-columns: minmax(10.5rem, 13rem) repeat(var(--months, 36), minmax(0.95rem, 1fr)) 5.2rem; gap: 2px; min-width: 56rem; }
+.heatmap.compact .hm-cell { height: 1.9rem; border-radius: 2px; }
+.heatmap.compact .hm-colhead { text-align: left; white-space: nowrap; overflow: visible; }
+
+.heat-note { color: var(--ink-2); font-size: 0.85rem; margin: 0.6rem 0 0; max-width: 82ch; }
+
+.segmented { display: inline-flex; border: 1px solid var(--rule); border-radius: 999px; background: var(--land); padding: 2px; }
+.segmented button {
+  border: 0; background: transparent; color: var(--ink-2); font: 600 0.88rem var(--body);
+  padding: 0.4rem 0.8rem; border-radius: 999px; cursor: pointer;
+}
+.segmented button[aria-pressed="true"] { background: var(--ink); color: var(--land); }
 
 .heat-table table { width: 100%; border-collapse: collapse; font-size: 0.88rem; font-variant-numeric: tabular-nums; }
 .heat-table th, .heat-table td { padding: 0.35rem 0.5rem; text-align: right; border-bottom: 1px solid var(--hair); white-space: nowrap; }
@@ -368,7 +388,8 @@ main { max-width: 1440px; margin: 0 auto; padding: 0 1.5rem 2rem; }
   .leaflet-control-attribution { margin-bottom: 2.4rem !important; }
   .panel { max-height: none; overflow: visible; }
   .footer { padding: 0.5rem 1rem 2.5rem; }
-  .heatmap { grid-template-columns: minmax(7.5rem, 8.5rem) repeat(var(--months, 12), minmax(2.7rem, 1fr)) 4.2rem; min-width: 46rem; }
+  .heatmap { grid-template-columns: minmax(7.5rem, 8.5rem) repeat(var(--months, 12), minmax(2.7rem, 1fr)) 4.2rem 5.6rem; min-width: 50rem; }
+  .heatmap.compact { grid-template-columns: minmax(7.5rem, 8.5rem) repeat(var(--months, 36), minmax(0.85rem, 1fr)) 4.8rem; min-width: 46rem; }
   .hm-rowhead { font-size: 0.95rem; }
   .heat-scroll { padding: 0.75rem 0.6rem 0.6rem; }
 }

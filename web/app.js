@@ -34,6 +34,7 @@
     links: [],
     lastRun: null,
     selected: null,
+    heatPeriod: "12",
     layers: new Map(),
   };
 
@@ -90,11 +91,22 @@
 
   // ---------- Data ----------
 
+  // PostgREST returns at most 1,000 rows per request, so page through bigger tables
+  async function fetchRows(build) {
+    const out = [];
+    for (let from = 0; ; from += 1000) {
+      const { data, error } = await build().range(from, from + 999);
+      if (error) return { data: null, error };
+      out.push(...data);
+      if (data.length < 1000) return { data: out, error: null };
+    }
+  }
+
   async function fetchAll() {
     const [routes, placeMonths, monthly, links, run] = await Promise.all([
       db.from("route_map").select("*"),
-      db.from("place_monthly_reliability").select("place_id,name,month,routes,scheduled,cancelled,reliability_pct"),
-      db.from("route_monthly_performance").select("route_id,month,scheduled,operated,additional,cancelled,reliability_pct"),
+      fetchRows(() => db.from("place_monthly_reliability").select("place_id,name,month,routes,scheduled,cancelled,reliability_pct").order("place_id").order("month")),
+      fetchRows(() => db.from("route_monthly_performance").select("route_id,month,scheduled,operated,additional,cancelled,reliability_pct").order("route_id").order("month")),
       db.from("route_reporting_links").select("live_route_id,performance_route_id"),
       db.from("collector_runs").select("started_at,ok").eq("source", "calmac").eq("ok", true)
         .order("started_at", { ascending: false }).limit(1).maybeSingle(),
@@ -342,25 +354,42 @@
 
     const rel = el("div", { class: "reliability" }, el("h3", { text: "The last 12 months" }));
     if (r.reliability_pct != null) {
+      const months = routeMonths(r.route_id);
       const range = `${monthLabel(r.period_start, { month: "short", year: "numeric" })} to ${monthLabel(r.period_end, { month: "short", year: "numeric" })}`;
+      // Same 12 months a year earlier, when CalMac published all of them
+      const lastIdx = months.findIndex((m) => m.month === r.period_end);
+      const prev = lastIdx >= 23 ? months.slice(lastIdx - 23, lastIdx - 11) : [];
+      let yearBefore = null;
+      if (prev.length === 12) {
+        const ran = prev.reduce((a, m) => a + m.ran, 0), sched = prev.reduce((a, m) => a + m.scheduled, 0);
+        yearBefore = sched ? (100 * ran) / sched : null;
+      }
       rel.append(
         el("p", { class: "big-figure", text: fmtPct(r.reliability_pct) }),
         el("p", { class: "figure-note", text: `of ${fmtInt(r.scheduled)} scheduled sailings ran, ${range}. ${fmtInt(r.cancelled)} were cancelled; ${fmtPct(r.punctuality_pct)} of those that ran left on time.` }),
-        barChart(routeMonths(r.route_id)),
+        yearBefore != null
+          ? el("p", { class: "figure-note year-before", text: `The 12 months before: ${fmtPct(yearBefore)} (${fmtChange(r.reliability_pct - yearBefore)} points since).` })
+          : null,
+        el("h4", { class: "chart-title", text: `Every month since ${monthLabel(months[0].month, { month: "short", year: "numeric" })}` }),
+        barChart(months, r.period_start),
+        (() => {
+          const low = months.reduce((a, b) => (b.pct != null && (a == null || b.pct < a.pct) ? b : a), null);
+          return low ? el("p", { class: "figure-note", text: `Lowest month: ${monthLabel(low.month, { month: "long", year: "numeric" })}, when ${fmtPct(low.pct)} of sailings ran.` }) : null;
+        })(),
       );
       if (r.reported_as && r.reported_as.length) {
         rel.append(el("p", { class: "reported-as", text: `CalMac reports this route as part of ${r.reported_as.join(" and ")}, so these figures cover ${r.reported_as.length > 1 ? "those routes" : "that route"}.` }));
       }
     } else {
-      rel.append(el("p", { class: "figure-note", text: "CalMac doesn't publish monthly figures for this route in its island performance packs." }));
+      rel.append(el("p", { class: "figure-note", text: "CalMac doesn't publish monthly figures for this route." }));
     }
     box.append(rel);
     $("#detail-title").focus({ preventScroll: true });
   }
 
   // Monthly reliability as columns from a zero baseline. One series, no legend.
-  function barChart(months) {
-    const W = 340, H = 150, padL = 38, padR = 6, padT = 16, padB = 22;
+  function barChart(months, windowStart) {
+    const W = 340, H = 160, padL = 38, padR = 6, padT = 26, padB = 22;
     const ns = "http://www.w3.org/2000/svg";
     const svg = document.createElementNS(ns, "svg");
     svg.setAttribute("viewBox", `0 0 ${W} ${H}`);
@@ -383,7 +412,15 @@
     }
     const n = months.length || 1;
     const slot = plotW / n;
-    const bw = Math.max(6, slot - 4);
+    const bw = Math.max(2, slot - (n > 18 ? 2 : 4));
+    // Shade the 12 months the headline figure covers
+    const w0 = months.findIndex((m) => m.month === windowStart);
+    if (w0 > 0) {
+      svg.append(mk("rect", { x: padL + w0 * slot, y: padT - 12, width: (n - w0) * slot, height: plotH + 12, class: "window" }));
+      const wl = mk("text", { x: padL + w0 * slot + 3, y: padT - 3, class: "window-label" });
+      wl.textContent = "Last 12 months";
+      svg.append(wl);
+    }
     months.forEach((m, i) => {
       const x = padL + i * slot + (slot - bw) / 2;
       const v = m.pct ?? 0;
@@ -405,15 +442,22 @@
       hit.addEventListener("focus", show);
       hit.addEventListener("blur", hide);
       svg.append(bar, hit);
-      // Label the first and last month, and January when it isn't crowding them
+      // Label years at January (or the first month), and the first and last months when there are few
       const isJan = monthLabel(m.month) === "Jan";
-      if (i === 0 || i === n - 1 || (isJan && i > 1 && i < n - 2)) {
-        const t = mk("text", { x: x + bw / 2, y: H - 6, "text-anchor": "middle" });
-        t.textContent = monthLabel(m.month, { month: "short", year: "2-digit" }).replace(" ", " ’");
+      const firstJan = months.findIndex((x) => monthLabel(x.month) === "Jan");
+      const label = n > 18
+        ? (isJan || (i === 0 && (firstJan < 0 || firstJan > 4))) ? monthLabel(m.month, { year: "numeric" }) : ""
+        : (i === 0 || i === n - 1 || (isJan && i > 1 && i < n - 2)) ? monthLabel(m.month, { month: "short", year: "2-digit" }).replace(" ", " ’") : "";
+      if (label) {
+        const t = mk("text", { x: n > 18 ? x : x + bw / 2, y: H - 6, "text-anchor": n > 18 ? "start" : "middle" });
+        t.textContent = label;
         svg.append(t);
       }
-      if (worst && m === worst) {
-        const t = mk("text", { x: x + bw / 2, y: top - 4, "text-anchor": "middle", class: "bar-label" });
+      if (worst && m === worst && n <= 18) {
+        // Keep the label inside the plot at either edge
+        const cx = x + bw / 2;
+        const anchor = cx < padL + 14 ? "start" : cx > W - padR - 14 ? "end" : "middle";
+        const t = mk("text", { x: anchor === "start" ? x : anchor === "end" ? x + bw : cx, y: top - 4, "text-anchor": anchor, class: "bar-label" });
         t.textContent = `${Math.round(m.pct)}%`;
         svg.append(t);
       }
@@ -428,20 +472,48 @@
     return BINS.findIndex((b) => pct >= b.min);
   }
 
+  // Months to show: the last 12 published, or everything
+  function heatMonths() {
+    const all = [...new Set(state.placeMonths.map((p) => p.month))].sort();
+    return state.heatPeriod === "all" ? all : all.slice(-12);
+  }
+
+  function weighted(cells) {
+    let scheduled = 0, ran = 0, months = 0;
+    for (const c of cells) {
+      if (!c) continue;
+      scheduled += c.scheduled;
+      ran += (c.reliability_pct / 100) * c.scheduled;
+      months += 1;
+    }
+    return { pct: scheduled ? (100 * ran) / scheduled : null, months };
+  }
+
   function heatRows() {
-    const months = [...new Set(state.placeMonths.map((p) => p.month))].sort();
+    const months = heatMonths();
+    const all = [...new Set(state.placeMonths.map((p) => p.month))].sort();
+    const prev = all.slice(-24, -12); // the 12 months before the last 12
     const byPlace = new Map();
     for (const p of state.placeMonths) {
-      const row = byPlace.get(p.place_id) || { name: p.name, cells: new Map(), scheduled: 0, ran: 0 };
+      const row = byPlace.get(p.place_id) || { name: p.name, cells: new Map() };
       row.cells.set(p.month, p);
-      row.scheduled += p.scheduled;
-      row.ran += (p.reliability_pct / 100) * p.scheduled;
       byPlace.set(p.place_id, row);
     }
-    const rows = [...byPlace.values()].map((r) => ({ ...r, total: r.scheduled ? (100 * r.ran) / r.scheduled : null }));
+    const rows = [...byPlace.values()]
+      .map((r) => {
+        const cur = weighted(months.map((m) => r.cells.get(m)));
+        const before = weighted(prev.map((m) => r.cells.get(m)));
+        const last12 = weighted(all.slice(-12).map((m) => r.cells.get(m)));
+        // Compare like with like: only when both years are complete
+        const change = last12.months === 12 && before.months === 12 ? last12.pct - before.pct : null;
+        return { ...r, total: cur.pct, covered: cur.months, change };
+      })
+      .filter((r) => r.covered > 0);
     rows.sort((a, b) => a.total - b.total);
     return { months, rows };
   }
+
+  const fmtChange = (v) => (v == null ? "–" : `${v >= 0 ? "+" : "−"}${Math.abs(v).toFixed(1)}`);
 
   function renderHeatKey() {
     const key = $("#heat-key");
@@ -455,49 +527,81 @@
 
   function renderHeatmap() {
     const { months, rows } = heatRows();
+    const wide = state.heatPeriod === "all";
     const grid = $("#heatmap");
+    grid.classList.toggle("compact", wide);
     grid.style.setProperty("--months", months.length);
     grid.replaceChildren();
     grid.append(el("div", { class: "hm-colhead" }));
     months.forEach((m, i) => {
       const jan = monthLabel(m) === "Jan";
-      grid.append(el("div", { class: `hm-colhead${jan || i === 0 ? " year-start" : ""}` },
-        monthLabel(m), (jan || i === 0) ? el("br") : null, (jan || i === 0) ? monthLabel(m, { year: "numeric" }) : null));
+      const first = i === 0;
+      if (wide) {
+        // Too narrow for every month: label the year at January and the first column
+        grid.append(el("div", { class: `hm-colhead${jan || first ? " year-start" : ""}`, title: monthLabel(m, { month: "long", year: "numeric" }) },
+          jan || first ? monthLabel(m, { year: "numeric" }) : ""));
+      } else {
+        grid.append(el("div", { class: `hm-colhead${jan || first ? " year-start" : ""}` },
+          monthLabel(m), jan || first ? el("br") : null, jan || first ? monthLabel(m, { year: "numeric" }) : null));
+      }
     });
-    grid.append(el("div", { class: "hm-colhead hm-total-head", text: "12 months" }));
+    const periodLabel = wide ? `${monthLabel(months[0], { month: "short", year: "numeric" })} on` : "12 months";
+    grid.append(el("div", { class: "hm-colhead hm-total-head", text: periodLabel }));
+    if (!wide) grid.append(el("div", { class: "hm-colhead hm-total-head", text: "On year before" }));
 
     for (const row of rows) {
       grid.append(el("div", { class: "hm-rowhead", text: row.name }));
       for (const m of months) {
         const c = row.cells.get(m);
-        if (!c) { grid.append(el("div", { class: "hm-cell empty" })); continue; }
+        if (!c) { grid.append(el("div", { class: "hm-cell empty", "aria-hidden": "true" })); continue; }
         const bin = binFor(c.reliability_pct);
         const tip = `${row.name}, ${monthLabel(m, { month: "long", year: "numeric" })}: ${fmtPct(c.reliability_pct)} of ${fmtInt(c.scheduled)} sailings ran (${fmtInt(c.cancelled)} cancelled, ${c.routes} ${c.routes === 1 ? "route" : "routes"})`;
         const cell = el("div", {
           class: "hm-cell", "data-bin": bin, role: "img", "aria-label": tip, tabindex: "-1",
-          text: c.reliability_pct < LABEL_BELOW ? Math.round(c.reliability_pct) : "",
+          text: !wide && c.reliability_pct < LABEL_BELOW ? Math.round(c.reliability_pct) : "",
         });
         cell.addEventListener("pointermove", (ev) => showTip(ev, tip));
         cell.addEventListener("pointerleave", hideTip);
         grid.append(cell);
       }
-      grid.append(el("div", { class: "hm-total", text: fmtPct(row.total) }));
+      grid.append(el("div", { class: "hm-total", title: row.covered < months.length ? `${row.covered} of ${months.length} months published` : null },
+        fmtPct(row.total), row.covered < months.length ? el("sup", { text: "*" }) : null));
+      if (!wide) {
+        grid.append(el("div", {
+          class: "hm-change",
+          title: row.change == null ? "Needs two full years of figures" : "Change in percentage points against the 12 months before",
+          text: row.change == null ? "–" : `${fmtChange(row.change)} pts`,
+        }));
+      }
     }
-    renderHeatTable(months, rows);
+    const partial = rows.filter((r) => r.covered < months.length).map((r) => r.name);
+    $("#heat-note").textContent = partial.length
+      ? `* Not every month is published for ${partial.join(", ")}. CalMac stopped publishing figures for its smallest routes after July 2026.`
+      : "";
+    renderHeatTable(months, rows, wide);
   }
 
-  function renderHeatTable(months, rows) {
+  function renderHeatTable(months, rows, wide) {
+    const periodLabel = wide ? `${monthLabel(months[0], { month: "short", year: "numeric" })} on` : "12 months";
     const table = el("table", {},
       el("caption", { class: "visually-hidden", text: "Share of scheduled sailings that ran, by island and month" }),
       el("thead", {}, el("tr", {},
         el("th", { scope: "col", text: "Island or area" }),
         months.map((m) => el("th", { scope: "col", text: monthLabel(m, { month: "short", year: "2-digit" }) })),
-        el("th", { scope: "col", text: "12 months" }))),
+        el("th", { scope: "col", text: periodLabel }),
+        wide ? null : el("th", { scope: "col", text: "On year before" }))),
       el("tbody", {}, rows.map((row) => el("tr", {},
         el("th", { scope: "row", text: row.name }),
         months.map((m) => el("td", { text: row.cells.get(m) ? fmtPct(row.cells.get(m).reliability_pct) : "–" })),
-        el("td", { text: fmtPct(row.total) })))));
+        el("td", { text: fmtPct(row.total) }),
+        wide ? null : el("td", { text: row.change == null ? "–" : `${fmtChange(row.change)} pts` })))));
     $("#heat-table").replaceChildren(table);
+  }
+
+  function setHeatPeriod(period) {
+    state.heatPeriod = period;
+    document.querySelectorAll("[data-period]").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.period === period)));
+    renderHeatmap();
   }
 
   // ---------- Tooltip ----------
@@ -550,6 +654,8 @@
     $("#heatmap").hidden = showTable;
     $("#heat-table").hidden = !showTable;
   });
+
+  document.querySelectorAll("[data-period]").forEach((b) => b.addEventListener("click", () => setHeatPeriod(b.dataset.period)));
 
   document.addEventListener("keydown", (e) => {
     if (e.key === "Escape" && state.selected) clearSelection();
