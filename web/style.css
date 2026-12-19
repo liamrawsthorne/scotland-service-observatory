@@ -1,8 +1,9 @@
-/* Scotland ferry reliability.
-   A chart-room look: the page is the sea, panels are land, island names are set
+/* Scotland Service Observatory: ferries and chargers.
+   A chart-room look: the page is the sea, panels are land, place names are set
    in italic serif the way water and islands are lettered on Admiralty charts.
-   Colour is spent on problems only: normal routes stay slate, be-aware is amber,
-   disruptions are red and dashed. */
+   Colour is spent on problems only, the same way in both modes: things working
+   stay slate, partial problems are amber, failures are red, and no signal is a
+   grey ring or hatching. */
 
 :root {
   --display: "Sofia Sans Condensed", "Arial Narrow", sans-serif;
@@ -28,6 +29,7 @@
   --st-casing: #ffffff;
   --st-aware-soft: #fff1cc;
   --st-disrupted-soft: #fbe2e2;
+  --st-nosignal: #7f9098;
   --heat-0: transparent;
   --heat-1: #6aabf1;
   --heat-2: #338ced;
@@ -61,6 +63,7 @@
     --st-casing: #0f1c22;
     --st-aware-soft: #3a2e0c;
     --st-disrupted-soft: #3d1b1e;
+    --st-nosignal: #6b818a;
     --heat-1: #1b64be;
     --heat-2: #338ced;
     --heat-3: #6aabf1;
@@ -93,6 +96,7 @@
   --st-casing: #0f1c22;
   --st-aware-soft: #3a2e0c;
   --st-disrupted-soft: #3d1b1e;
+  --st-nosignal: #6b818a;
   --heat-1: #1b64be;
   --heat-2: #338ced;
   --heat-3: #6aabf1;
@@ -108,6 +112,12 @@
 }
 
 * { box-sizing: border-box; }
+
+[hidden] { display: none !important; }
+
+/* One mode shows at a time: ferries unless the address says chargers */
+html[data-mode="chargers"] [data-for="ferries"],
+html:not([data-mode="chargers"]) [data-for="chargers"] { display: none !important; }
 
 html { -webkit-text-size-adjust: 100%; }
 
@@ -159,6 +169,19 @@ a:hover { text-decoration-thickness: 2px; }
 }
 .theme-toggle svg { width: 1.15rem; height: 1.15rem; fill: currentColor; }
 
+.modes {
+  display: inline-flex; gap: 2px; padding: 2px; margin-bottom: 1rem;
+  border: 1px solid var(--rule); border-radius: 999px; background: var(--land);
+}
+.modes a {
+  display: inline-flex; align-items: center; gap: 0.4rem;
+  padding: 0.4rem 0.95rem 0.4rem 0.75rem; border-radius: 999px;
+  color: var(--ink-2); font: 600 0.95rem var(--body); text-decoration: none;
+}
+.modes a svg { width: 1.15rem; height: 1.15rem; }
+.modes a:hover:not([aria-current]) { color: var(--ink); background: color-mix(in srgb, var(--sea) 50%, transparent); }
+.modes a[aria-current="page"] { background: var(--ink); color: var(--land); }
+
 /* Live section: map + panel */
 
 main { max-width: 1440px; margin: 0 auto; padding: 0 1.5rem 2rem; }
@@ -183,6 +206,11 @@ main { max-width: 1440px; margin: 0 auto; padding: 0 1.5rem 2rem; }
 .k-aware-casing { stroke: var(--st-aware-casing); stroke-width: 5; }
 .k-aware { stroke: var(--st-aware); stroke-width: 3; }
 .k-disrupted { stroke: var(--st-disrupted); stroke-width: 3.5; stroke-dasharray: 6 4; }
+.key-item svg.dot { width: 14px; height: 14px; }
+.kc-down { fill: var(--st-disrupted); }
+.kc-mixed { fill: var(--st-aware); stroke: var(--st-aware-casing); stroke-width: 1.2; }
+.kc-dark { fill: var(--land); stroke: var(--st-nosignal); stroke-width: 1.8; }
+.kc-working { fill: var(--st-normal); }
 
 /* Leaflet adjustments */
 .leaflet-container { font: inherit; background: var(--sea); }
@@ -239,6 +267,8 @@ main { max-width: 1440px; margin: 0 auto; padding: 0 1.5rem 2rem; }
 [data-theme="dark"] .icon-aware { color: var(--st-aware); }
 @media (prefers-color-scheme: dark) { :root:where(:not([data-theme="light"])) .icon-aware { color: var(--st-aware); } }
 .icon-disrupted { color: var(--st-disrupted); }
+.icon-nosignal { color: var(--st-nosignal); }
+.icon-quiet { color: var(--st-nosignal); opacity: 0.75; }
 
 .flash { animation: flash 2.4s ease-out 1; }
 @keyframes flash { 0% { background: var(--st-aware-soft); } 100% { background: transparent; } }
@@ -258,6 +288,7 @@ main { max-width: 1440px; margin: 0 auto; padding: 0 1.5rem 2rem; }
 }
 .status-chip.aware { background: var(--st-aware-soft); }
 .status-chip.disrupted { background: var(--st-disrupted-soft); }
+.status-chip.nosignal { background: color-mix(in srgb, var(--st-nosignal) 16%, transparent); }
 .status-chip strong { display: block; font-size: 1.02rem; }
 .status-chip .since { color: var(--ink-2); font-size: 0.85rem; }
 
@@ -287,6 +318,64 @@ main { max-width: 1440px; margin: 0 auto; padding: 0 1.5rem 2rem; }
 .chart-title { margin: 1rem 0 0; font: 600 0.92rem var(--body); color: var(--ink); }
 .year-before { margin-top: -0.4rem; }
 
+/* Chargers panel */
+
+.now-line { margin: 0 0 0.45rem; }
+.now-line strong { font: 800 1.45rem/1 var(--display); margin-right: 0.15rem; }
+.stack { display: flex; gap: 2px; height: 0.95rem; border-radius: 4px; overflow: hidden; margin: 0.3rem 0 0.55rem; }
+.seg { flex-basis: 0; min-width: 3px; }
+.seg-working { background: var(--st-normal); }
+.seg-partial { background: var(--st-aware); }
+.seg-broken { background: var(--st-disrupted); }
+.seg-dark { background: repeating-linear-gradient(135deg, var(--st-nosignal) 0 2px, transparent 2px 4.5px); box-shadow: inset 0 0 0 1.5px var(--st-nosignal); }
+.stack-legend {
+  list-style: none; margin: 0 0 0.7rem; padding: 0;
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.25rem 1.1rem; font-size: 0.9rem;
+}
+.stack-legend li { display: flex; align-items: center; gap: 0.45rem; }
+.stack-legend .sw { width: 0.8rem; height: 0.8rem; border-radius: 2px; flex-shrink: 0; }
+.stack-legend .lg-value { margin-left: auto; font-weight: 700; font-variant-numeric: tabular-nums; }
+
+.compare { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin: 1rem 0 0.5rem; padding-top: 0.9rem; border-top: 1px solid var(--rule); }
+.cmp-fig { margin: 0; font: 800 2.1rem/1 var(--display); font-variant-numeric: tabular-nums; }
+.cmp-label { margin: 0.3rem 0 0; font-size: 0.86rem; line-height: 1.3; color: var(--ink-2); }
+
+.site-tools { display: grid; gap: 0.6rem; margin: 1rem 0 0.9rem; padding-top: 0.9rem; border-top: 1px solid var(--rule); }
+.search {
+  width: 100%; padding: 0.55rem 0.75rem; border: 1px solid var(--rule); border-radius: 8px;
+  background: var(--sea); color: var(--ink); font: 500 1rem var(--body);
+}
+.search::placeholder { color: var(--ink-2); }
+.chips { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.chip {
+  border: 1px solid var(--rule); background: transparent; color: var(--ink);
+  font: 600 0.86rem var(--body); padding: 0.35rem 0.75rem; border-radius: 999px; cursor: pointer;
+}
+.chip[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--land); }
+.chip[aria-pressed="true"]::before { content: "✓"; margin-right: 0.35rem; }
+.small { font-size: 0.85rem; }
+.muted.small { margin: 0.5rem 0 0; }
+
+.site-meta { margin: -0.45rem 0 0.9rem; color: var(--ink-2); font-size: 0.92rem; }
+.chargers { list-style: none; margin: 0.5rem 0 0; padding: 0; }
+.charger { padding: 0.8rem 0; border-top: 1px solid var(--hair); }
+.charger:first-child { border-top: 0; padding-top: 0.25rem; }
+.ch-head { display: flex; align-items: center; gap: 0.45rem; }
+.ch-ref { margin-left: auto; color: var(--ink-2); font-size: 0.85rem; font-variant-numeric: tabular-nums; }
+.ch-spec { margin: 0.2rem 0 0; font-size: 0.92rem; }
+.ch-since { margin: 0.15rem 0 0; color: var(--ink-2); font-size: 0.86rem; }
+.sockets { display: flex; flex-wrap: wrap; gap: 0.3rem; margin: 0.45rem 0 0; }
+.sock { padding: 0.1rem 0.45rem; border: 1px solid var(--rule); border-radius: 4px; font-size: 0.78rem; font-weight: 600; }
+.sock-ok { background: color-mix(in srgb, var(--st-normal) 12%, transparent); }
+.sock-bad { background: var(--st-disrupted-soft); border-color: var(--st-disrupted); }
+.sock-none { border-style: dashed; border-color: var(--st-nosignal); color: var(--ink-2); }
+.ch-figs { display: flex; gap: 1.75rem; margin: 0.55rem 0 0.35rem; }
+.ch-figs div { display: grid; }
+.ch-figs dt { color: var(--ink-2); font-size: 0.8rem; }
+.ch-figs dd { margin: 0; font: 700 1.1rem var(--body); font-variant-numeric: tabular-nums; }
+.charger-silent { opacity: 0.75; }
+#sites .route-button .msg { white-space: normal; }
+
 /* History: heatmap */
 
 .history { margin-top: 2.25rem; }
@@ -312,8 +401,10 @@ main { max-width: 1440px; margin: 0 auto; padding: 0 1.5rem 2rem; }
 }
 
 .heatmap {
+  --rowhead: minmax(10.5rem, 13rem);
+  --cell-min: 2.9rem;
   display: grid;
-  grid-template-columns: minmax(10.5rem, 13rem) repeat(var(--months, 12), minmax(2.9rem, 1fr)) 4.6rem 6.2rem;
+  grid-template-columns: var(--rowhead) repeat(var(--months, 12), minmax(var(--cell-min), 1fr)) var(--extra-cols, 4.6rem 6.2rem);
   gap: var(--gap);
   min-width: 52rem;
 }
@@ -341,10 +432,25 @@ main { max-width: 1440px; margin: 0 auto; padding: 0 1.5rem 2rem; }
 .hm-change { display: flex; align-items: center; justify-content: flex-end; font: 600 0.9rem var(--body); font-variant-numeric: tabular-nums; color: var(--ink-2); padding-left: 0.5rem; white-space: nowrap; }
 .hm-total sup { font-weight: 500; color: var(--ink-2); margin-left: 1px; }
 
-/* Three years: narrow unlabelled cells, years marked at January */
-.heatmap.compact { grid-template-columns: minmax(10.5rem, 13rem) repeat(var(--months, 36), minmax(0.95rem, 1fr)) 5.2rem; gap: 2px; min-width: 56rem; }
+/* Years of months: narrow unlabelled cells, years marked at January */
+.heatmap.compact { --cell-min: 0.95rem; gap: 2px; min-width: 56rem; }
+.hm-colhead.gap { opacity: 0.5; }
+.hm-spacer { grid-column: 1 / -1; height: 0.4rem; }
+.hm-rowhead.total-row { font: 700 0.98rem/1.15 var(--body); }
+.hm-plain { font-weight: 500; }
+#ch-heatmap.compact .hm-cell { height: 1.6rem; }
+
+/* A published figure that repeats the month before exactly */
+.hm-cell.copied { --h: var(--ink-2); background-image: repeating-linear-gradient(135deg, transparent 0 3px, color-mix(in srgb, var(--h) 60%, transparent) 3px 4.5px); }
+.hm-cell.copied[data-bin="1"] { --h: var(--heat-ink-1); }
+.hm-cell.copied[data-bin="2"] { --h: var(--heat-ink-2); }
+.hm-cell.copied[data-bin="3"] { --h: var(--heat-ink-3); }
+.hm-cell.copied[data-bin="4"] { --h: var(--heat-ink-4); }
+.hm-cell.copied[data-bin="5"] { --h: var(--heat-ink-5); }
+.heat-key .swatch.hatch { background: repeating-linear-gradient(135deg, transparent 0 3px, var(--ink-2) 3px 4.5px); box-shadow: inset 0 0 0 1px var(--rule); }
 .heatmap.compact .hm-cell { height: 1.9rem; border-radius: 2px; }
 .heatmap.compact .hm-colhead { text-align: left; white-space: nowrap; overflow: visible; }
+.heatmap.compact .hm-colhead.hm-total-head { text-align: right; white-space: normal; }
 
 .heat-note { color: var(--ink-2); font-size: 0.85rem; margin: 0.6rem 0 0; max-width: 82ch; }
 
@@ -388,8 +494,12 @@ main { max-width: 1440px; margin: 0 auto; padding: 0 1.5rem 2rem; }
   .leaflet-control-attribution { margin-bottom: 2.4rem !important; }
   .panel { max-height: none; overflow: visible; }
   .footer { padding: 0.5rem 1rem 2.5rem; }
-  .heatmap { grid-template-columns: minmax(7.5rem, 8.5rem) repeat(var(--months, 12), minmax(2.7rem, 1fr)) 4.2rem 5.6rem; min-width: 50rem; }
-  .heatmap.compact { grid-template-columns: minmax(7.5rem, 8.5rem) repeat(var(--months, 36), minmax(0.85rem, 1fr)) 4.8rem; min-width: 46rem; }
+  .heatmap { --rowhead: minmax(7.5rem, 8.5rem); --cell-min: 2.7rem; min-width: 50rem; }
+  .heatmap.compact { --cell-min: 0.85rem; min-width: 46rem; }
+  .map-key[data-for="chargers"] { display: grid; grid-template-columns: repeat(2, auto); justify-content: start; gap: 0.25rem 1rem; }
+  html[data-mode="chargers"] .leaflet-control-attribution { margin-bottom: 3.6rem !important; }
+  .modes { margin-bottom: 0.8rem; }
+  .cmp-fig { font-size: 1.8rem; }
   .hm-rowhead { font-size: 0.95rem; }
   .heat-scroll { padding: 0.75rem 0.6rem 0.6rem; }
 }

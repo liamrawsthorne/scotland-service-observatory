@@ -1,4 +1,6 @@
-// Scotland ferry reliability: live CalMac status map and island reliability heatmap.
+// Scotland Service Observatory: ferries (CalMac live status and island reliability)
+// and chargers (chargers.js). This file holds the shared pieces (map, heatmap,
+// tooltip, theme, mode switch) and the ferry mode.
 // Reads public views from Supabase with the publishable key; never writes.
 (() => {
   "use strict";
@@ -83,11 +85,14 @@
     aware: '<svg class="icon icon-aware" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2.2l8.3 15H1.7z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M10 8v4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="10" cy="14.6" r="1.1" fill="currentColor"/></svg>',
     disrupted: '<svg class="icon icon-disrupted" viewBox="0 0 20 20" aria-hidden="true"><rect x="2" y="2" width="16" height="16" rx="3" fill="currentColor"/><path d="M6.5 6.5l7 7M13.5 6.5l-7 7" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/></svg>',
   };
-  const iconFor = (status) => {
+  ICONS.nosignal = '<svg class="icon icon-nosignal" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7.5" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="3.2 2.6"/></svg>';
+  ICONS.quiet = '<svg class="icon icon-quiet" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="4" fill="currentColor"/></svg>';
+  const iconSvg = (cls) => {
     const span = document.createElement("span");
-    span.innerHTML = ICONS[(STATUS[status] || STATUS.unknown).cls];
+    span.innerHTML = ICONS[cls] || ICONS.normal;
     return span.firstChild;
   };
+  const iconFor = (status) => iconSvg((STATUS[status] || STATUS.unknown).cls);
 
   // ---------- Data ----------
 
@@ -128,6 +133,7 @@
     if (routes.error) return;
     state.routes = routes.data;
     if (run.data) state.lastRun = run.data.started_at;
+    if (currentMode !== "ferries") return;
     drawRoutes();
     renderPanel(changedRouteIds);
     renderChecked();
@@ -152,17 +158,25 @@
 
   // ---------- Header ----------
 
+  // The status line under the masthead belongs to whichever mode is showing
   function renderChecked() {
+    const mode = MODES[currentMode];
+    if (mode && mode.renderChecked) mode.renderChecked();
+  }
+
+  function setChecked(text, stale = false) {
     const node = $("#checked");
-    if (!state.lastRun) {
-      node.textContent = "Waiting for the first status check";
-      return;
-    }
+    node.classList.toggle("stale", stale);
+    node.textContent = text;
+  }
+
+  function renderFerryChecked() {
+    if (!state.loaded) return setChecked("Loading the latest status…");
+    if (!state.lastRun) return setChecked("Waiting for the first status check");
     const ageMin = (Date.now() - new Date(state.lastRun).getTime()) / 60000;
-    node.classList.toggle("stale", ageMin > 20);
-    node.textContent = ageMin > 20
+    setChecked(ageMin > 20
       ? `Status may be out of date: last checked ${relTime(state.lastRun)}`
-      : `Status checked ${relTime(state.lastRun)}`;
+      : `Status checked ${relTime(state.lastRun)}`, ageMin > 20);
   }
 
   // ---------- Map ----------
@@ -179,7 +193,16 @@
       maxZoom: 12,
       attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
     }).addTo(map);
-    routeLayer = L.layerGroup().addTo(map);
+    routeLayer = L.layerGroup();
+  }
+
+  // Fit the map to points, keeping them clear of the key in the bottom corner
+  function fitTo(bounds, mode) {
+    if (!bounds.length) return;
+    const pad = window.innerWidth <= 600 ? 6 : 24;
+    const key = document.querySelector(`.map-key[data-for="${mode}"]`);
+    const keyH = key ? key.offsetHeight + 12 : pad;
+    map.fitBounds(bounds, { paddingTopLeft: [pad, pad], paddingBottomRight: [pad, Math.max(pad, keyH)] });
   }
 
   function styleFor(route, selected) {
@@ -230,13 +253,7 @@
       routeLayer.addLayer(hit);
       state.layers.set(r.route_id, { casing, line, latlngs });
     }
-    if (fit && bounds.length) {
-      // Keep routes clear of the key in the bottom corner
-      const pad = window.innerWidth <= 600 ? 6 : 24;
-      const key = document.querySelector(".map-key");
-      const keyH = key ? key.offsetHeight + 12 : pad;
-      map.fitBounds(bounds, { paddingTopLeft: [pad, pad], paddingBottomRight: [pad, Math.max(pad, keyH)] });
-    }
+    if (fit) fitTo(bounds, "ferries");
   }
 
   function zoomToRoute(routeId) {
@@ -515,87 +532,120 @@
 
   const fmtChange = (v) => (v == null ? "–" : `${v >= 0 ? "+" : "−"}${Math.abs(v).toFixed(1)}`);
 
-  function renderHeatKey() {
-    const key = $("#heat-key");
-    key.replaceChildren(el("span", { text: "Sailings that ran:" }));
-    BINS.forEach((b, i) => {
-      key.append(el("figure", {},
+  // A key of colour bins, plus any extra marks (such as hatching)
+  function renderHeatKey(box, bins, label, extras = []) {
+    box.replaceChildren(el("span", { text: label }));
+    bins.forEach((b, i) => {
+      box.append(el("figure", {},
         el("span", { class: `swatch${i === 0 ? " none" : ""}`, style: i ? `background:var(--heat-${i})` : null }),
         el("figcaption", { text: b.label })));
     });
+    for (const x of extras) {
+      box.append(el("figure", { class: "key-extra" }, el("span", { class: `swatch ${x.cls}` }), el("figcaption", { text: x.label })));
+    }
+  }
+
+  // Rows by months, with summary columns on the right. Shared by both modes.
+  // rows: [{ name, cls, spacer, cells: Map(month -> { bin, text, value, tip, cls }) }]
+  // extras: [{ head, title, width, cls, cell: (row) => ({ text, sup, title }) }]
+  function heatGrid({ grid, table, months, compact, rows, extras, caption, rowHeader, gapLabel, minWidth }) {
+    grid.classList.toggle("compact", compact);
+    grid.style.setProperty("--months", months.length);
+    grid.style.setProperty("--extra-cols", extras.map((x) => x.width).join(" "));
+    grid.style.minWidth = minWidth || "";
+    grid.replaceChildren(el("div", { class: "hm-colhead" }));
+    months.forEach((m, i) => {
+      const mark = monthLabel(m) === "Jan" || i === 0;
+      const gap = !rows.some((r) => r.cells.has(m));
+      const long = monthLabel(m, { month: "long", year: "numeric" });
+      const title = gap ? `${long}: ${gapLabel || "not published"}` : compact ? long : null;
+      const cls = `hm-colhead${mark ? " year-start" : ""}${gap ? " gap" : ""}`;
+      if (compact) {
+        // Too narrow for every month: label the year at January and the first column
+        grid.append(el("div", { class: cls, title }, mark ? monthLabel(m, { year: "numeric" }) : ""));
+      } else {
+        grid.append(el("div", { class: cls, title },
+          monthLabel(m), mark ? el("br") : null, mark ? monthLabel(m, { year: "numeric" }) : null));
+      }
+    });
+    for (const x of extras) grid.append(el("div", { class: "hm-colhead hm-total-head", title: x.title || null, text: x.head }));
+
+    for (const row of rows) {
+      const rc = row.cls ? ` ${row.cls}` : "";
+      grid.append(el("div", { class: `hm-rowhead${rc}`, text: row.name }));
+      for (const m of months) {
+        const c = row.cells.get(m);
+        if (!c) { grid.append(el("div", { class: "hm-cell empty", "aria-hidden": "true" })); continue; }
+        const cell = el("div", {
+          class: `hm-cell${c.cls ? ` ${c.cls}` : ""}`, "data-bin": c.bin, role: "img", "aria-label": c.tip,
+          text: compact ? "" : (c.text ?? ""),
+        });
+        cell.addEventListener("pointermove", (ev) => showTip(ev, c.tip));
+        cell.addEventListener("pointerleave", hideTip);
+        grid.append(cell);
+      }
+      for (const x of extras) {
+        const v = x.cell(row);
+        grid.append(el("div", { class: `${x.cls || "hm-total"}${rc}`, title: v.title || null }, v.text, v.sup ? el("sup", { text: v.sup }) : null));
+      }
+      if (row.spacer) grid.append(el("div", { class: "hm-spacer", "aria-hidden": "true" }));
+    }
+
+    table.replaceChildren(el("table", {},
+      el("caption", { class: "visually-hidden", text: caption }),
+      el("thead", {}, el("tr", {},
+        el("th", { scope: "col", text: rowHeader }),
+        months.map((m) => el("th", { scope: "col", text: monthLabel(m, { month: "short", year: "2-digit" }) })),
+        extras.map((x) => el("th", { scope: "col", text: x.head })))),
+      el("tbody", {}, rows.map((row) => el("tr", {},
+        el("th", { scope: "row", text: row.name }),
+        months.map((m) => el("td", { text: row.cells.get(m) ? row.cells.get(m).value : "–" })),
+        extras.map((x) => { const v = x.cell(row); return el("td", { text: `${v.text}${v.sup || ""}` }); }))))));
   }
 
   function renderHeatmap() {
     const { months, rows } = heatRows();
     const wide = state.heatPeriod === "all";
-    const grid = $("#heatmap");
-    grid.classList.toggle("compact", wide);
-    grid.style.setProperty("--months", months.length);
-    grid.replaceChildren();
-    grid.append(el("div", { class: "hm-colhead" }));
-    months.forEach((m, i) => {
-      const jan = monthLabel(m) === "Jan";
-      const first = i === 0;
-      if (wide) {
-        // Too narrow for every month: label the year at January and the first column
-        grid.append(el("div", { class: `hm-colhead${jan || first ? " year-start" : ""}`, title: monthLabel(m, { month: "long", year: "numeric" }) },
-          jan || first ? monthLabel(m, { year: "numeric" }) : ""));
-      } else {
-        grid.append(el("div", { class: `hm-colhead${jan || first ? " year-start" : ""}` },
-          monthLabel(m), jan || first ? el("br") : null, jan || first ? monthLabel(m, { year: "numeric" }) : null));
-      }
-    });
-    const periodLabel = wide ? `${monthLabel(months[0], { month: "short", year: "numeric" })} on` : "12 months";
-    grid.append(el("div", { class: "hm-colhead hm-total-head", text: periodLabel }));
-    if (!wide) grid.append(el("div", { class: "hm-colhead hm-total-head", text: "On year before" }));
-
-    for (const row of rows) {
-      grid.append(el("div", { class: "hm-rowhead", text: row.name }));
+    const gridRows = rows.map((row) => {
+      const cells = new Map();
       for (const m of months) {
         const c = row.cells.get(m);
-        if (!c) { grid.append(el("div", { class: "hm-cell empty", "aria-hidden": "true" })); continue; }
-        const bin = binFor(c.reliability_pct);
-        const tip = `${row.name}, ${monthLabel(m, { month: "long", year: "numeric" })}: ${fmtPct(c.reliability_pct)} of ${fmtInt(c.scheduled)} sailings ran (${fmtInt(c.cancelled)} cancelled, ${c.routes} ${c.routes === 1 ? "route" : "routes"})`;
-        const cell = el("div", {
-          class: "hm-cell", "data-bin": bin, role: "img", "aria-label": tip, tabindex: "-1",
-          text: !wide && c.reliability_pct < LABEL_BELOW ? Math.round(c.reliability_pct) : "",
+        if (!c) continue;
+        cells.set(m, {
+          bin: binFor(c.reliability_pct),
+          text: c.reliability_pct < LABEL_BELOW ? Math.round(c.reliability_pct) : "",
+          value: fmtPct(c.reliability_pct),
+          tip: `${row.name}, ${monthLabel(m, { month: "long", year: "numeric" })}: ${fmtPct(c.reliability_pct)} of ${fmtInt(c.scheduled)} sailings ran (${fmtInt(c.cancelled)} cancelled, ${c.routes} ${c.routes === 1 ? "route" : "routes"})`,
         });
-        cell.addEventListener("pointermove", (ev) => showTip(ev, tip));
-        cell.addEventListener("pointerleave", hideTip);
-        grid.append(cell);
       }
-      grid.append(el("div", { class: "hm-total", title: row.covered < months.length ? `${row.covered} of ${months.length} months published` : null },
-        fmtPct(row.total), row.covered < months.length ? el("sup", { text: "*" }) : null));
-      if (!wide) {
-        grid.append(el("div", {
-          class: "hm-change",
-          title: row.change == null ? "Needs two full years of figures" : "Change in percentage points against the 12 months before",
+      return { ...row, cells };
+    });
+    const extras = [{
+      head: wide ? `${monthLabel(months[0], { month: "short", year: "numeric" })} on` : "12 months",
+      width: wide ? "5.2rem" : "4.6rem",
+      cell: (row) => ({
+        text: fmtPct(row.total),
+        sup: row.covered < months.length ? "*" : null,
+        title: row.covered < months.length ? `${row.covered} of ${months.length} months published` : null,
+      }),
+    }];
+    if (!wide) {
+      extras.push({
+        head: "On year before", width: "6.2rem", cls: "hm-change",
+        cell: (row) => ({
           text: row.change == null ? "–" : `${fmtChange(row.change)} pts`,
-        }));
-      }
+          title: row.change == null ? "Needs two full years of figures" : "Change in percentage points against the 12 months before",
+        }),
+      });
     }
+    heatGrid({
+      grid: $("#heatmap"), table: $("#heat-table"), months, compact: wide, rows: gridRows, extras,
+      caption: "Share of scheduled sailings that ran, by island and month", rowHeader: "Island or area",
+    });
     const partial = rows.filter((r) => r.covered < months.length).map((r) => r.name);
     $("#heat-note").textContent = partial.length
       ? `* Not every month is published for ${partial.join(", ")}. CalMac stopped publishing figures for its smallest routes after July 2026.`
       : "";
-    renderHeatTable(months, rows, wide);
-  }
-
-  function renderHeatTable(months, rows, wide) {
-    const periodLabel = wide ? `${monthLabel(months[0], { month: "short", year: "numeric" })} on` : "12 months";
-    const table = el("table", {},
-      el("caption", { class: "visually-hidden", text: "Share of scheduled sailings that ran, by island and month" }),
-      el("thead", {}, el("tr", {},
-        el("th", { scope: "col", text: "Island or area" }),
-        months.map((m) => el("th", { scope: "col", text: monthLabel(m, { month: "short", year: "2-digit" }) })),
-        el("th", { scope: "col", text: periodLabel }),
-        wide ? null : el("th", { scope: "col", text: "On year before" }))),
-      el("tbody", {}, rows.map((row) => el("tr", {},
-        el("th", { scope: "row", text: row.name }),
-        months.map((m) => el("td", { text: row.cells.get(m) ? fmtPct(row.cells.get(m).reliability_pct) : "–" })),
-        el("td", { text: fmtPct(row.total) }),
-        wide ? null : el("td", { text: row.change == null ? "–" : `${fmtChange(row.change)} pts` })))));
-    $("#heat-table").replaceChildren(table);
   }
 
   function setHeatPeriod(period) {
@@ -632,7 +682,8 @@
 
   function applyTheme() {
     updateThemeButton();
-    if (state.routes.length) drawRoutes();
+    const mode = MODES[currentMode];
+    if (mode && mode.onTheme) mode.onTheme();
   }
 
   $("#theme-toggle").addEventListener("click", () => {
@@ -645,20 +696,33 @@
     if (!document.documentElement.dataset.theme) applyTheme();
   });
 
-  // ---------- Table toggle ----------
+  // ---------- Table toggles ----------
 
-  $("#table-toggle").addEventListener("click", (e) => {
-    const showTable = e.currentTarget.getAttribute("aria-pressed") !== "true";
-    e.currentTarget.setAttribute("aria-pressed", String(showTable));
-    e.currentTarget.textContent = showTable ? "Show as heatmap" : "Show as table";
-    $("#heatmap").hidden = showTable;
-    $("#heat-table").hidden = !showTable;
+  // Each "Show as table" button names the heatmap and table it switches between
+  document.querySelectorAll("[data-table-toggle]").forEach((btn) => {
+    const [gridSel, tableSel] = btn.dataset.tableToggle.split(",");
+    btn.addEventListener("click", () => {
+      const showTable = btn.getAttribute("aria-pressed") !== "true";
+      btn.setAttribute("aria-pressed", String(showTable));
+      btn.textContent = showTable ? "Show as heatmap" : "Show as table";
+      $(gridSel).hidden = showTable;
+      $(tableSel).hidden = !showTable;
+    });
   });
 
   document.querySelectorAll("[data-period]").forEach((b) => b.addEventListener("click", () => setHeatPeriod(b.dataset.period)));
 
   document.addEventListener("keydown", (e) => {
-    if (e.key === "Escape" && state.selected) clearSelection();
+    const mode = MODES[currentMode];
+    if (e.key === "Escape" && mode && mode.onEscape) mode.onEscape();
+  });
+
+  // The skip link goes to whichever panel is showing
+  $(".skip").addEventListener("click", (e) => {
+    e.preventDefault();
+    const panel = $(MODES[currentMode].panel);
+    panel.focus();
+    panel.scrollIntoView({ block: "start" });
   });
 
   // ---------- Live updates ----------
@@ -678,32 +742,110 @@
       .subscribe();
     // The run log isn't streamed, so refresh the "checked" time and data every 5 minutes
     setInterval(() => refreshLive(), 5 * 60 * 1000);
-    setInterval(renderChecked, 60 * 1000);
   }
+
+  // ---------- Modes ----------
+
+  let currentMode = null;
+  let ferryLoading = null;
+
+  async function loadFerries() {
+    if (!ferryLoading) {
+      ferryLoading = fetchAll().then(() => {
+        state.loaded = true;
+        subscribe();
+      });
+    }
+    return ferryLoading;
+  }
+
+  const MODES = {
+    ferries: {
+      docTitle: "Scotland ferry reliability: live status and three years of history",
+      panel: "#routes",
+      async enter() {
+        routeLayer.addTo(map);
+        renderChecked();
+        try {
+          await loadFerries();
+        } catch (err) {
+          console.error(err);
+          ferryLoading = null;
+          if (currentMode !== "ferries") return;
+          map.setView([56.6, -6.0], 7);
+          setChecked("Couldn't load the data. Check your connection and reload the page.", true);
+          $("#route-groups").replaceChildren(el("p", { class: "muted", text: "Routes couldn't be loaded." }));
+          return;
+        }
+        if (currentMode !== "ferries") return;
+        drawRoutes(true);
+        renderPanel();
+        renderChecked();
+        renderHeatmap();
+      },
+      leave() {
+        map.removeLayer(routeLayer);
+        hideTip();
+      },
+      renderChecked: renderFerryChecked,
+      onTheme() { if (state.loaded) drawRoutes(); },
+      onEscape() { if (state.selected) clearSelection(); },
+    },
+  };
+
+  function parseHash() {
+    const h = decodeURIComponent(location.hash.slice(1));
+    if (h === "chargers" || h.startsWith("chargers/")) return { mode: "chargers", sub: h.slice(9) || null };
+    if (h === "ferries" || h === "") return { mode: "ferries", sub: null };
+    return null; // some other in-page link: leave the mode alone
+  }
+
+  function setMode(mode, sub = null) {
+    if (!MODES[mode]) mode = "ferries";
+    document.documentElement.dataset.mode = mode;
+    document.querySelectorAll("[data-mode-link]").forEach((a) => {
+      if (a.dataset.modeLink === mode) a.setAttribute("aria-current", "page");
+      else a.removeAttribute("aria-current");
+    });
+    document.title = MODES[mode].docTitle;
+    if (currentMode === mode) {
+      if (MODES[mode].onSub) MODES[mode].onSub(sub);
+      return;
+    }
+    if (currentMode && MODES[currentMode].leave) MODES[currentMode].leave();
+    currentMode = mode;
+    MODES[mode].enter(sub);
+  }
+
+  window.addEventListener("hashchange", () => {
+    const route = parseHash();
+    if (route) setMode(route.mode, route.sub);
+  });
+
+  // ---------- Shared with chargers.js ----------
+
+  window.Observatory = {
+    db, CFG, TZ, $, el, fmtPct, fmtInt, monthLabel, fmtWhen, relTime, cssVar, isDark, fetchRows,
+    showTip, hideTip, iconSvg, heatGrid, renderHeatKey, setChecked, fitTo,
+    get map() { return map; },
+    get mode() { return currentMode; },
+    renderChecked,
+    register(name, mode) { MODES[name] = mode; },
+  };
 
   // ---------- Start ----------
 
-  async function start() {
+  function start() {
     $("#calmac-link").href = CFG.calmacStatusPage;
-    $("#repo-link").href = CFG.repoUrl;
+    document.querySelectorAll("[data-repo-link]").forEach((a) => { a.href = CFG.repoUrl; });
     updateThemeButton();
     initMap();
-    renderHeatKey();
-    try {
-      await fetchAll();
-    } catch (err) {
-      console.error(err);
-      map.setView([56.6, -6.0], 7);
-      $("#checked").textContent = "Couldn't load the data. Check your connection and reload the page.";
-      $("#route-groups").replaceChildren(el("p", { class: "muted", text: "Routes couldn't be loaded." }));
-      return;
-    }
-    drawRoutes(true);
-    renderPanel();
-    renderChecked();
-    renderHeatmap();
-    subscribe();
+    renderHeatKey($("#heat-key"), BINS, "Sailings that ran:");
+    setInterval(renderChecked, 60 * 1000);
+    const route = parseHash() || { mode: "ferries", sub: null };
+    setMode(route.mode, route.sub);
   }
 
-  start();
+  // Runs once chargers.js has registered its mode
+  document.addEventListener("DOMContentLoaded", start);
 })();

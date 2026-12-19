@@ -12,20 +12,26 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
   <link rel="stylesheet" href="style.css">
   <script>
-    // Apply a saved theme before first paint
+    // Apply a saved theme and the mode in the address before first paint
     try {
       const t = localStorage.getItem("observatory-theme");
       if (t === "light" || t === "dark") document.documentElement.dataset.theme = t;
     } catch (e) {}
+    if (/^#chargers(\/|$)/.test(location.hash)) document.documentElement.dataset.mode = "chargers";
   </script>
 </head>
 <body>
-  <a class="skip" href="#routes">Skip to the route list</a>
+  <a class="skip" href="#routes">Skip to the list</a>
 
   <header class="masthead">
     <div class="masthead-text">
-      <h1>Scotland ferry reliability</h1>
-      <p class="lede">Live CalMac service status, checked every five minutes, and every month of published reliability since November 2023.</p>
+      <nav class="modes" aria-label="Service">
+        <a href="#ferries" data-mode-link="ferries" aria-current="page"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M9 2.5h2.2v3H9z" fill="currentColor"/><path d="M6 5.5h8v5H6z" fill="currentColor"/><path d="M2.5 10.5h15l-2.2 4H4.7z" fill="currentColor"/><path d="M1.5 17.8c1.4 0 1.4-1 2.8-1s1.4 1 2.8 1 1.4-1 2.8-1 1.4 1 2.8 1 1.4-1 2.8-1 1.4 1 2.8 1" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>Ferries</a>
+        <a href="#chargers" data-mode-link="chargers"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7 2.5v4M13 2.5v4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="M5 6.5h10v3.2a5 5 0 0 1-10 0z" fill="currentColor"/><path d="M10 14.5v3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>Chargers</a>
+      </nav>
+      <h1><span data-for="ferries">Scotland ferry reliability</span><span data-for="chargers">Scotland charger reliability</span></h1>
+      <p class="lede" data-for="ferries">Live CalMac service status, checked every five minutes, and every month of published reliability since November 2023.</p>
+      <p class="lede" data-for="chargers">Live status of ChargePlace Scotland's public chargers, updated every 15 minutes, beside the uptime it has published for each council area since October 2022.</p>
     </div>
     <div class="masthead-meta">
       <p class="checked" id="checked" aria-live="polite">Loading the latest status…</p>
@@ -40,23 +46,46 @@
       <h2 id="live-title" class="visually-hidden">Live status map</h2>
       <div class="map-wrap">
         <div id="map" role="region" aria-label="Map of CalMac routes coloured by current status"></div>
-        <div class="map-key" aria-hidden="true">
+        <div class="map-key" data-for="ferries" aria-hidden="true">
           <span class="key-item"><svg viewBox="0 0 28 8"><line x1="1" y1="4" x2="27" y2="4" class="k-disrupted"/></svg>Disruptions</span>
           <span class="key-item"><svg viewBox="0 0 28 8"><line x1="1" y1="4" x2="27" y2="4" class="k-aware-casing"/><line x1="1" y1="4" x2="27" y2="4" class="k-aware"/></svg>Be aware</span>
           <span class="key-item"><svg viewBox="0 0 28 8"><line x1="1" y1="4" x2="27" y2="4" class="k-normal"/></svg>Normal service</span>
         </div>
+        <div class="map-key" data-for="chargers" aria-hidden="true">
+          <span class="key-item"><svg class="dot" viewBox="0 0 16 16"><circle cx="8" cy="8" r="5.5" class="kc-down"/></svg>Out of order</span>
+          <span class="key-item"><svg class="dot" viewBox="0 0 16 16"><circle cx="8" cy="8" r="5" class="kc-mixed"/></svg>Some not working</span>
+          <span class="key-item"><svg class="dot" viewBox="0 0 16 16"><circle cx="8" cy="8" r="4.2" class="kc-dark"/></svg>No signal</span>
+          <span class="key-item"><svg class="dot" viewBox="0 0 16 16"><circle cx="8" cy="8" r="3.4" class="kc-working"/></svg>All working</span>
+        </div>
       </div>
 
-      <aside class="panel" id="routes" aria-labelledby="panel-title" tabindex="-1">
+      <aside class="panel" id="routes" data-for="ferries" aria-labelledby="panel-title" tabindex="-1">
         <div id="panel-list">
           <h2 id="panel-title" class="panel-title">Routes right now</h2>
           <div id="route-groups"><p class="muted">Loading routes…</p></div>
         </div>
         <div id="panel-detail" hidden></div>
       </aside>
+
+      <aside class="panel" id="sites" data-for="chargers" aria-labelledby="sites-title" tabindex="-1">
+        <div id="sites-list">
+          <h2 id="sites-title" class="panel-title">Chargers right now</h2>
+          <div id="charge-now"><p class="muted">Loading chargers…</p></div>
+          <div class="site-tools">
+            <label class="visually-hidden" for="site-search">Find a site</label>
+            <input type="search" id="site-search" class="search" placeholder="Find a town, street or council" autocomplete="off" spellcheck="false">
+            <div class="chips" role="group" aria-label="Which sites to show">
+              <button type="button" class="chip" id="f-rapid" aria-pressed="false">Rapid only, 50 kW and up</button>
+              <button type="button" class="chip" id="f-quiet" aria-pressed="false">Include gone quiet</button>
+            </div>
+          </div>
+          <div id="site-groups"></div>
+        </div>
+        <div id="site-detail" hidden></div>
+      </aside>
     </section>
 
-    <section class="history" aria-labelledby="history-title">
+    <section class="history" data-for="ferries" aria-labelledby="history-title">
       <div class="section-head">
         <div>
           <h2 id="history-title">Island reliability, month by month</h2>
@@ -68,7 +97,7 @@
             <button type="button" data-period="all" aria-pressed="false">Since Nov 2023</button>
           </div>
           <div class="heat-key" id="heat-key" aria-hidden="true"></div>
-          <button class="text-button" id="table-toggle" type="button" aria-pressed="false">Show as table</button>
+          <button class="text-button" id="table-toggle" type="button" aria-pressed="false" data-table-toggle="#heatmap,#heat-table">Show as table</button>
         </div>
       </div>
       <div class="heat-scroll">
@@ -76,18 +105,43 @@
         <div id="heat-table" class="heat-table" hidden></div>
       </div>
       <p class="heat-note" id="heat-note"></p>
-      <div class="tooltip" id="tooltip" role="status" hidden></div>
     </section>
+
+    <section class="history" data-for="chargers" aria-labelledby="ch-history-title">
+      <div class="section-head">
+        <div>
+          <h2 id="ch-history-title">Published uptime against the live feed</h2>
+          <p class="section-sub">ChargePlace Scotland's own monthly uptime for each council area. Stronger colour means more downtime reported. The columns on the right set its latest month beside the share of time the live feed has shown chargers working. Worst areas first, by the feed.</p>
+        </div>
+        <div class="section-tools">
+          <div class="segmented" role="group" aria-label="Period">
+            <button type="button" data-cperiod="12" aria-pressed="false">Last 12 months</button>
+            <button type="button" data-cperiod="all" aria-pressed="true">Since Oct 2022</button>
+          </div>
+          <div class="heat-key" id="ch-heat-key" aria-hidden="true"></div>
+          <button class="text-button" type="button" aria-pressed="false" data-table-toggle="#ch-heatmap,#ch-heat-table">Show as table</button>
+        </div>
+      </div>
+      <div class="heat-scroll">
+        <div id="ch-heatmap" class="heatmap"></div>
+        <div id="ch-heat-table" class="heat-table" hidden></div>
+      </div>
+      <p class="heat-note" id="ch-heat-note"></p>
+    </section>
+    <div class="tooltip" id="tooltip" role="status" hidden></div>
   </main>
 
   <footer class="footer">
-    <p><strong>Where the numbers come from.</strong> Live status comes from the feed behind <a id="calmac-link" href="https://www.calmac.co.uk/en-gb/service-status/" rel="noopener">CalMac's service status page</a>, checked every five minutes and saved whenever a route changes. Monthly figures come from CalMac's route performance reports and island performance packs, November 2023 onwards, and are imported every week. Reliability is the share of scheduled sailings that ran; punctuality is the share of those that left on time.</p>
-    <p>Status history starts on 18 December 2026. Some routes are reported by CalMac together with another route, and the route panel says when. <a id="repo-link" href="https://github.com/liamrawsthorne/scotland-service-observatory" rel="noopener">Code and data on GitHub</a>.</p>
+    <p data-for="ferries"><strong>Where the numbers come from.</strong> Live status comes from the feed behind <a id="calmac-link" href="https://www.calmac.co.uk/en-gb/service-status/" rel="noopener">CalMac's service status page</a>, checked every five minutes and saved whenever a route changes. Monthly figures come from CalMac's route performance reports and island performance packs, November 2023 onwards, and are imported every week. Reliability is the share of scheduled sailings that ran; punctuality is the share of those that left on time.</p>
+    <p data-for="ferries">Status history starts on 18 December 2026. Some routes are reported by CalMac together with another route, and the route panel says when. <a data-repo-link href="https://github.com/liamrawsthorne/scotland-service-observatory" rel="noopener">Code and data on GitHub</a>.</p>
+    <p data-for="chargers"><strong>Where the numbers come from.</strong> Live status comes from ChargePlace Scotland's open data feed, which operators must publish under the Public Charge Point Regulations 2023. <a href="https://liamrawsthorne.github.io/chargewatch/" rel="noopener">Chargewatch</a> reads the feed every 15 minutes and keeps the history; this site imports its figures every 15 minutes. Monthly uptime is from <a href="https://chargeplacescotland.org/monthly-charge-point-performance/" rel="noopener">ChargePlace Scotland's monthly performance summaries</a>, October 2022 onwards.</p>
+    <p data-for="chargers">A charger is fully working when every socket works, and has no signal when none of its sockets report anything. One whose sockets have all said "unknown" for 30 days or more has gone quiet; most of these have moved to another network as ChargePlace Scotland closes, and they're left out of every figure. Site history here starts on 19 December 2026. <a data-repo-link href="https://github.com/liamrawsthorne/scotland-service-observatory" rel="noopener">Code and data on GitHub</a>.</p>
   </footer>
 
   <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
   <script src="config.js"></script>
   <script src="app.js"></script>
+  <script src="chargers.js"></script>
 </body>
 </html>

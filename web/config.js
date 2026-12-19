@@ -6,4 +6,5 @@ window.OBSERVATORY_CONFIG = {
   supabaseKey: "sb_publishable_YcTqqusksqMyfaNoMvNo1A_LdXCOx6V",
   calmacStatusPage: "https://www.calmac.co.uk/en-gb/service-status/",
   repoUrl: "https://github.com/liamrawsthorne/scotland-service-observatory",
+  chargewatchUrl: "https://liamrawsthorne.github.io/chargewatch/",
 };
